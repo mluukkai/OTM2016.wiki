@@ -1,0 +1,82 @@
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-paikanpaalla-tehtavat)
+
+**HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
+
+Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) 38-67 asiaa. Tehtäviät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
+[kalvot 14-34 ja 45-49](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento2.pdf?raw=true)
+
+## 1
+
+Tietojenkäsittelytieteen laitoksen ohjelmistotuotantoprojektien hallinnointia varten tarvitaan tietojärjestelmä, jonka tulisi tukea seuraavanlaista toiminnallisuutta.
+
+> Ennen lukukauden alkua asiakkaat lähettävät perustettaville ryhmille tehtäväkuvauksia, jotka vastuuhenkilö laittaa ilmoittautumisen alkaessa näkyville. Kukin opiskelija ilmottautuu johonkin ryhmään. Ilmoittautumisen yhteydessä opiskelijan tiedot (mm. opiskelijanumero ja email-osoite) siirretään yliopiston opiskelijarekisteristä järjestelmään. Kurssin puolessa välissä sekä lopussa opiskelijat suorittavat vertaisarvioinnin. Kummassakin vertaisarvioinnissa opiskelijat vastaavat useampaan kysymykseen, jotka vastuuhenkilö on laatinut. Jokaisessa kysymyksessä opiskelija antaa vastauksen koskien jokaista ryhmänsä jäsentä (kysymys voisi olla esim. "arvioi ohjelmointitaito skaalalla 1-5"). Kunkin ryhmän ohjaaja näkee ryhmäläistensä tekemät vertaisarviot. Projektien päätyttyä ryhmän asiakas laatii ryhmää koskevan loppuarvion. Loppuarvio sekä kaikkien ryhmien jäsenten tekemät vertaisarviot ovat vastuuhenkilön luettavissa.
+
+Tunnista tietojärjestelmän käyttäjät ja mieti minkälaisia käyttötapauksia järjestelmällä tulisi olla. Käyttötapauksesta riittää mainita nimi ja käyttötapauksen kulku lyhyesti. Tee myös käyttötapauskaavio.
+
+## 2
+
+Kuvaa edellisen tehtävän käyttötapauksista __kaksi__ tarkemmalla tasolla. 
+
+Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta [http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf),  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__  yhteydessä on käytetty.
+
+## 3 ostoslista
+
+## 4 raha
+
+## 5 puhelinmuistio
+
+## 6 taulukko??
+
+## 7
+
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
+
+Jos et ollut paikalla ensimmäisen viikon laskareissa, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2015/wiki/JUnit-ohje)
+
+Lukutilaston koodi:
+
+``` java
+public class Lukutilasto {
+    // alla muutaman metodin runko valmiina   
+ 
+    private int lukujenMaara;
+    private int summa;
+ 
+    public Lukutilasto() {
+        this.lukujenMaara = 0;
+        this.summa = 0;
+    }
+ 
+    public void lisaaLuku(int luku) {
+        this.lukujenMaara++;
+        this.summa += luku;
+    }
+ 
+    public int haeLukujenMaara() {
+        return this.lukujenMaara;
+    }
+ 
+    public int summa() {
+        return this.summa;
+    }
+ 
+    public double keskiarvo() {
+        if (this.lukujenMaara == 0) {
+            return 0;
+        }
+ 
+        return 1.0 * this.summa / this.lukujenMaara;
+    }
+}
+```
+**Huom:** double-tyyppisiä lukuja vertaillessa tulee assertEquals-komennosta käyttää kolmeparametrista versiota:
+
+``` java
+public void testi() {
+    double tulos = testattavaMetodi();
+    double odotettu = 1,25;
+
+    assertEquals(odotettu, tulos, 0.001);
+}
+```
+Kolmantena parametrina assertEquals-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
