@@ -52,7 +52,7 @@ Tehdään NetBeans-projekti koodiamme varten. Valitse _File > New project > Java
 
 Anna projektille nimeksi esim. *Maksukortti* ja varmista, että kohdassa *Create Main Class* **ei ole** rastia:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-1.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh1-1.png)
 
 luo luokka Maksukortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
