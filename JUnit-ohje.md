@@ -56,7 +56,7 @@ Anna projektille nimeksi esim. *Maksukortti* ja varmista, että kohdassa *Create
 
 luo luokka Maksukortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-2.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh1-2.png)
 
 Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
@@ -64,7 +64,7 @@ Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla nä
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-3.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh1-3.png)
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
