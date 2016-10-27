@@ -1,7 +1,5 @@
  Tarkoitus on että osallistut johonkin viikon laskaritilaisuuksista ke 9-12, ke 14-17, to 9-12, to 14-17, pe 9-12 tai pe 12-15
 
-Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluukkai/OTM2015/wiki/Viikon-1-kotitehtavat)
-
 **Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana.** 
 
 ## 1 
@@ -19,7 +17,7 @@ Ennen laskareita tee [etukäteen tehtävät tehtävät](https://github.com/mluuk
 **HUOM2** Kirjoita assertEquals-komennot aina siten, että ensimmäisenä parametrina on odotettu tulos ja toisena parametrina testatun metodin antama tulos.
 ## 2
 
-Ohjelmoinnin perusteiden eräässä tehtävässä (ks. [tehtävänanto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#89kello_laskurin_avulla) ) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
+Ohjelmoinnin perusteiden eräässä tehtävässä (ks. [tehtävänanto](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko4/#91kello_laskurin_avulla) ) ohjelmoitiin luokka YlhaaltaRajoitettuLaskuri:
 
 ``` java
 public class YlhaaltaRajoitettuLaskuri {
@@ -65,6 +63,7 @@ public class YlhaaltaRajoitettuLaskuri {
 
 Tee laskurille seuraavat testit:
 * luodun laskurin alkuarvo on 0
+  * huom: arvo kannattaa varmistaa testeissä kutsumalla laskurin metodia _arvo_
 * kun laskuri etenee kerran, sen arvo on 1
 * kun laskuri etenee kaksi kertaa, sen arvo on 2
 * jos laskurin yläraja on n ja laskuri etenee n kertaa, on laskurin arvo n
