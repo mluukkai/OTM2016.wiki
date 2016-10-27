@@ -1,4 +1,4 @@
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2015kesa/wiki/Viikon-1-paikanpaalla-tehtavat)
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2012/wiki/Viikon-2-paikanpaalla-tehtavat)
 
 **HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
 
@@ -20,6 +20,8 @@ Kuvaa edellisen tehtävän käyttötapauksista __kaksi__ tarkemmalla tasolla.
 Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta [http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf),  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__  yhteydessä on käytetty.
 
 ## 3 cli
+
+https://www.codecademy.com/learn/learn-the-command-line
 
 ## 4 ostoslista
 
