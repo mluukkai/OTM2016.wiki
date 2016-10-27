@@ -2,15 +2,15 @@
 
 Tutustutaan yksikkötestien tekemiseen JUnit-testauskehyksen avulla. Yksikkötesteissä testauksen kohteena ovat ohjelman pienimmät rakenneosaset eli yksittäiset oliot ja niiden metodit.
 
-Esimerkkinä seuraavassa Ohjelmoinnin perusteista tuttu luokka LyyraKortti (luokan nykyinen nimi tosin on Maksukortti, kyseessä kuitenkin täsmälleen sama koodi). Kortin koodi:
+Esimerkkinä seuraavassa Ohjelmoinnin perusteista tuttu luokka *Maksukortti*. Kortin koodi:
 
 ``` java
-public class LyyraKortti {
+public class Maksukortti {
     private double arvo;
     private final double EDULLINEN = 2.5;
     private final double MAUKAS = 4.0;
  
-    public LyyraKortti(double arvoaAlussa) {
+    public Maksukortti(double arvoaAlussa) {
         this.arvo = arvoaAlussa;
     }
  
@@ -44,21 +44,27 @@ public class LyyraKortti {
 } 
 ```
 
-Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#88maksukortti)
+Palauta mieleen kortin käyttötapa lukemalla [tehtäväkuvaus](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko4/#90maksukortti)
 
 ### alkutoimet
 
-Tehdään NetBeans-projekti, luo luokka LyyraKortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
+Tehdään NetBeans-projekti koodiamme varten. Valitse _File > New project > Java / Java Application < next_
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit1.png)
+Anna projektille nimeksi esim. *Maksukortti* ja varmista, että kohdassa *Create Main Class* **ei ole** rastia:
+
+![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-1.png)
+
+luo luokka Maksukortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pitäisi näytää seuraavalta:
+
+![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-2.png)
 
 Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
-Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan _new > other > Unit Tests > JUnit test > next_. Annetaan testiluokalle nimi, esim. LyyraKorttiTest (testiluokan nimen on päätyttävä sanaan Test). Valitaan versio _JUnit 4.x_
+Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan _new > other > Unit Tests > JUnit test > next_. Annetaan testiluokalle nimi, esim. MatkakorttiTest. Huomaa, että testiluokan nimen on pakko päpäättyä sanaan Test). 
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/junit2.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/kuvat/lh1-3.png)
 
 Eli varsinainen koodi kirjotetaan Source Packages:in alle ja testit Test Packages:in alle.
 
@@ -74,9 +80,9 @@ import org.junit.BeforeClass;
 import org.junit.Test;
 import static org.junit.Assert.*;
 
-public class LyyraKorttiTest {
+public class MaksukorttiTest {
     
-    public LyyraKorttiTest() {
+    public MaksukorttiTest() {
     }
     
     @BeforeClass
@@ -94,33 +100,34 @@ public class LyyraKorttiTest {
     @After
     public void tearDown() {
     }
+
     // TODO add test methods here.
     // The methods must be annotated with annotation @Test. For example:
     //
     // @Test
     // public void hello() {}
 }
+
 ```
 
 Ei välitetä vielä sisällöstä. Poistetaan kommentti alimmasta metodista (vihje voit poistaa kommentit maalaamalla kommentoidun osan ja painamalla ctrl, shift ja c, samalla tavalla voit myös kommentoida koodia):
 
 ``` java
-public class LyyraKorttiTest {
-    // ...
-
+public class MaksukorttiTest {
     @Test
     public void hello() {}
-} 
+}
+
 ```
 
-Kyseessä on testi joka ei testaa mitään. Ajetaan kuitenkin testi valitsemalla _Run > Test project_ (tai alt F6). Jotain tapahtuu ja NetBeansin alareunaan tulee joko vihreä palkki joka ilmaisee että kaikki testit menevät läpi. Jos palkki ei ole näkyvissä , saat sen esiin valitsemalla NB:stä _Window > IDE Tools > Test results_.
+Kyseessä on testi joka ei testaa mitään. Ajetaan kuitenkin testi valitsemalla _Run > Test project_ (tai alt F6). Jotain tapahtuu ja NetBeansin alareunaan tulee joko vihreä palkki joka ilmaisee että kaikki testit menevät läpi. Jos palkki ei ole näkyvissä  saat sen esiin valitsemalla NB:stä _Window > IDE Tools > Test results_.
 
 Kirjoitetaan ensimmäinen oikea testi. Testit ovat testiluokan sisällä olevia metodeja, joiden yläpuolella/edessä on annotaatio eli merkintä @Test. Metodien paluuarvon tyyppi on yleensä void. Tehdään testi, eli kirjoitetaan seuraava koodinpätkä hello():n alapuolelle:
 
 ``` java
     @Test
     public void konstruktoriAsettaaSaldonOikein() {
-        LyyraKortti kortti = new LyyraKortti(10);
+        Maksukortti kortti = new Maksukortti(10);
         
         String vastaus = kortti.toString(); 
 
@@ -128,7 +135,7 @@ Kirjoitetaan ensimmäinen oikea testi. Testit ovat testiluokan sisällä olevia 
     }
 ```
 
-Ensimmäinen rivi luo kortin jonka saldoksi tulee 10 euroa. Testin on tarkoitus varmistaa, että konstruktorin parametrina oleva luku menee kortin alkusaldoksi. Tämä varmistetaan selvittämällä kortin saldo. Kortin saldo selviää kortin toString-metodin muodostamasta merkkijonoesitysestä. Testin toinen rivi kutsuu toStringia ja ottaa merkkijonoesityksen talteen muuttujaan `vastaus`. Viimeinen rivi tarkastaa onko vastaus sama kuin odotettu tulos, eli "Kortilla on rahaa 10.0 euroa".
+Ensimmäinen rivi luo kortin, jonka saldoksi tulee 10 euroa. Testin on tarkoitus varmistaa, että konstruktorin parametrina oleva luku menee kortin alkusaldoksi. Tämä varmistetaan selvittämällä kortin saldo. Kortin saldo selviää kortin toString-metodin muodostamasta merkkijonoesitysestä. Testin toinen rivi kutsuu toStringia ja ottaa merkkijonoesityksen talteen muuttujaan `vastaus`. Viimeinen rivi tarkastaa onko vastaus sama kuin odotettu tulos, eli "Kortilla on rahaa 10.0 euroa".
 
 Tarkastus tapahtuu JUnitissa paljon käytettyä assert- eli väittämäkomentoa käyttäen. Komento testaa onko sille ensimmäisenä parametrina annettu odotettu tulos sama kuin toisena parametrina oleva testissä saatu tulos.
 
@@ -140,7 +147,7 @@ Vaihtoehtoinen tapa määritellä sama testi olisi seuraava:
 ``` java
     @Test
     public void konstruktoriAsettaaSaldonOikein() {
-        LyyraKortti kortti = new LyyraKortti(10);       
+        Maksukortti kortti = new Maksukortti(10);       
         assertEquals("Kortilla on rahaa 10.0 euroa",  kortti.toString());
     }
 ```
@@ -152,7 +159,7 @@ Kannattaa varmistaa, että JUnit todellakin löytää virheet, eli muutetaan ede
 ``` java
     @Test
     public void konstruktoriAsettaaSaldonOikein() {
-        LyyraKortti kortti = new LyyraKortti(10);       
+        Maksukortti kortti = new Maksukortti(10);       
         assertEquals("Kortilla on rahaa 9.0 euroa",  kortti.toString());
     }
 ```
@@ -168,7 +175,7 @@ Tehdään seuraavaksi testi, joka varmistaa, että kortin saldo pienee kutsuttae
 ``` java
     @Test
     public void syoEdullisestiVahentaaSaldoaOikein() {
-        LyyraKortti kortti = new LyyraKortti(10);
+        Maksukortti kortti = new Maksukortti(10);
         
         kortti.syoEdullisesti();
         
@@ -190,7 +197,7 @@ Tehdään muutama testi lisää
 ``` java
     @Test
     public void syoMaukkaastiVahentaaSaldoaOikein() {
-        LyyraKortti kortti = new LyyraKortti(10);
+        Maksukortti kortti = new Maksukortti(10);
 
         kortti.syoMaukkaasti();
 
@@ -199,7 +206,7 @@ Tehdään muutama testi lisää
     
     @Test
     public void syoEdullisestiEiVieSaldoaNegatiiviseksi() {
-        LyyraKortti kortti = new LyyraKortti(10);
+        Maksukortti kortti = new Maksukortti(10);
 
         kortti.syoMaukkaasti();
         kortti.syoMaukkaasti();
@@ -219,13 +226,13 @@ Huomaamme, että testikoodissamme toistoa: kolme ensimmäistä testiä luovat ka
 Siirrämmekin metodin luonnin testiluokassa määriteltyyn alustusmetodiin:
 
 ``` java
-public class LyyraKorttiTest {
+public class MaksukorttiTest {
 
-    LyyraKortti kortti;
+    Maksukortti kortti;
 
     @Before
     public void setUp() {
-        kortti = new LyyraKortti(10);
+        kortti = new Maksukortti(10);
     }
 
     @Test
@@ -256,6 +263,8 @@ public class LyyraKorttiTest {
 ```
 Merkinnällä @before varustettu **setUp() suoritetaan ennen jokaista testitapausta** (eli testimetodia). Jokainen testitapaus siis aloittaa tilanteesta, jossa on luotu kortti jonka saldo on 10. 
 
+Huomaa, että testien kohteena oleva maksukortti talletetaan testiluokan oliomuuttujaan. Näin on tehtävä, jotta testimetodit pystyvät näkemään metodin *setUp* luoman maksukortin. 
+
 ### Lisää testejä
 
 Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että lataus onnistuu ja toinen testaa, ettei kortin saldo kasva suuremmaksi kuin 150 euroa. 
@@ -278,7 +287,7 @@ Tehdään vielä testi metodille lataaRahaa. Ensimmäinen testi varmistaa, että
 
 Yllä jo mainittiin että testit ovat toisistaan riippumattomia eli molemmat testit toimivat siis kuin kaksi erillistä pientä "main":ia. Mitä tämä oikein tarkoittaa?
 
-LyyraKorttia testataan usealla pienellä testimetodilla joista jokaisen alussa on annotaatio @Test. Jokainen erillinen testi testaa yhtä pientä asiaa, esim. että kortin saldo vähenee lounaan hinnan verran. On tarkoituksena, että jokainen testi aloittaa "puhtaalta löydältä", eli ennen jokaista testiä luodaan alustuksen tekevässä setUp-metodissa uusi varasto.
+Maksukorttia testataan usealla pienellä testimetodilla joista jokaisen alussa on annotaatio @Test. Jokainen erillinen testi testaa yhtä pientä asiaa, esim. että kortin saldo vähenee lounaan hinnan verran. On tarkoituksena, että jokainen testi aloittaa "puhtaalta löydältä", eli ennen jokaista testiä luodaan alustuksen tekevässä setUp-metodissa uusi varasto.
 
 Jokainen testi siis alkaa tilanteesta jossa kortti on juuri luotu. Tämän jälkeen testi joko kutsuu suoraan testattavaa metodia tai ensin saa aikaan sopivan alkutilanteen  ja tämän jälkeen kutsuu testattavaa metodia (näin tapahtui testimetodissa syoEdullisestiEiVieSaldoaNegatiiviseksi, maukkaastisyömisellä saldo väheni 2 euroon jonka jälkeen testattiin ettei edullisestisyöminen vie saldoa negatiiviseksi).
 
@@ -286,7 +295,7 @@ Jokainen testi siis alkaa tilanteesta jossa kortti on juuri luotu. Tämän jälk
 
 Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi NetBeansissa on työkalu, jolla voidaan tarkastaa testien lausekattavuus, eli se mitä koodirivejä testien suorittaminen on tutkinut. Tutstumme testien lausekattavuuden mittaamiseen myöhemmin kurssin aikana.
 
-Testikattavuuden mittaus paljastaa että koodi on lähes kattavasti testattu. Ainoa testien tutkimatta jättänyt komento on tilanteessa, jossa kortille yritetään ladata negatiivinen saldo.
+Testikattavuuden mittaus paljastaa että koodi on lähes kattavasti testattu. Ainoa testien tutkimatta jättämä komento on tilanteessa, jossa kortille yritetään ladata negatiivinen saldo.
 
 ### Huomioita
 
@@ -301,13 +310,13 @@ Testien kirjoittaminen ohjelmoinnin jälkeen raskasta ja turhauttavaa. Parempi t
 Testiluokan konstruktori sekä metodit setUpClass (suoritetaan ennen kuin testaus aloitetaan), tearDownClass (suoritetaan testauksen päätyttyä) ja tearDown (suoritetaan jokaisen testin jälkeen) on poistettu sillä testimme ei niitä tarvitse. 
 
 ``` java
-public class LyyraKorttiTest {
+public class MaksukorttiTest {
 
-    LyyraKortti kortti;
+    Maksukortti kortti;
 
     @Before
     public void setUp() {
-        kortti = new LyyraKortti(10);
+        kortti = new Maksukortti(10);
     }
 
     @Test
