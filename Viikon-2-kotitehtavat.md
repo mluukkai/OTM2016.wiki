@@ -23,6 +23,12 @@ Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoit
 
 https://www.codecademy.com/learn/learn-the-command-line
 
+## 4 Asunto
+
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luokalle [Asunto](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#102asuntovertailu)
+
+Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
+
 ## 4 ostoslista
 
 ## 5 raha
