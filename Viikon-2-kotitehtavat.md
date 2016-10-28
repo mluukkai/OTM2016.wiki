@@ -19,25 +19,32 @@ Kuvaa edellisen tehtävän käyttötapauksista __kaksi__ tarkemmalla tasolla.
 
 Käytä kuvaamiseen Alistair Cockburnin käyttötapauspohjaa, joka löytyy osoitteesta [http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf](http://www.cs.helsinki.fi/u/mluukkai/ohmas10/usecase.pdf),  tai samaa tyyliä kun viikon 1 luentokalvon sivulla 44 olevan käyttötapauksen  __Opiskelija ilmoittautuu kurssille__  yhteydessä on käytetty.
 
-## 3 cli
+## 3 
 
-https://www.codecademy.com/learn/learn-the-command-line
+Graafisten käyttöliittymien olemassaolosta huolimatta ohjelmistoalalla on edelleen erittäin tärkeää hallita komentorivin eli terminaalin käyttö. 
 
-## 4 Asunto
+Opettele käyttämään "riittävästi" komentoriviä (ks. alla oleva lista). Opettelu käy ehkä helpoiten tekemällä osoitteessa [https://www.codecademy.com/learn/learn-the-command-line](https://www.codecademy.com/learn/learn-the-command-line) olevan onlinekurssin kaksi ensimmäistä osaa _Navigating the File System_ ja _Viewing and Changing the File System_
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luokalle [Asunto](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#102asuntovertailu)
+Tämän tehtävän jälkeen sinun tulisi hallita seuraavat asiat:
+* käsitteet
+  * root directory
+  * parent directory
+  * child directory
+  * working directory
+  * .. ja *
+* ja osata käyttää komentoja
+  * pwd
+  * cd
+  * ls, ls -a, ls -l, ls -t
+  * mkdir
+  * touch
+  * cp
+  * rm, rm -r
+  * mv
 
-Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
+Tulet tarvitsemaan komentorivin käyttötaitoja tällä kurssilla ja muutenkin opinnoissasi.
 
-## 4 ostoslista
-
-## 5 raha
-
-## 6 puhelinmuistio
-
-## 7 taulukko??
-
-## 8
+## 4
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
 
@@ -90,3 +97,17 @@ public void testi() {
 }
 ```
 Kolmantena parametrina assertEquals-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
+
+## 5
+
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luokalle [Asunto](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#102asuntovertailu)
+
+Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
+
+## 6 ostoslista
+
+## 7 raha
+
+## 8 puhelinmuistio
+
+## 9 taulukko??
