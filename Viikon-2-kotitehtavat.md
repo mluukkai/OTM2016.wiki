@@ -104,10 +104,18 @@ Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luoka
 
 Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
 
-## 6 ostoslista
+## 6
+
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 110 luokalle [Paivays](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko6/#110paivays)
+
+Muista, että on tärkeää testata tarkasti "rajatapaukset". Metodissa _etene_ on useita testauksen kannalta kriittisiä rajatapauksia, jotka on syytä kattaa testein:
+* eteneminen siten, että kuukausi vaihtuu
+* eteneminen siten, että vuosi vaihtuu
+
+## 9 taulukko??
 
 ## 7 raha
 
 ## 8 puhelinmuistio
 
-## 9 taulukko??
+## 6 ostoslista
