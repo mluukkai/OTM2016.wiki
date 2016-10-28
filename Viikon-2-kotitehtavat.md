@@ -112,10 +112,6 @@ Muista, että on tärkeää testata tarkasti "rajatapaukset". Metodissa _etene_ 
 * eteneminen siten, että kuukausi vaihtuu
 * eteneminen siten, että vuosi vaihtuu
 
-## 9 taulukko??
+## 7 taulukkon testaus
 
-## 7 raha
-
-## 8 puhelinmuistio
-
-## 6 ostoslista
+tbd
