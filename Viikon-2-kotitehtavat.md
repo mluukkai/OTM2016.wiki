@@ -30,6 +30,7 @@ Opettele käyttämään "riittävästi" komentoriviä (ks. alla oleva lista). Op
 Tämän tehtävän jälkeen sinun tulisi hallita seuraavat asiat:
 * käsitteet
   * root directory
+  * home directory
   * parent directory
   * child directory
   * working directory
@@ -47,6 +48,17 @@ Tämän tehtävän jälkeen sinun tulisi hallita seuraavat asiat:
 Tulet tarvitsemaan komentorivin käyttötaitoja tällä kurssilla ja muutenkin opinnoissasi.
 
 ## 4
+
+komentorivitehtävä
+* kirjaudu melkkiin/melkinpaateen
+* luo kotihakemistosi alle hakemistot ...
+* mene hakemistoon xx
+* hae internetistä koodi komennolla ..
+* pura pakkaus komennolla
+* mene hakemistoon ... kopioi tiedosto kotihakemistoosi
+* kopioi hakemisto hakemistoon ..
+
+## 5
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
 
@@ -100,20 +112,16 @@ public void testi() {
 ```
 Kolmantena parametrina assertEquals-komentoon annetaan mittaustarkkuus. Syy tälle on doublella laskemisessa syntyvät pyöristysvirheet.
 
-## 5
+## 6
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luokalle [Asunto](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#102asuntovertailu)
 
 Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
 
-## 6
+## 7
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 110 luokalle [Paivays](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko6/#110paivays)
 
 Muista, että on tärkeää testata tarkasti "rajatapaukset". Metodissa _etene_ on useita testauksen kannalta kriittisiä rajatapauksia, jotka on syytä kattaa testein:
 * eteneminen siten, että kuukausi vaihtuu
 * eteneminen siten, että vuosi vaihtuu
-
-## 7 taulukkon testaus
-
-tbd
