@@ -19,7 +19,13 @@ Jos et ole vielä asentanut TMC:tä, tee asennus seuraten Ohjelmoinnin perusteid
 
 Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurssiksi _hy-otm-s2016_ Kun teet käyttäjätunnusta TMC:hen, käytä opiskelijanumeroasi käyttäjätunnuksena.
 
-*TESTINAPPI*
+### Nappi testien suoritukseen
+
+Kurssin testaustehtäviä varten kannattaa Netbeansiin lisätä aktiivisen projektin testit suorittava nappi. Kyseessä on samanlainen "musta silmä" kuin TMC-pluginin lisäämä testien suoritusnappi. TMC:n lisäämä nappi ajaa toki myös testit, mutta sen myös ehdottaa aina testien läpimennessä tehtävien palauttamista palvelimelle. Tarkoitus on kuitenkin tehdä palautus vasta kun kaikki testit ovat valmiina.
+
+Lisää testiausnappi painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja valitsemalla Customize, ja etsimällä nappi avautuvalta listalta:
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh2-1.png)
 
 ### muut tehtävät
 
