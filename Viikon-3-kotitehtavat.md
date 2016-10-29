@@ -1,7 +1,9 @@
 # DRAFT
 
-##  raha
+testausta
 
-## 8 puhelinmuistio
-
-## 6 ostoslista
+* raha
+* lista/taulukko
+  * hamcrest
+* puhelinmuistio
+* ostoslista
