@@ -19,6 +19,8 @@ Jos et ole vielä asentanut TMC:tä, tee asennus seuraten Ohjelmoinnin perusteid
 
 Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurssiksi _hy-otm-s2016_ Kun teet käyttäjätunnusta TMC:hen, käytä opiskelijanumeroasi käyttäjätunnuksena.
 
+*TESTINAPPI*
+
 ### muut tehtävät
 
 ## 1
