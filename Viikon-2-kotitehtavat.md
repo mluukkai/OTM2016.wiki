@@ -7,6 +7,20 @@ Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi p
 Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) 38-67 asiaa. Tehtäviät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
 [kalvot 14-34 ja 45-49](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento2.pdf?raw=true)
 
+## tehtävien palauttaminen
+
+Muut tehtävät (ellei tehtävässä muuta sanota) palautetaan tulemalla paikalle laskaritilaisuuteen.
+
+### Ohjelmointitehtävät
+
+Kurssin ohjelmointiin liittyvät tehtävät palautetaan TMC:n kautta.  Huom! Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
+
+Jos et ole vielä asentanut TMC:tä, tee asennus seuraten Ohjelmoinnin perusteiden kurssisivun [https://www.cs.helsinki.fi/group/java/s16/](https://www.cs.helsinki.fi/group/java/s16/) ohjetta,
+
+Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurssiksi _hy-otm-s2016_ Kun teet käyttäjätunnusta TMC:hen, käytä opiskelijanumeroasi käyttäjätunnuksena.
+
+### muut tehtävät
+
 ## 1
 
 Tietojenkäsittelytieteen laitoksen ohjelmistotuotantoprojektien hallinnointia varten tarvitaan tietojärjestelmä, jonka tulisi tukea seuraavanlaista toiminnallisuutta.
@@ -47,6 +61,8 @@ Tämän tehtävän jälkeen sinun tulisi hallita seuraavat asiat:
 
 Tulet tarvitsemaan komentorivin käyttötaitoja tällä kurssilla ja muutenkin opinnoissasi.
 
+Tehtävää ei palauteta mitenkään. Voit merkitä tehtävän, jos osaat yllä luetellut asiat.
+
 ## 4
 
 komentorivitehtävä
@@ -60,9 +76,9 @@ komentorivitehtävä
 
 ## 5
 
-> Tehtävät 5-7 palautetaan TMC:n avulla. 
-
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
+
+**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
 
 Jos et ollut paikalla ensimmäisen viikon laskareissa, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2016/wiki/JUnit-ohje)
 
@@ -84,6 +100,8 @@ Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 102 luoka
 
 Huomaa, että JUnitissa on myös vertailumetodit *assertTrue* ja *assertFalse*, joita voi käyttää *boolean*-tyyppisten metodien paluuarvojen oikeellisuuden varmistamiseen.
 
+**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
 ## 7
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 110 luokalle [Paivays](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko6/#110paivays)
@@ -91,3 +109,5 @@ Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 110 luoka
 Muista, että on tärkeää testata tarkasti "rajatapaukset". Metodissa _etene_ on useita testauksen kannalta kriittisiä rajatapauksia, jotka on syytä kattaa testein:
 * eteneminen siten, että kuukausi vaihtuu
 * eteneminen siten, että vuosi vaihtuu
+
+**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
