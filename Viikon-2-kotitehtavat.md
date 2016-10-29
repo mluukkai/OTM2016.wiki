@@ -1,11 +1,10 @@
 # DRAFT
 
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/HY-TKTL/OTM2012/wiki/Viikon-2-paikanpaalla-tehtavat)
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat)
 
 **HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
 
-Tehtävät 1 ja 2 käsittelevät [viikon 1 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) 38-67 asiaa. Tehtäviät 3-6 käsittelevät viikon 2 asiaa, erityisesti kannattaa kerrata 
-[kalvot 14-34 ja 45-49](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento2.pdf?raw=true)
+Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) xx-yy asiaa. Tehtävissä 3-4 tutustutaan komentorivin käyttöön. Tehtävissä 5-7 tehdään [viikon 1 laskareista](https://github.com/mluukkai/OTM2016/wiki/Viikon-1-paikanpaalla-tehtavat) tuttuja yksikkötestejä.
 
 ## tehtävien palauttaminen
 
@@ -73,20 +72,37 @@ Tehtävää ei palauteta mitenkään. Voit merkitä tehtävän, jos osaat yllä 
 
 ## 4
 
-komentorivitehtävä
-* kirjaudu melkkiin/melkinpaateen
-* luo kotihakemistosi alle hakemistot ...
-* mene hakemistoon xx
-* hae internetistä koodi komennolla ..
-* pura pakkaus komennolla
-* mene hakemistoon ... kopioi tiedosto kotihakemistoosi
-* kopioi hakemisto hakemistoon ..
+Tätä tehtävää varten tarvitset _cs-tunnuksen_, eli käyttöluvan laitoksen koneille. Jos sinulla ei jo ole lupaa, toimi [ohjeen](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat) mukaan. Huomaa, että luvan saamiseen menee noin vuorokausi.
+
+Ota ssh-yhteys linuxpalvelimeen _melkki.cs.helsinki.fi_ tai _melkinpaasi.cs.helsinki.fi_. Linuxilla ja macilla yhteys otetaan komentoriviltä komennolla _ssh kayttajatunnus@palvelimenosoite_. Windowsilla ssh-yhteyden ottaminen onnistuu esim [putty:llä](http://www.putty.org).
+
+Kirjauduttuasi laitoksen palvelimelle, tee seuraavat toimenpiteet:
+* luo kotihakemistoosi hakemisto _kurssit_
+* luo hakemistolle _kurssit_ alihakemisto _otm2016_
+* ja luomallesi hakemistolle aluhakemisto _viikko2_
+* mene kotihakemostoosi ja luo sen alle hakemisto _temp_
+* mene hakemistoon _temp_
+* hae osoitteessa _https://www.cs.helsinki.fi/u/mluukkai/otm2016/Unicafe.zip_ oleva tiedosto [wget](https://en.wikipedia.org/wiki/Wget)-ohjelmalla
+  * wget toimii siten, että sille annetaan ladattava tiedosto parametriksi
+* haettu tiedosto on _zip-paketti_, pura se _unzip_-ohjelmalla
+  * myös unzip tomii siten, että sille annetaan purettava tiedosto parametriksi
+* komennon suorittamisen jälkeen hakemistoon on ilmestynyt hakemisto _Unicafe_
+* siirrä hakemisto hakemiston _kurssit/otm2016/viikko2_ alihakemistoksi
+* poista zip-paketti
+* poista hakemisto _temp_
+* mene nyt uudessa paikassa olevaan hakemistoon _Unicafe_
+* suorita komento _mvn clean_
+  * jos näen rivien joukossa ilmoituksen _BUILD SUCCESS_ on tehtävä tehty
+
+Paikanpäällä tehtävissä laskareissa tutustutaan komentoon _mvn_
 
 ## 5
 
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
 
 **Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+Jos et jo tehny Netbeansiin nappia testien suorittamiseen tee se nyt [tätä ohjetta](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#nappi-testien-suoritukseen) seuraten.
 
 Jos et ollut paikalla ensimmäisen viikon laskareissa, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2016/wiki/JUnit-ohje)
 
