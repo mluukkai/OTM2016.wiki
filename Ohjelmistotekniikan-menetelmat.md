@@ -10,7 +10,7 @@
 * Kurssin IRC-kanava: #otm16
  * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
-## Luennot
+## Luennot tiistaisin klo 14-16 A111
 
 | pvm | aihe | monisteen sivut |
 |-----|------|-----------------|
