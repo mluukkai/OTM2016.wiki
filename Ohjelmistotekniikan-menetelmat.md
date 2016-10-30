@@ -12,13 +12,13 @@
 
 | pvm | aihe | monisteen sivut |
 |-----|------|-----------------|
-|  1.11.  | [Johdanto ohjelmistotuotantoon, Yksikkötestaus, JUnit-testauskehys](../raw/master/luennot/luento1.pdf?raw=true) | 			   |
-|  8.11.  | Käyttötapausmalli					 | 			   |
-|  15.11. |  						 | 	   |
-|  22.11. |  | |
-|  29.11. |  | |
-|  6.12.  | _itsenäisyyspäivä_   |	 			   |
-|  13.12. |  | |
+|  1.11.  | [Johdanto ohjelmistotuotantoon, Yksikkötestaus, JUnit-testauskehys](../raw/master/luennot/luento1.pdf?raw=true) | 1-5 |
+|  8.11.  | Käyttötapausmalli | 5-21 |
+|  15.11. | Luokkakaavio | |
+|  22.11. | Sekvenssikaavio | |
+|  29.11. | Ohjelmiston suunnittelu | |
+|  6.12.  | _itsenäisyyspäivä_  | |
+|  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
 
