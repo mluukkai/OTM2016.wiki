@@ -6,7 +6,8 @@
 
 ## Ajankohtaista
 
-* Kurssin IRC-kanava: #otm @ IRCnet
+* Kurssin IRC-kanava: #otm
+ * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Luennot
 
