@@ -1,6 +1,6 @@
 # DRAFT
 
-## BIERSHOP?? TRYGIT??
+## BIERSHOP?? 
 
 ## 1
 
