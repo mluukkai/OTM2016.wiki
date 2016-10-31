@@ -2,7 +2,7 @@ Kurssilla on sekä etukäteen että paikanpäällä tehtäviä tehtäviä. Etuk�
 
 Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja mallivastaukset
 
-**HUOM** Tarvitset kurssilla (viikosta 2 lähtien...) luvan laitoksen koneisiin eli _cs-tunnuksen_. Pääaineopiskelijoilla tunnus, jos olet sivuaineopiskelija, hanki tunnut välittömästi seuraamalla [tätä ohjetta](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat)
+**HUOM** Tarvitset kurssilla (viikosta 2 lähtien...) luvan laitoksen koneisiin eli _cs-tunnuksen_. Pääaineopiskelijoilla tunnus, jos olet sivuaineopiskelija, hanki tunnus välittömästi seuraamalla [tätä ohjetta](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat)
 
 
 ## viikko 1
