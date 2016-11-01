@@ -6,7 +6,6 @@
 
 ## Ajankohtaista
 
-* **Tarvitset kurssilla luvan laitoksen koneisiin eli _cs-tunnuksen_. Pääaineopiskelijoilla tunnus, jos olet sivuaineopiskelija, hanki tunnus välittömästi seuraamalla [tätä ohjetta](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat)**
 * Kurssin IRC-kanava: #otm16
  * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
