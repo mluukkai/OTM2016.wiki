@@ -2,8 +2,6 @@
 
 **Allaolevat tehtävät tehdään paikanpäällä viikon 1 laskareissa. Tehtävien tekemisestä saa yhden kurssipisteen. Muista, että laskarit eivät ole paja, paikalle tulee saapua laskareiden aloitusaikana.** 
 
-**HUOM** Tarvitset kurssilla (viikosta 2 lähtien...) luvan laitoksen koneisiin eli _cs-tunnuksen_. Pääaineopiskelijoilla tunnus, jos olet sivuaineopiskelija, hanki tunnus välittömästi seuraamalla [tätä ohjetta](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat)
-
 ## 1 
 
 * tutustu [JUnit-ohjeeseen](https://github.com/mluukkai/OTM2016/wiki/JUnit-ohje)
