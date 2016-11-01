@@ -38,7 +38,7 @@ Ryhmät:
 | Pe 09-12 | B221   | Atte Lassila       |
 | Pe 12-15 | B221  | Valtteri Lakaniemi         |
 
-Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](https://github.com/mluukkai/OTM2065/wiki/Laskarit)
+Tehtävät, niihin liittyvä lisämateriaali ja mallivastaukset [täällä](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 
 ## Arvosteluperusteet
 
