@@ -60,7 +60,7 @@ luo luokka Maksukortti ja copypastea siihen yllä oleva koodi. Lopputuloksen pit
 
 Jos et osaa käyttää NetBeansia, lue [tämä](http://www.cs.helsinki.fi/group/java/k11/materiaali-k11/ohpe/netbeansohje.html) ja kysy tarvittaessa apua ohjaajalta. Tällä kurssilla tullaan käyttämään sen verran modernien ohjelmointiympäristöjen edistyneitä piirteitä että tekstieditorin käyttö ohjelmointitehtävissä on hankalaa. Netbeansin lisäksi sopivia ohjelmointiympäristöjä ovat Eclipse ja IntelliJ, niille ei kuitenkaan tule ohjeita.
 
-Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan _new > other > Unit Tests > JUnit test > next_. Annetaan testiluokalle nimi, esim. MatkakorttiTest. Huomaa, että testiluokan nimen on pakko päpäättyä sanaan Test). 
+Seuraavaksi aloitetaan testien luominen. Klikataan projektia hiiren oikealla näppäimellä ja valitaan _new > other > Unit Tests > JUnit test > next_. Annetaan testiluokalle nimi, esim. MaksukorttiTest. Huomaa, että testiluokan nimen on pakko päpäättyä sanaan Test). 
 
 Jos toimit oikein testi ilmestyy projektin sisälle kohdan Test Packages alle:
 
