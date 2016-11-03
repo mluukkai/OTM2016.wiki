@@ -133,4 +133,6 @@ Muista, että on tärkeää testata tarkasti "rajatapaukset". Metodissa _etene_ 
 * eteneminen siten, että kuukausi vaihtuu
 * eteneminen siten, että vuosi vaihtuu
 
+Testit voivat olettaa, että Paiva-oliot alustetaan siten, että _kuukausi_ ja _paiva_ saavat järkevät arvot, eli esim. kuukauden arvo on väliltä 1-12.
+
 **Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
