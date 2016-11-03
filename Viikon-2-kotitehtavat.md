@@ -12,6 +12,8 @@ Muut tehtävät (ellei tehtävässä muuta sanota) palautetaan tulemalla paikall
 
 Kurssin ohjelmointiin liittyvät tehtävät palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
 
+**TMC-tehtävien deadline on perjantai 11.11. klo 23:59**
+
 Jos et ole vielä asentanut TMC:tä, tee asennus seuraten Ohjelmoinnin perusteiden kurssisivun [https://www.cs.helsinki.fi/group/java/s16/](https://www.cs.helsinki.fi/group/java/s16/) ohjetta,
 
 Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurssiksi _hy-otm-s2016_. Kun teet käyttäjätunnusta TMC:hen, käytä opiskelijanumeroasi käyttäjätunnuksena.
@@ -24,7 +26,6 @@ Lisää testiausnappi painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh2-1.png)
 
-### muut tehtävät
 
 ## 1
 
@@ -70,8 +71,6 @@ Tehtävää ei palauteta mitenkään. Voit merkitä tehtävän, jos osaat yllä 
 
 ## 4
 
-Tätä tehtävää varten tarvitset _cs-tunnuksen_, eli käyttöluvan laitoksen koneille. Jos sinulla ei jo ole lupaa, toimi [ohjeen](https://www.cs.helsinki.fi/tietotekniikka/k-ytt-luvat) mukaan. Huomaa, että luvan saamiseen menee noin vuorokausi.
-
 Ota ssh-yhteys linuxpalvelimeen _melkki.cs.helsinki.fi_ tai _melkinpaasi.cs.helsinki.fi_. Linuxilla ja macilla yhteys otetaan komentoriviltä komennolla _ssh kayttajatunnus@palvelimenosoite_. Windowsilla ssh-yhteyden ottaminen onnistuu esimerkiksi[putty:llä](http://www.putty.org).
 
 Kirjauduttuasi laitoksen palvelimelle, tee seuraavat toimenpiteet:
@@ -99,6 +98,8 @@ Paikanpäällä tehtävissä laskareissa tutustutaan komentoon _mvn_
 Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
 
 **Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**TMC-tehtävien deadline on perjantai 11.11. klo 23:59**
 
 Jos et jo tehny Netbeansiin nappia testien suorittamiseen tee se nyt [tätä ohjetta](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#nappi-testien-suoritukseen) seuraten.
 
