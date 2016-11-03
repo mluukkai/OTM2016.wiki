@@ -4,7 +4,7 @@ Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi p
 
 Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai/OTM2016/tree/master/luennot/luento2.pdf?raw=true) 16-43 asiaa. Tehtävissä 3-4 tutustutaan komentorivin käyttöön. Tehtävissä 5-7 tehdään [viikon 1 laskareista](https://github.com/mluukkai/OTM2016/wiki/Viikon-1-paikanpaalla-tehtavat) tuttuja yksikkötestejä.
 
-## tehtävien palauttaminen
+## Tehtävien palauttaminen
 
 Muut tehtävät (ellei tehtävässä muuta sanota) palautetaan tulemalla paikalle laskaritilaisuuteen.
 
@@ -22,7 +22,7 @@ Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurs
 
 Kurssin testaustehtäviä varten kannattaa Netbeansiin lisätä aktiivisen projektin testit suorittava nappi. Kyseessä on samanlainen "musta silmä" kuin TMC-pluginin lisäämä testien suoritusnappi. TMC:n lisäämä nappi ajaa toki myös testit, mutta sen myös ehdottaa aina testien läpi mennessä tehtävien palauttamista palvelimelle. Tarkoitus on kuitenkin tehdä palautus vasta kun kaikki testit ovat valmiina.
 
-Lisää testiausnappi painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja valitsemalla Customize, ja etsimällä nappi avautuvalta listalta:
+Lisää testausnappi painamalla työkalupalkin kohdalla hiiren oikeaa nappia ja valitsemalla Customize, ja etsimällä nappi avautuvalta listalta:
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh2-1.png)
 
@@ -95,7 +95,7 @@ Paikanpäällä tehtävissä laskareissa tutustutaan komentoon _mvn_
 
 ## 5
 
-Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 90 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko4/#90lukutilasto)
+Tee mahdollisimman kattavat testit Ohjelmoinnin perusteiden tehtävän 92 luokalle [Lukutilasto](http://www.cs.helsinki.fi/group/java/s16-materiaali/viikko4/#92lukutilasto)
 
 **Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
 
