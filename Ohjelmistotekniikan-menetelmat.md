@@ -1,6 +1,6 @@
 ## Tärkeät linkit
 
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) 
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 
@@ -18,7 +18,7 @@
 |  15.11. | Luokkakaavio | |
 |  22.11. | Sekvenssikaavio | |
 |  29.11. | Ohjelmiston suunnittelu | |
-|  5.12.  | **luento ma klo 14-16 CK110** | |
+|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu jatkuu | |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
