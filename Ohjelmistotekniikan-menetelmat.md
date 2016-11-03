@@ -9,7 +9,7 @@
 * Kurssin IRC-kanava: #otm16
  * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
-## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo xxx
+## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo 14-16 CK110
 
 | pvm | aihe | monisteen sivut |
 |-----|------|-----------------|
@@ -18,7 +18,7 @@
 |  15.11. | Luokkakaavio | |
 |  22.11. | Sekvenssikaavio | |
 |  29.11. | Ohjelmiston suunnittelu | |
-|  5.12.  | _itsenäisyyspäivä_  | |
+|  5.12.  | luento ma klo 14-16 CK110 | |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
