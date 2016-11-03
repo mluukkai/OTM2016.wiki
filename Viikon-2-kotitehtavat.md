@@ -1,10 +1,8 @@
-# DRAFT
-
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat)
 
 **HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
 
-Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai/OTM2015/tree/master/luennot/luento1.pdf?raw=true) xx-yy asiaa. Tehtävissä 3-4 tutustutaan komentorivin käyttöön. Tehtävissä 5-7 tehdään [viikon 1 laskareista](https://github.com/mluukkai/OTM2016/wiki/Viikon-1-paikanpaalla-tehtavat) tuttuja yksikkötestejä.
+Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai/OTM2016/tree/master/luennot/luento2.pdf?raw=true) 16-43 asiaa. Tehtävissä 3-4 tutustutaan komentorivin käyttöön. Tehtävissä 5-7 tehdään [viikon 1 laskareista](https://github.com/mluukkai/OTM2016/wiki/Viikon-1-paikanpaalla-tehtavat) tuttuja yksikkötestejä.
 
 ## tehtävien palauttaminen
 
