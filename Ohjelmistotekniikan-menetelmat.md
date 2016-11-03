@@ -18,7 +18,7 @@
 |  15.11. | Luokkakaavio | |
 |  22.11. | Sekvenssikaavio | |
 |  29.11. | Ohjelmiston suunnittelu | |
-|  5.12.  | luento ma klo 14-16 CK110 | |
+|  5.12.  | **luento ma klo 14-16 CK110** | |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
