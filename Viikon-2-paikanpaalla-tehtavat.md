@@ -1,9 +1,10 @@
-# KESKEN
+# KESKEN ÄLÄ TEE VIELÄ...
 
 ## 1 Maksukortti ja kassapääte: testit kortille
 
-Ohjelmoinnin perusteiden viikolla [5 tehtävissä 97](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko5/#97maksukortti_ja_kassapaate)
- toteutettiin "tyhmä" Maksukortti ja Kassapääte. 
+**Tämän viikon tehtävien tekeminen onnistuu helpoiten laitoksen koneilla tai Linuxeilla ja Maceilla. Windowsilla voi olla haasteellisempaa. Jos teet omalla koneella, joudut ehkä asentamaan jotain...**
+
+Ohjelmoinnin perusteiden viikolla [5 tehtävissä 101](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#101maksukortti_ja_kassapaate) toteutettiin "tyhmä" Maksukortti ja Kassapääte. 
 
 Rahan käsittely double-tyyppisenä on hiukan ongelmallista. Seuraavassa rahaa käsitellän kokonaislukuna ja kaikki rahamäärät talletetaan eurojen sijasta sentteinä.
 
@@ -121,28 +122,30 @@ public class Kassapaate {
 
 ```
 
-Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/Unicafe.zip) zip-pakattu projekti, jossa Maksukortti ja Kassapääte ovat valmiina. Pura paketti ja avaa projekti NetBeansilla.
+Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
+
+Jos et tehnyt tehtävää, avaa terminaali (joka löytyy avaamalla vasemman yläkulman etsintäikkuna ja kirjoittamalla _terminal_) ja toimi tehtävän bulletlistan mukaan.
+
+Avaa projekti NetBeansilla.
 
 Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testit voidaan suorittaa _komentoriviltä_.
 * avaa terminaali (joka löytyy avaamalla vasemman yläkulman etsintäikkuna ja kirjoittamalla _terminal_)
-* selvitä missä _hakemistossa_ NetBeans-projektisi sijaitsee
-  * tämä onnistuu esim. klikkaamalla NB:stä projektin nimeä oikealla hiiren napilla, ja valitsemalla _properties_ ja _sources_:
-
-![](https://github.com/mluukkai/OTM2015/blob/master/kuvat/unicafe1.png)
-
-* anna terminaalissa komento _cd /kopioi/tahan/projektin/hakemisto_
+* mene hakemistoon, jossa projekti sijaitsee
 * suorita testit antamalla komento _mvn test_
   * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa tiedosto _pom.xml_ sijaitsee
 
-
-*Tee valmiiseen testiluokkaan MaksukorttiTest* testit jotka testaavat ainakin seuraavia asioita:
+*Tee valmiiseen testiluokkaan MaksukorttiTest* testit, jotka testaavat ainakin seuraavia asioita:
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
   * saldo vähenee oikein jos rahaa on tarpeeksi
   * saldo ei muutu jos rahaa ei ole tarpeeksi
   * metodi palauttaa true jos rahat riittivät ja muuten false
 
+Voit suorittaa testit NetBeansilla tai komentoriviltä
 
+> ## Mikä mvn?
+>
+> mavenista jotain
 
 ## 2 Testauskattavuus
 
@@ -219,3 +222,7 @@ Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun
 ## 5
 
 Varmista että kassapäätteen teksteillä on 100% lause- ja haarautumakattavuus ja että mutantteja ei jää henkiin. Negatiivisen saldon lataamiseen liittyvää mutanttia on mahdoton tappaa. Tämä johtuu siitä, että nollan lataaminen ei aiheuta saldoon muutosta, joten vaikka ehdon muuttaisi negaatioksi, nollan lataaminen toimii edelleen.
+
+## 6 refactor...
+
+## 7 moar maven...
