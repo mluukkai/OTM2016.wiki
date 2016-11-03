@@ -56,7 +56,7 @@ Etukäteen tehtävistä tehtävistä kertyy kurssipisteitä seuraavasti:
 * 10% tehtävistä 1p
 
 
-Kurssikoe Ti 20.12 kello 17.00 salissa A111. Koekeessa vastausaikaa 2 tuntia 30 minuuttia.
+Kurssikoe Ti 20.12 kello 17.00 salissa A111. Kokeessa vastausaikaa 2 tuntia 30 minuuttia.
 
 ## Kirjallisuus ja materiaali
 
