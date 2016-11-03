@@ -11,3 +11,8 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * materiaalia:
   * [JUnit-ohje](https://github.com/mluukkai/OTM2016/wiki/JUnit-ohje)
+
+## viikko 2
+
+* tehtävät:
+  * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat)
