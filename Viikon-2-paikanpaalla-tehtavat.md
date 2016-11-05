@@ -208,11 +208,17 @@ Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/inde
 
 **Jos maksukortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
 
-## Maven-projektin hakemistorakenne
+## 3 Maven-projektin hakemistorakenne
 
-src, pom.xml, target
+Mvten-projektien hakemiston rakenne noudattaa aina samaa logiikkaa. Hakemiston juuressa on projektin konfiguraatiot sisältävä tiedosto _pom.xml_. Ohjelman lähdekoodi on hakemistossa _src/java_ ja testit hakemistossa _src/test_. Hakemistoon _target_ generoituvat kaikki maven-komentojen aikaansannokset. 
 
-## 3 Testien testaaminen
+Suorita komento _mvn clean_. Komento poistaa hakemiston _target_. 
+
+Suorita projektin koodin käännöksen suorittava komento _mvn compile_. Tutki mitä hakemiston _target_ sisälle syntyy.
+
+Suorita testit komennolla _mvn test. Tutki mitä hakemistosta _target_ löytyy komennon suorittamisen jälkeen.
+
+## 4 Testien testaaminen
 
 Pelkkä koodirivien kattaminen testeillä ei riitä.
 
@@ -238,23 +244,23 @@ Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksess
 
 Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/pit__
 
-tai vaihtoehtoisesti ollessasi projektihakemistossa antamalla komentoriviltä komennot <code> mvn test</code> ja <code>mvn org.pitest:pitest-maven:mutationCoverage</code>
+Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen antamalla komentoriviltä komento <code>mvn org.pitest:pitest-maven:mutationCoverage</code>
 
 Edellinen onnistuu myös yhdellä komennolla <code>mvn test org.pitest:pitest-maven:mutationCoverage</code>
 
-Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikaleima/index.html__. Aikaleima on numerosarja joka kertoo suoritushetken, tyyliin 201511181742 (testi ajettu 18.11.2015 klo 1742). Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/pit-reports/aikaleima/index.html__. Kun ajat mutaatiotestit uudelleen, muista avat oikea raportti!
+Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikaleima/index.html__. Aikaleima on numerosarja joka kertoo suoritushetken, tyyliin 201611051742 (testi ajettu 5.11.2016 klo 1742). Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/pit-reports/aikaleima/index.html__. Kun ajat mutaatiotestit uudelleen, muista avat oikea raportti!
 
-Voit poistaa vanhat raportit painamalla vasara+harja-symbolia (clean and build) tai komentoriviltä komennolla <code>mvn clean</code>
+Voit poistaa vanhat raportit komentoriviltä komennolla <code>mvn clean</code>
 
 Raportista näet mitkä mutantit jäävät henkiin. 
 
 **Yritä parantaa testejäsi siten, että lausekattavuus säilyy ja kaikki mutantit kuolevat.**
 
-## 4 Kassapäätteen testit
+## 5 Kassapäätteen testit
 
 Laajennetaan Unicafen testaus kattamaan myös kassapääte.
 
-*Tee testiluokka KassapaateTest (samaan pakkaukseen, missä MaksukortiTest jo on!) ja tee testit jotka testaavat ainakin seuraavia asioita:*
+*Tee testiluokka _KassapaateTest_ ja tee testit jotka testaavat ainakin seuraavia asioita:*
 * luodun kassapäätteen rahamäärä ja myytyjen lounaiden määrä on oikea (rahaa 1000, lounaita myyty 0)
 * käteisosto toimii sekä edullisten että maukkaiden lounaiden osalta
   * jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
@@ -268,12 +274,8 @@ Laajennetaan Unicafen testaus kattamaan myös kassapääte.
   * kassassa oleva rahamäärä ei muutu kortilla ostettaessa
 * kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
-Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin seuraavalla viikolla.
+Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin myöhemmin kurssilla.
 
-## 5
+## 6
 
 Varmista että kassapäätteen teksteillä on 100% lause- ja haarautumakattavuus ja että mutantteja ei jää henkiin. Negatiivisen saldon lataamiseen liittyvää mutanttia on mahdoton tappaa. Tämä johtuu siitä, että nollan lataaminen ei aiheuta saldoon muutosta, joten vaikka ehdon muuttaisi negaatioksi, nollan lataaminen toimii edelleen.
-
-## 6 refactor...
-
-## 7 moar maven...
