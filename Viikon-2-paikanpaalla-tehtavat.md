@@ -132,8 +132,9 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 * avaa terminaali (joka löytyy avaamalla vasemman yläkulman etsintäikkuna ja kirjoittamalla _terminal_)
 * mene hakemistoon, jossa projekti sijaitsee
 * suorita testit antamalla komento _mvn test_
-  * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa tiedosto _pom.xml_ sijaitsee
-
+  * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa tiedosto 
+_pom.xml_ sijaitsee
+  * muista, että näet hakemiston sisällön komennolla _ls_
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit, jotka testaavat ainakin seuraavia asioita:
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
