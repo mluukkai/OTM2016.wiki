@@ -193,12 +193,14 @@ Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertu
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>cobertura-maven-plugin</artifactId>
-                <version>2.6</version>
+                <version>2.7</version>
             </plugin>
             ...
         </plugins>
     </build>
 ``` 
+
+**HUOM** tarkista, että pluginin versio on 2.7. Jos latasit projektin itsellesi ennen sunnuntaita, voi versio olla väärä.
 
 Suorita _cobertura_ suoritetaan komentoriviltä (projektihakemistossa ollessasi) komento <code>mvn cobertura:cobertura</code>
 
