@@ -119,7 +119,6 @@ public class Kassapaate {
         return edulliset;
     }
 }
-
 ```
 
 Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
@@ -132,8 +131,7 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 * avaa terminaali (joka löytyy avaamalla vasemman yläkulman etsintäikkuna ja kirjoittamalla _terminal_)
 * mene hakemistoon, jossa projekti sijaitsee
 * suorita testit antamalla komento _mvn test_
-  * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa tiedosto 
-_pom.xml_ sijaitsee
+  * huomaa, että komento _mvn_ tulee antaa aina projektin juurihakemistossa, eli samassa hakemistossa, jossa sijaitsee tiedosto _pom.xml_
   * muista, että näet hakemiston sisällön komennolla _ls_
 
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit, jotka testaavat ainakin seuraavia asioita:
@@ -145,19 +143,64 @@ _pom.xml_ sijaitsee
 
 Voit suorittaa testit NetBeansilla tai komentoriviltä
 
-> ## Mikä mvn?
->
-> mavenista jotain
+## Maven
+
+Suoritimme testit komentoriviltä komennolla _mvn test_. Mistä on kyse? Maksukortin sisältämä projekti on määritelty [maven](https://maven.apache.org)-formaatissa. Maven on työkalu, jonka avulla voidaan hallita Javalla tehtyjen ohjelmien kääntämistä, testien suorittamista ja paljon muuitakin työvaiheita, kuten pian tulemme näkemään. Ohjelmoinnin perusteiden ja jatkokurssien tehtäviä ei ole määritelty mavenilla vaan hieman vanhemmassa [ant](http://ant.apache.org)-formaatissa. Maven on kuitenkin nykyään suositeltavampi, ja tekee monet asiat käyttäjän kannalta helpommaksi. 
+
+Maven-projektien juuressa on tiedosto _pom.xml_, joka sisältää projektin konfiguraatiot. Katso miltä tiedosto näyttää. Tiedosto löytyy NetBeansista kohdan _project files_ alta.
+
+Tiedostossa on määritelty, että projektilla on testejä suoritettaessa _riippuvuutena_ JUnit-kirjaston versio 4.10:
+
+``` java
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.10</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+```
+
+Tiedostossa _plugin_-osoissa on määritelty, että koodi käänetään javan uusinta versiota, eli "java kasia" käyttäen. Maven käyttää java kasista versionumeroa 1.8:
+
+``` java
+    <build>
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+                <version>2.5</version>
+            </plugin>
+            ...
+        </plugins>
+    </build>
+``` 
 
 ## 2 Testauskattavuus
 
-Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi  on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuun. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaarjoa koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentijen valintatilanteita. 
+Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuun. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaarjoa koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentijen valintatilanteita. 
 
-Projektitiedostoon on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden.
+Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden. Määrittely on tiedoston pom.xml osiossa _plugins_:
 
-Kattavuuden mittaus suoritetaan klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/cobertura__
+``` java
+    <build>
+        <plugins>
+            ...
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>cobertura-maven-plugin</artifactId>
+                <version>2.6</version>
+            </plugin>
+            ...
+        </plugins>
+    </build>
+``` 
 
-Kokeile myös miten cobertura suoritetaan antamalla komentoriviltä (projektihakemistossa ollessasi) komento <code>mvn cobertura:cobertura</code>
+Suorita _cobertura_ suoritetaan komentoriviltä (projektihakemistossa ollessasi) komento <code>mvn cobertura:cobertura</code>
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/site/cobertura/index.html__ 
 
