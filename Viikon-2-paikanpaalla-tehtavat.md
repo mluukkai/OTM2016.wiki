@@ -206,6 +206,10 @@ Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/inde
 
 **Jos maksukortin koodissa on vielä rivejä tai haarautumia (merkitty punaisella) joille ei ole testiä, kirjoita sopivat testit.**
 
+## Maven-projektin hakemistorakenne
+
+src, pom.xml, target
+
 ## 3 Testien testaaminen
 
 Pelkkä koodirivien kattaminen testeillä ei riitä.
