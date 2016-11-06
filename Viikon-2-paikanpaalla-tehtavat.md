@@ -202,7 +202,7 @@ Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertu
 
 **HUOM** tarkista, että pluginin versio on 2.7. Jos latasit projektin itsellesi ennen sunnuntaita, voi versio olla väärä.
 
-Suorita _cobertura_ suoritetaan komentoriviltä (projektihakemistossa ollessasi) komento <code>mvn cobertura:cobertura</code>
+_cobertura_ suoritetaan komentoriviltä (projektihakemistossa ollessasi) komennolla <code>mvn cobertura:cobertura</code>
 
 Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/index.html__. Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komennon __chromium-browser target/site/cobertura/index.html__ 
 
@@ -210,7 +210,7 @@ Tulokset tulevat projektihakemistosi alihakemistoon __target/site/cobertura/inde
 
 ## 3 Maven-projektin hakemistorakenne
 
-Mvten-projektien hakemiston rakenne noudattaa aina samaa logiikkaa. Hakemiston juuressa on projektin konfiguraatiot sisältävä tiedosto _pom.xml_. Ohjelman lähdekoodi on hakemistossa _src/java_ ja testit hakemistossa _src/test_. Hakemistoon _target_ generoituvat kaikki maven-komentojen aikaansannokset. 
+Maven-projektien hakemiston rakenne noudattaa aina samaa logiikkaa. Hakemiston juuressa on projektin konfiguraatiot sisältävä tiedosto _pom.xml_. Ohjelman lähdekoodi on hakemistossa _src/java_ ja testit hakemistossa _src/test_. Hakemistoon _target_ generoituvat kaikki maven-komentojen aikaansannokset. 
 
 Suorita komento _mvn clean_. Komento poistaa hakemiston _target_. 
 
@@ -241,8 +241,6 @@ Seuraavassa PIT:in sivulta otettu selitys joka kertoo mistä mutaatiotestauksess
 > The quality of your tests can be gauged from the percentage of mutations killed.
 
 > To put it another way - PIT runs your unit tests against automatically modified versions of your application code. When the application code changes, it should produce different results and cause the unit tests to fail. If a unit test does not fail in this situation, it may indicate an issue with the test suite. 
-
-Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen klikkaamalla NB:stä projektin kohdalla oikeaa nappia ja valitsemalla __custom/pit__
 
 Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen antamalla komentoriviltä komento <code>mvn org.pitest:pitest-maven:mutationCoverage</code>
 
