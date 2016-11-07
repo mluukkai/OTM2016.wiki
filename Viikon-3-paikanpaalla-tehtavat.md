@@ -162,13 +162,33 @@ Seuraava kuva havainnollistaa sitä, miten tiedoston muutosten tilat vaihtuvat g
 
 ![](http://www.cs.tut.fi/~opersk/S2015/kuvat/git-tyonkulku.png)
 
+## git commit
+
+Jokainen komennon _git commit_ suorittaminen siis synnyttää repositorioon uuden commitin, eli uuden "tilan". Komennolla <code>git log</code> on mahdollista nähdä mitä committeja repositorio sisältää:
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git log
+commit 50c786fdc41104cdfe3e60845df40820feb33d40
+Author: Matti Luukkainen <mluukkai@iki.fi>
+Date:   Mon Nov 7 18:18:19 2016 +0200
+
+    lisäys ja muutos
+
+commit 0e12cfa5de9186eb948ac446c6b3f240ff11189d
+Author: Luukkainen Matti <mluukkai@melkinpaasi.cs.helsinki.fi>
+Date:   Mon Nov 7 16:11:33 2016 +0200
+
+    tiedosto.txt luotu
+mluukkai@melkinpaasi:~/otm_viikko3$
+</pre>
+
+Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tunnisteita käytetään, jos on esim tarvetta palata johonkin vanhan commitin tilaan. 
+
 ## tehtäviä
 
 Lisää tiedostoja, muuta niitä, lisää hakemistoja. Poista kamaa
 
 ## .gitignore
-
-## git log
 
 ## Github
 
