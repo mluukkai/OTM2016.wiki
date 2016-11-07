@@ -2,7 +2,7 @@
 
 ## 1
 
-Laajennetaan toissaviikolla aloitettua monopolin luokkamallia. Ota pohjaksi oma toissaviikkoinen ratkaisusi tai esimerkkivastaus.
+Laajennetaan edellisellä viikolla aloitettua monopolin luokkamallia. Ota pohjaksi oma toissaviikkoinen ratkaisusi tai esimerkkivastaus.
 
 Voit olettaa, että kyseessä on tietokonepelinä toteutettava monopoli.
 
