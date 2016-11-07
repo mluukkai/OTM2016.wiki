@@ -186,11 +186,21 @@ Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tun
 
 ## tehtäviä
 
-Lisää tiedostoja, muuta niitä, lisää hakemistoja. Poista kamaa
+Muista käyttää komentoa _git status_ mahdollisimman usein!
+
+Luo tiedosto _kolmas.txt_. Lisää se commitoitavaksi ja commitoi. 
+
+Muuta tiedostojen _toinen.txt_ ja _kolmas.txt_ sisältöä ja commitoi muutokset.
+
+Luo hakemisto _stuff_ ja sen sisälle jokin tiedosto. Lisää muutokset committoitavaksi ja committoi. Huomaa, että hakemiston lisääminen riittää, sen sisältämät tiedostot tulevat automaattisesti lisätyksi.
 
 ## .gitignore
 
+Lisää Unicafe projekti. Emme halua hakemistoa target versionhallintaan. luodaan gitignore
+
 ## Github
+
+
 
 ### remote add
 
