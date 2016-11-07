@@ -167,10 +167,10 @@ public class Main {
 
 Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aikaansaamat olioiden luomiset ja metodien kutsut!
 
-## 6. 
+## 5. 
 
 Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
 
-## 7. 
+## 6. 
 
 Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
