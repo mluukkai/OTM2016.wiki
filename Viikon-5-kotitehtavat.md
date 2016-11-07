@@ -2,6 +2,31 @@
 
 ## 1
 
+Laajennetaan toissaviikolla aloitettua monopolin luokkamallia. Ota pohjaksi oma toissaviikkoinen ratkaisusi tai esimerkkivastaus.
+
+Voit olettaa, että kyseessä on tietokonepelinä toteutettava monopoli.
+
+Seuraavassa asioita, jotka pitäisi tulla mallissa esille.
+
+Ruutuja on useampaa eri tyyppiä:
+* aloitusruutu
+* vankila
+* sattuma ja yhteismaa
+* asemat ja laitokset
+* normaalit kadut (joihin liittyy nimi)
+
+Monopolipelin täytyy tuntea sekä aloitusruudun että vankilan sijainti.
+
+Jokaiseen ruutuun liittyy jokin toiminto. 
+
+Sattuma- ja yhteismaaruutuihin liittyy kortteja, joihin kuhunkin liittyy joku toiminto. 
+
+Toimintoja on useanlaisia. Ei ole vielä tarvetta tarkentaa toiminnon laatua.
+
+Normaaleille kaduille voi rakentaa korkeintaan 4 taloa tai yhden hotellin. Kadun voi omistaa joku pelaajista. Pelaajilla on rahaa. 
+
+## 2
+
 [Toisissa laskareissa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat) oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
 
 Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
@@ -13,7 +38,6 @@ Huomioi luennon 3 kalvon 31 toteamus:
 > yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee
 
 Muista keskittyä olioiden välisiin pysyviin yhteyksiin. **Älä yritä sisällyttää toiminnallisuutta luokkakaavioon** (vrt luennon 3 kalvo 26 ja luennon 4 kalvo 22).
-
 
 ## 3 
 
