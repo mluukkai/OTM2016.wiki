@@ -1,8 +1,6 @@
-# DRAFT
+# KESKEN, ÄLÄ TEE VIELÄ!!!
 
 ## 1 
-
-**Jakaantukaa 3-5 hengen ryhmiin**
 
 Oluen verkkomyynti sallitaan Suomessa vuodesta 2016 alkaen. Kumpula Biershopin toimitusjohtaja Arto Vihavainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Arton visio sovelluksesta on seuraava:
 
@@ -221,8 +219,6 @@ public class Lataajalaite {
         k.uusiAika(pvm, kk);
     }
 }
-
-
 
 public class Lukijalaite {
     private double RATIKKA = 1.5;
