@@ -16,10 +16,59 @@ Nykyään suosituin versionhallintaohjelmisto on [git](https://git-scm.com). Tut
 
 Avaa terminaali ja luo sinne sopiva hakemisto. Mene hakemistoon.
 
-Luodaan hakemistosta paikallinen _git repositorio_ antamalla komento 
+### repositorio
 
-<code>
-git init
-</code>
+Luodaan hakemistosta paikallinen _git-repositorio_ antamalla komento <code>git init</code>
+
+Git ilmoittaa alustaneensa repositorion:
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git init
+Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_viikko3/.git/
+</pre>
+
+Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
+
+Luo hakemistoon tiedosto, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ touch tiedosto.txt
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	tiedosto.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+mluukkai@melkinpaasi:~/otm_viikko3$
+</pre>
+
+Git ilmoittaa, että on olemassa tiedosto, joka on tilassa _untracked_, eli tiedostoa ei ole lisätty versionhallinnan pariin.
+
+Kuten komennon tuloste kertoo, tiedoston lisääminen gitin alaisuuteen (...to include in what will be committed) tapahtuu komennolla <code>git add tiedosto.txt</code>
+
+Suorita komennon jälkeen jälleen < code >git status</code>:
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+
+Initial commit
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+
+	new file:   tiedosto.txt
+</pre>
+
+Git kertoo nyt, että _tiedosto.txt_ on niiden muutosten joukossa, jotka voidaan _commitoida_
+
+### commit
+
+
 
 ## Github
