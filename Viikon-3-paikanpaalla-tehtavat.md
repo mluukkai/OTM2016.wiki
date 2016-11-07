@@ -14,6 +14,27 @@ Nykyään suosituin versionhallintaohjelmisto on [git](https://git-scm.com). Tut
 
 ## Gitin alkeet
 
+## own shit
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git commit -m"tiedosto.txt luotu"
+[master (root-commit) 0e12cfa] tiedosto.txt luotu
+ Committer: Luukkainen Matti <mluukkai@melkinpaasi.cs.helsinki.fi>
+Your name and e-mail address were configured automatically, based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 tiedosto.txt
+</pre>
+
 Avaa terminaali ja luo sinne sopiva hakemisto. Mene hakemistoon.
 
 ### repositorio
@@ -29,7 +50,7 @@ Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_vii
 
 Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
 
-Luo hakemistoon tiedosto, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>
+Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>
 
 <pre>
 mluukkai@melkinpaasi:~/otm_viikko3$ touch tiedosto.txt
@@ -69,6 +90,65 @@ Git kertoo nyt, että _tiedosto.txt_ on niiden muutosten joukossa, jotka voidaan
 
 ### commit
 
+Commitoimisella tarkoitetaan tiedostojen ja niihin liittyvien muutosten tallentamista git-repositorioon.
 
+Suoritetaan commitointi antamalla komento <code>git commit -m"tiedosto.txt luotu"</code>
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git commit -m"tiedosto.txt luotu"
+[master (root-commit) 0e12cfa] tiedosto.txt luotu
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 tiedosto.txt
+</pre>
+
+Suorita jälleen komento <code>git status</code>
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+nothing to commit, working directory clean
+</pre>
+
+Git ilmoittaa, että _working directory clean_, eli hakemistosi on samassa tilassa kuin git-repositorio.
+
+### working directory,  index/staging,  repository  
+
+Kun teet muutoksia hakemistosi alla oleviin tiedostoihin (tai hakemistoihin), kohdistuvat muutokset _working directoryyn_ eli työhakemistoon. Tee jokin muutos tiedostoon tiedosto.txt (esim. komennolla _gedit_-käynnistyvällä graafisella editorilla tai komentoriviltä toimivalla _nano_-editorilla) sekä luo hakemistoon uusi tiedosto, nimeltään _toinen.txt_
+
+Suoritetaan <code>git status</code>
+
+<pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   tiedosto.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	toinen.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+</pre>
+
+Git ilmoittaa nyt, että uusi tiedosto on _untracked_ ja että aiemmassa tiedostossa on muutoksia jotka eivät ole _staged for commit_.
+
+
+## tehtäviä
+
+Lisää tiedostoja, muuta niitä, lisää hakemistoja. Poista kamaa
+
+## .gitignore
+
+## git log
 
 ## Github
+
+### remote add
+
+### push
+
+### git clone
