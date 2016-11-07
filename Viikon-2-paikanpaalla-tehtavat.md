@@ -162,7 +162,7 @@ Tiedostossa on määritelty, että projektilla on testejä suoritettaessa _riipp
     </dependencies>
 ```
 
-Tiedostossa _plugin_-osoissa on määritelty, että koodi käänetään javan uusinta versiota, eli "java kasia" käyttäen. Maven käyttää java kasista versionumeroa 1.8:
+Tiedostossa _plugin_-osiossa on määritelty, että koodi käännetään javan uusinta versiota, eli "java kasia" käyttäen. Maven käyttää java kasista versionumeroa 1.8:
 
 ``` java
     <build>
@@ -182,7 +182,7 @@ Tiedostossa _plugin_-osoissa on määritelty, että koodi käänetään javan uu
 
 ## 2 Testauskattavuus
 
-Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuun. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaarjoa koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentijen valintatilanteita. 
+Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuus. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaaroja koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komenttien valintatilanteita. 
 
 Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden. Määrittely on tiedoston pom.xml osiossa _plugins_:
 
@@ -222,9 +222,9 @@ Suorita testit komennolla _mvn test. Tutki mitä hakemistosta _target_ löytyy k
 
 Pelkkä koodirivien kattaminen testeillä ei riitä.
 
-On mahdollista kirjoittaa testejä jotka "koskevat" kaikkia koodirivejä mutta eivät testaa oikein mitän järkevää. Pelkän suuren kattavuuden tavoittelun lisäksi on siis tärkeä muistaa testata:
+On mahdollista kirjoittaa testejä jotka "koskevat" kaikkia koodirivejä mutta eivät testaa oikein mitään järkevää. Pelkän suuren kattavuuden tavoittelun lisäksi on siis tärkeä muistaa testata:
 
-* normaali toimina
+* normaali toiminta
 * poikkeuksellinen toiminta
 * virhetilanteet
 
@@ -246,7 +246,7 @@ Mutaatiotestaa ohjelmasi *suorittamalla ensin testit* ja sen jälkeen antamalla 
 
 Edellinen onnistuu myös yhdellä komennolla <code>mvn test org.pitest:pitest-maven:mutationCoverage</code>
 
-Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikaleima/index.html__. Aikaleima on numerosarja joka kertoo suoritushetken, tyyliin 201611051742 (testi ajettu 5.11.2016 klo 1742). Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/pit-reports/aikaleima/index.html__. Kun ajat mutaatiotestit uudelleen, muista avat oikea raportti!
+Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikaleima/index.html__. Aikaleima on numerosarja joka kertoo suoritushetken, tyyliin 201611051742 (testi ajettu 5.11.2016 klo 1742). Avaa tulokset web-selaimella. Firefoxilla tämä tapahtuu komennolla __open file__. Voit myös avata selaimen terminaalissa menemällä ensin projektihakemistoon ja antamalla komento __chromium-browser target/pit-reports/aikaleima/index.html__. Kun ajat mutaatiotestit uudelleen, muista avata oikea raportti!
 
 Voit poistaa vanhat raportit komentoriviltä komennolla <code>mvn clean</code>
 
