@@ -136,6 +136,31 @@ no changes added to commit (use "git add" and/or "git commit -a")
 
 Git ilmoittaa nyt, että uusi tiedosto on _untracked_ ja että aiemmassa tiedostossa on muutoksia jotka eivät ole _staged for commit_.
 
+Toimitaan ohjeen mukaan eli lisätään muutokset ja uusi tiedosto commitoitavien joukkoon. Molempien tiedostojen yhtäaikainen "addaaminen" onnistuu komennolla <code>git add .</code>
+
+Tarkistetaan taas tilanne koennolla <code>git status</code>
+
+<code>
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+
+	modified:   tiedosto.txt
+	new file:   toinen.txt
+</code>
+
+Sekä muutos että uusi tiedosto ovat nyt valmiina committoitavaksi. 
+
+Committointi onnistuu komennolla <code>git commit</code>. Kuten edelliselläkin kerralla, annetaan komennolle parametrina _commit-viesti_, eli merkkijono, joka kuvaa mitä muutoksia uusi commit tuo edelliseen nähden.
+
+<code>git commit -m"muutos ja lisäys"</code>
+
+Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen kolmessa eri tilassa. Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain working directoryssä ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat "staging"-alueella. Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden "commitin". 
+
+Seuraava kuva havainnollistaa sitä, miten tiedoston muutosten tilat vaihtuvat git-komentoja tekemällä.
+
+![](http://www.cs.tut.fi/~opersk/S2015/kuvat/git-tyonkulku.png)
 
 ## tehtäviä
 
