@@ -1,0 +1,176 @@
+# PAHASTI KESKEN, ÄLÄ TEE
+
+## 1
+
+[Toisissa laskareissa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat) oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
+
+Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
+
+Etene samaan tapaan kuin luennon elokuvateatteri- ja kampaamoesimerkeissä, eli etsi ensin luokkakandidaatit keräämällä viikon 2 laskareissa olevassa tehtäväkuvauksessa esiintyvät substantiivit. Karsi sen jälkeen ylimääräiset luokkakandidaatit, eli attribuutit, synonyymit, tekemistä tarkoittavat sanat ja asiaan kuulumattomat. Tämän jälkeen mieti minkälaisia yhteyksiä luokkien olioilla on. Lopuksi tarkenna yhteydet osallistumisrajoitteilla sekä nimeä yhteydet ja roolit tarvittaessa. 
+
+Huomioi luennon 3 kalvon 31 toteamus:
+
+> yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee
+
+Muista keskittyä olioiden välisiin pysyviin yhteyksiin. **Älä yritä sisällyttää toiminnallisuutta luokkakaavioon** (vrt luennon 3 kalvo 26 ja luennon 4 kalvo 22).
+
+
+## 3 
+
+Tarkastellaan edelliseltä viikolta tuttua [matkakorttiohjelmaa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5). Tällä kertaa tehtävänä on kuvata sekvenssikaaviona main-metodin suorituksen aikaansaama toiminnallisuus. 
+
+``` java
+public class Kioski {
+    public Matkakortti ostaMatkakortti(String nimi) {
+        Matkakortti uusiKortti = new Matkakortti(nimi);                        
+        return uusiKortti;
+    }
+    
+    public Matkakortti ostaMatkakortti(String nimi, int arvo) {
+        Matkakortti uusiKortti = new Matkakortti(nimi);                      
+        uusiKortti.kasvataArvoa(arvo);
+        return uusiKortti;
+    }       
+}
+
+
+public class Matkakortti {
+    String omistaja;
+    double arvo;
+    int pvm;
+    int kk;
+    
+    public Matkakortti(String n){
+        omistaja = n;  
+        pvm = 0;  
+        kk = 0;  
+        arvo = 0;
+    }         
+    
+    public void kasvataArvoa(double a){ 
+        arvo += a; 
+    }
+    
+    public void vahennaArvoa(double a){ 
+        arvo -= a; 
+    }
+    
+    public double getArvo(){ 
+        return arvo; 
+    }   
+
+    public void uusiAika(int p, int k){
+        kk = k;
+        pvm = p;
+    }    
+}
+
+
+public class Lataajalaite {
+    public void lataaArvoa(Matkakortti k, double a) {
+        k.kasvataArvoa(a);
+    }
+    
+    public void lataaAikaa(Matkakortti k, int pvm, int kk) {
+        k.uusiAika(pvm, kk);
+    }
+}
+
+
+
+public class Lukijalaite {
+    private double RATIKKA = 1.5;
+    private double HKL = 2.1;
+    private double SEUTU = 3.5;
+    
+    public boolean ostaLippu(Matkakortti k, int tyyppi){
+        double hinta = 0;
+        if ( tyyppi == 0 ) {
+            hinta = RATIKKA;
+        } else if ( tyyppi ==1 ) {
+            hinta = HKL;
+        } else {
+            hinta = SEUTU;
+        }                        
+        
+        if ( k.getArvo()<hinta ) { 
+            return false;
+        }
+        k.vahennaArvoa(hinta);
+        
+        return true;
+    }     
+}
+
+public class HKLLaitehallinto { 
+        ArrayList<Lataajalaite> lataajat = new ArrayList();
+        ArrayList<Lukijalaite> lukijat = new ArrayList();
+
+        lisaaLataaja(Lataajalaite lataaja){ lataajat.add(lataaja); }
+
+        lisaaLukija(Lukijalaite lukija){ lukijat.add(lukija); }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        HKLLaitehallinto laitehallinto = new HKLLaitehallinto();
+
+        Lataajalaite rautatietori = new Lataajalaite();
+        Lukijalaite ratikka6 = new Lukijalaite();
+        Lukijalaite bussi244 = new Lukijalaite();   
+
+        laitehallinto.lisaaLataaja(rautatietori);
+        laitehallinto.lisaaLukija(ratikka6);
+        laitehallinto.lisaaLukija(bussi244);
+        
+        Kioski lippuLuukku = new Kioski();
+        Matkakortti artonKortti = lippuLuukku.ostaMatkakortti("Arto");
+
+        rautatietori.lataaArvoa(artonKortti, 3);
+        
+        ratikka6.ostaLippu(artonKortti, 0);
+        bussi244.ostaLippu(artonKortti, 2);   
+    }
+}
+```
+
+Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aikaansaamat olioiden luomiset ja metodien kutsut!
+
+## 4
+
+[Viime viikon laskareissa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#4) teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä “Tavara, Matkalaukku ja Lastiruuma”. Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
+
+``` java
+
+public class Main {
+    public static void main(String[] args) {
+        Tavara kirja = new Tavara("Aapiskukko", 2);
+        Tavara puhelin = new Tavara("Nokia 3210", 1);
+        Tavara tiiliskivi = new Tavara("tiiliskivi", 4);
+
+        Matkalaukku matinLaukku = new Matkalaukku(10);
+        matinLaukku.lisaaTavara(kirja);
+        matinLaukku.lisaaTavara(puhelin);
+
+        Matkalaukku pekanLaukku = new Matkalaukku(10);
+        pekanLaukku.lisaaTavara(tiiliskivi);
+
+        Lastiruuma lastiruuma = new Lastiruuma(1000);
+        lastiruuma.lisaaMatkalaukku(matinLaukku);
+        lastiruuma.lisaaMatkalaukku(pekanLaukku);
+
+        System.out.println("Ruuman matkalaukuissa on seuraavat tavarat:");
+        lastiruuma.tulostaTavarat();
+    }
+}
+```
+
+Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aikaansaamat olioiden luomiset ja metodien kutsut!
+
+## 6. 
+
+Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
+
+## 7. 
+
+Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
