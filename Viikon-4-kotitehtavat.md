@@ -13,9 +13,14 @@ Monopolia pelataan käyttäen kahta noppaa. Pelaajia on vähintään 2 ja enint�
 
 Voit olettaa, että luokat ovat pelilauta, ruutu, pelinappula, pelaaja, noppa ja itse kokonaisuutta mallintava monopoliPeli.
 
-Huomaa että isompia luokkamalleja kannattaa tehdä pala kerrallaan. Piirrä ensin vaikkapa kaikki luokat paperille. Mieti yhteyksiä esim. kahden luokan välillä kerrallaan. Jos aikaansaannos ei ole hyvä, heitä paperi roskiin ja aloita alusta. Älä vaivu epätoivoon.
+Huomaa että isompia luokkamalleja kannattaa tehdä pala kerrallaan. Piirrä ensin vaikkapa kaikki luokat paperille. Mieti yhteyksiä esim. kahden luokan välillä kerrallaan. 
 
-## 2.
+## 2
+
+Pizzeriassa voi tilata annoksia, jotka ovat joko kebab- tai pizza- annoksia. Annokseen kuuluu aina jokin juoma. Pizzoissa on 2 - 5 täytettä, joiden perusteella pizzoja täytyy pystyä etsimään verkkosivulta. Täyte voi olla joko perinteinen täyte tai päivämäärän mukaan määräytyvä sesonki-täyte, jota on saatavissa vain tiettynä aikana. Joikaisen tilauksen yhteydessä asiakkaalle merkitään leima, joka oikeuttaa 25\% alennukseen kun leimoja on kertynyt yhteensä viisi kappaletta.
+
+
+## 3.
 
 Tarkastellaan seuraavaa yliopiston kursseihin, niiden esitietovaatimuksiin, kurssitoteutuksiin sekä opettajiin liittyvä tilannetta.
 
@@ -23,14 +28,11 @@ Kurssilla voi olla esitietovaatimuksina useampi muu kurssi. Välttämättä esit
 
 Mallinna tilanne luokkakaaviona. Voit olettaa, että luokat ovat kurssi, kurssitoteutus, koe, harjoitusryhmä ja henkilökunnan jäsen. Muut tekstissä mainitut käsitteet eivät siis ole luokkia vaan yhteyksiä, yhteyden rooleja tai attribuutteja.
 
-## 3.
+## 4.
  
 Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa tilanteen kurssien Ohjelmoinnin perusteet, Ohjelmistotekniikan menetelmät ja Johdatus tietojenkäsittelytieteeseen sekä niiden tämän syksyn toteutusten osalta. Kaikkia laskariryhmiä ja opettajia ei tarvitse oliokaaviossa huomioida.
 
-## 4. 
+## 5
 
-Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
+Elokuvatietokantaan tallennetaan tietoja eri tuotantoyhtiöiden elokuvista. Elokuvalle määritetään aina sen nimi, kategoria (esim. animaatio, toiminta, seikkailu), pituus minuutteina, ikärajoitus (esim. K-13) ja lyhyt kuvaus sen juonesta. Elokuva voi olla jatko-osa toiselle elokuvalle. Elokuvaan liittyy myös lista sen tekijöistä, eli näyttelijöistä, ohjaajista ja käsikirjoittajista. Sama näyttelijä voi esiintyä elokuvassa useammassa roolissa, mutta samassa roolissa ei koskaan esiinny useampia kuin yksi näyttelijä (esim. ``Paul lapsena'' ja ``Paul aikuisena'' ovat eri rooleja). Käsikirjoittajat ja ohjaajat voivat myös näytellä elokuvissa. Kaikista elokuvan tekijöistä tallennetaan elokuvatietokantaan nimi ja syntymävuosi, sekä lista elokuvista, jota he ovat olleet tekemässä, mutta näyttelijöistä tallennetaan lisäksi lista palkinnoista, joita he ovat voittaneet tietystä roolisuorituksesta elokuvassa.
 
-## 5. 
-
-Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
