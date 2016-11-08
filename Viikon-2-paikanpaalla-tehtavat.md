@@ -122,7 +122,7 @@ public class Kassapaate {
 
 Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
 
-**HUOM: jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli hieman väärin ja on parasta että haet zip-paketin uudelleen.**
+**HUOM: jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli vöörö ja on parasta että haet zip-paketin uudelleen.**
 
 Jos et tehnyt tehtävää (tai teit sen ennen torstaita...), niin avaa terminaali ja luo sopiva hakemisto. Mene hakemistoon ja anna seuraavat komennot 
 
@@ -206,8 +206,6 @@ Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertu
         </plugins>
     </build>
 ``` 
-
-**HUOM** tarkista, että pluginin versio on 2.7. Jos latasit projektin itsellesi ennen sunnuntaita, voi versio olla väärä.
 
 _cobertura_ suoritetaan komentoriviltä (projektihakemistossa ollessasi) komennolla <code>mvn cobertura:cobertura</code>
 
