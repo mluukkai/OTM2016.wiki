@@ -188,15 +188,31 @@ Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tun
 
 Muista käyttää komentoa _git status_ mahdollisimman usein!
 
-Luo tiedosto _kolmas.txt_. Lisää se commitoitavaksi ja commitoi. 
-
-Muuta tiedostojen _toinen.txt_ ja _kolmas.txt_ sisältöä ja commitoi muutokset.
-
-Luo hakemisto _stuff_ ja sen sisälle jokin tiedosto. Lisää muutokset committoitavaksi ja committoi. Huomaa, että hakemiston lisääminen riittää, sen sisältämät tiedostot tulevat automaattisesti lisätyksi.
+* Luo tiedosto _kolmas.txt_. 
+* Lisää se commitoitavaksi ja commitoi. 
+* Muuta tiedostojen _toinen.txt_ ja _kolmas.txt_ sisältöä ja commitoi muutokset.
+* Luo hakemisto _stuff_ ja sen sisälle jokin tiedosto. 
+* Lisää muutokset committoitavaksi ja committoi. 
+  * Huomaa, että hakemiston lisääminen riittää, sen sisältämät tiedostot tulevat automaattisesti lisätyksi.
+* Katso miltä git logi näyttää
 
 ## .gitignore
 
-Lisää Unicafe projekti. Emme halua hakemistoa target versionhallintaan. luodaan gitignore
+On tilanteita, joissa emme halua tiedostojen menevän versionhallinnan. maven-projektien hakemisto _target_, joka sisältää [maven-komentojen aikaansaannokset](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat#3-maven-projektin-hakemistorakenne), on tyypillisesti hakemisto, jota emme halua versionhallinnan pariin.
+
+Git-repositorion juureen sijoitettavassa [.gitignore](https://www.atlassian.com/git/tutorials/gitignore)-tiedostossa voidaan määritellä mitä tiedostoja ja hakemistoja git jättää huomioimatta. 
+
+* Muuta viime viikon paikanpäällä tehtävässä tekemäsi hakemisto _Unicafe_ git-repositorioksi.
+  * _git init_
+* Poista hakemisto target
+* luo repositorion juureen tiedosto _.gitignore_ ja määrittele siihen ignoroitavaksi hakemisto target
+  * joko geditillä tai nanolla
+  * ohje [täältä](https://www.atlassian.com/git/tutorials/gitignore)
+* lisää hakemistoon jäänyt sisältö repositorioon
+* commitoi 
+* git status
+* suorita testit
+* git status
 
 ## Github
 
