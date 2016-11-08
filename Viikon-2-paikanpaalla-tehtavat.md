@@ -143,6 +143,7 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit, jotka testaavat ainakin seuraavia asioita:
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
+  * saldo alussa oikein
   * saldo vähenee oikein jos rahaa on tarpeeksi
   * saldo ei muutu jos rahaa ei ole tarpeeksi
   * metodi palauttaa _true_ jos rahat riittivät ja muuten _false_
