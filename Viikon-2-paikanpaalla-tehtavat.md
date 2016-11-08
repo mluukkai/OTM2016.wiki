@@ -169,7 +169,7 @@ Tiedostossa on määritelty, että projektilla on testejä suoritettaessa _riipp
     </dependencies>
 ```
 
-Tiedostossa _plugin_-osiossa on määritelty, että koodi käännetään javan uusinta versiota, eli "java kasia" käyttäen. Maven käyttää java kasista versionumeroa 1.8:
+Tiedostossa _plugin_-osiossa on määritelty, että koodi käännetään javan uusinta versiota, eli "java kasia" käyttäen. Maven käyttää java kasista numeroa 1.8 (kohdat _source_ ja _target_):
 
 ``` java
     <build>
