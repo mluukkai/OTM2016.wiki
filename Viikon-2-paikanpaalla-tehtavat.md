@@ -141,7 +141,6 @@ Olemme tähän asti suorittaneet testit NetBeansilla. Kokeillaan nyt miten testi
   * muista, että näet hakemiston sisällön komennolla _ls_
 
 *Tee valmiiseen testiluokkaan MaksukorttiTest* testit, jotka testaavat ainakin seuraavia asioita:
-* saldo alussa oikein
 * rahan lataaminen kasvattaa saldoa oikein
 * rahan ottaminen toimii:
   * saldo vähenee oikein jos rahaa on tarpeeksi
