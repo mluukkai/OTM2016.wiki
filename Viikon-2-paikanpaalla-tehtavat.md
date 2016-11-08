@@ -255,7 +255,7 @@ Tulokset tulevat projektihakemistosi alihakemistoon __target/pit-reports/aikalei
 
 Voit poistaa vanhat raportit komentoriviltä komennolla <code>mvn clean</code>
 
-Raportista näet mitkä mutantit jäävät henkiin. 
+Raportista näet mitkä mutantit jäävät henkiin. Näet [täältä](http://pitest.org/quickstart/mutators/) mistä mutaatioissa on kyse, eli miten kukin mutaatio
 
 **Yritä parantaa testejäsi siten, että lausekattavuus säilyy ja kaikki mutantit kuolevat.**
 
