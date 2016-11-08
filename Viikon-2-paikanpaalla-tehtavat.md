@@ -125,10 +125,11 @@ Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](ht
 **HUOM: jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli hieman väärin ja on parasta että haet zip-paketin uudelleen.**
 
 Jos et tehnyt tehtävää (tai teit sen ennen torstaita...), niin avaa terminaali ja luo sopiva hakemisto. Mene hakemistoon ja anna seuraavat komennot 
-<code>
+
+``` bash
 wget https://www.cs.helsinki.fi/u/mluukkai/otm2016/Unicafe.zip
 unzip Unicafe.zip
-</code>
+```
 
 Avaa projekti NetBeansilla.
 
