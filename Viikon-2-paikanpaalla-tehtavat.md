@@ -1,4 +1,3 @@
-# KESKEN, ÄLÄ TEE VIELÄ...
 
 ## 1 Maksukortti ja kassapääte: testit kortille
 
@@ -123,7 +122,7 @@ public class Kassapaate {
 
 Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
 
-**HUOM:** jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli hieman väärin ja on parasta että haet zip-paketin uudelleen.
+**HUOM: jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli hieman väärin ja on parasta että haet zip-paketin uudelleen.**
 
 Jos et tehnyt tehtävää (tai teit sen ennen torstaita...), niin avaa terminaali ja luo sopiva hakemisto. Mene hakemistoon ja anna komento _wget https://www.cs.helsinki.fi/u/mluukkai/otm2016/Unicafe.zip_ ja _unzip Unicafe.zip_
 
