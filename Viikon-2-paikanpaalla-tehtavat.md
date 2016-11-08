@@ -152,7 +152,7 @@ Voit suorittaa testit NetBeansilla tai komentoriviltä
 
 ## Maven
 
-Suoritimme testit komentoriviltä komennolla _mvn test_. Mistä on kyse? Maksukortin sisältämä projekti on määritelty [maven](https://maven.apache.org)-formaatissa. Maven on työkalu, jonka avulla voidaan hallita Javalla tehtyjen ohjelmien kääntämistä, testien suorittamista ja paljon muuitakin työvaiheita, kuten pian tulemme näkemään. Ohjelmoinnin perusteiden ja jatkokurssien tehtäviä ei ole määritelty mavenilla vaan hieman vanhemmassa [ant](http://ant.apache.org)-formaatissa. Maven on kuitenkin nykyään suositeltavampi, ja tekee monet asiat käyttäjän kannalta helpommaksi. 
+Suoritimme testit komentoriviltä komennolla _mvn test_. Mistä on kyse? Maksukortin sisältämä projekti on määritelty [maven](https://maven.apache.org)-formaatissa. Maven on työkalu, jonka avulla voidaan hallita Javalla tehtyjen ohjelmien kääntämistä, testien suorittamista ja paljon muitakin työvaiheita, kuten pian tulemme näkemään. Ohjelmoinnin perusteiden ja jatkokurssien tehtäviä ei ole määritelty mavenilla vaan hieman vanhemmassa [ant](http://ant.apache.org)-formaatissa. Maven on kuitenkin nykyään suositeltavampi, ja tekee monet asiat käyttäjän kannalta helpommaksi. 
 
 Maven-projektien juuressa on tiedosto _pom.xml_, joka sisältää projektin konfiguraatiot. Katso miltä tiedosto näyttää. Tiedosto löytyy NetBeansista kohdan _project files_ alta.
 
@@ -189,7 +189,7 @@ Tiedostossa _plugin_-osiossa on määritelty, että koodi käännetään javan u
 
 ## 2 Testauskattavuus
 
-Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuus. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaaroja koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komenttien valintatilanteita. 
+Olemme tyytyväisiä, uskomme että testitapauksia on nyt tarpeeksi. Onko tosiaan näin? Onneksi on olemassa työkaluja, joilla voidaan tarkastaa testien lause- ja haarautumakattavuus. __Lausekattavuus__ mittaa mitä koodirivejä testien suorittaminen on tutkinut. Täydellinen lausekattavuuskaan ei tietenkään takaa että ohjelma toimii oikein, mutta on parempi kuin ei mitään. __Haarautumakattavuus__ taas mittaa mitä eri suoritushaaroja koodista on käyty läpi. Suoritushaaroilla tarkoitetaan esim. if-komentojen valintatilanteita. 
 
 Projektiin on valmiiksi konfiguroitu käytettäväksi [Cobertura](http://cobertura.github.io/cobertura/) joka mittaa sekä lause- että haarautumakattavuuden. Määrittely on tiedoston pom.xml osiossa _plugins_:
 
@@ -221,7 +221,7 @@ Suorita komento _mvn clean_. Komento poistaa hakemiston _target_.
 
 Suorita projektin koodin käännöksen suorittava komento _mvn compile_. Tutki mitä hakemiston _target_ sisälle syntyy.
 
-Suorita testit komennolla _mvn test. Tutki mitä hakemistosta _target_ löytyy komennon suorittamisen jälkeen.
+Suorita testit komennolla _mvn test_. Tutki mitä hakemistosta _target_ löytyy komennon suorittamisen jälkeen.
 
 ## 4 Testien testaaminen
 
@@ -271,13 +271,13 @@ Laajennetaan Unicafen testaus kattamaan myös kassapääte.
   * jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
 * _seuraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
 * korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
-  * jos kortilla on tarpeeksi rahaa, velotetan summa kortilta ja palautetaan true
+  * jos kortilla on tarpeeksi rahaa, veloitetan summa kortilta ja palautetaan true
   * jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
   * jos kortilla ei ole tarpeeksi rahaa, kortin rahamäärä ei muutu, myytyjen lounaiden määrä muuttumaton ja palautetaan false
   * kassassa oleva rahamäärä ei muutu kortilla ostettaessa
 * kortille rahaa ladattaessa kortin saldo muuttuu ja kassassa oleva rahamäärä kasvaa ladatulla summalla
 
-Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen että testit menevät läpi. Tulemme tekemään refaktoroinnin myöhemmin kurssilla.
+Huomaat että kassapääte sisältää melkoisen määrän "copypastea". Nyt kun kassapäätteellä on automaattiset testit, on sen rakennetta helppo muokata eli refaktoroida siistimmäksi koko ajan kuitenkin varmistaen, että testit menevät läpi. Tulemme tekemään refaktoroinnin myöhemmin kurssilla.
 
 ## 6
 
