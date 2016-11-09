@@ -120,11 +120,11 @@ public class Kassapaate {
 }
 ```
 
-Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
+Jos olet toiminut tämän viikon [kotona tehtävien laskareiden tehtävän 4](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#4) ohjeiden mukaan, koodin pitäisi löytyä kotihakemistosi alta hakemistopolulta _kurssit/otm2016/viikko2_
 
-**HUOM: jos teit tehtävän ennen torstai-aamua, hakemasi projektin versio oli vöörö ja on parasta että haet zip-paketin uudelleen.**
+**HUOM: jos teit tehtävän ennen keskiviikkoaamua, hakemasi projektin versio oli väärä ja on parasta että haet zip-paketin uudelleen.**
 
-Jos et tehnyt tehtävää (tai teit sen ennen torstaita...), niin avaa terminaali ja luo sopiva hakemisto. Mene hakemistoon ja anna seuraavat komennot 
+Jos et tehnyt tehtävää (tai teit sen ennen keskiviikkoa...), niin avaa terminaali ja luo sopiva hakemisto. Mene hakemistoon ja anna seuraavat komennot 
 
 ``` bash
 wget https://www.cs.helsinki.fi/u/mluukkai/otm2016/Unicafe.zip
@@ -269,7 +269,7 @@ Laajennetaan Unicafen testaus kattamaan myös kassapääte.
   * jos maksu riittävä: kassassa oleva rahamäärä kasvaa lounaan hinnalla ja vaihtorahan suuruus on oikea
   * jos maksu on riittävä: myytyjen lounaiden määrä kasvaa
   * jos maksu ei ole riittävä: kassassa oleva rahamäärä ei muutu, kaikki rahat palautetaan vaihtorahana ja myytyjen lounaiden määrässä ei muutosta
-* _seuraavissa testeissä tarvitaan myös Lyyrakorttia jonka oletetaan toimivan oikein_
+* _seuraavissa testeissä tarvitaan myös Maksukorttia jonka oletetaan toimivan oikein_
 * korttiosto toimii sekä edullisten että maukkaiden lounaiden osalta
   * jos kortilla on tarpeeksi rahaa, veloitetan summa kortilta ja palautetaan true
   * jos kortilla on tarpeeksi rahaa, myytyjen lounaiden määrä kasvaa
