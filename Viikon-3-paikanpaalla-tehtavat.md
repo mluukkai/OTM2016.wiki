@@ -204,9 +204,18 @@ Muista käyttää komentoa _git status_ mahdollisimman usein!
 
 ## gitk
 
-Giting committeja voi tarkastella myös graafisella _gitk_-komennolla (Mac-käyttäjien kannattaa asentaa [gitx](http://gitx.frim.nl)). Suorita komento repositoriossa:
+Giting committeja voi tarkastella myös graafisella _gitk_-komennolla (OSx:lle vastaava työkalu on [gitx](http://gitx.frim.nl)). Suorita komento repositoriossa:
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-1.png)
+
+Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimman commitin nimi on *master*. Klikkaamalla commitia, näet muissa ikkunoissa commitiin liittyviä tietoja. Oikealla alakulmassa näet ne tiedostot, jotka ovat muuttuneet commitissa (jos valinta on _patch_) tai ne tiedostot, joita repositoriossa oli olemassa commitin aikana (jos valinta on _tree_). Vasemmassa alakulmassa pystyt tarkastelemaan commitin tiedostoihin tekemiä muutoksia. Vainnat ovat hieman hämäävät sillä ne toimivat eri tavoin riippuen oikean puolen moodista.
+
+* Kopioi tiedostoon _tiedosto.txt_ jostain paljon tekstiä ja commitoi tiedosto.
+* Poista nyt osa tiedoston tekstistä ja lisää tiedostoon hieman lisää tekstiä.
+* Päivitä gitk:n näkymä (file/update) ja katso miten muutokset näkyvät (kaksi ylintä committia) 
+  * valitse oikeasta alakulmasta _patch_ ja vasemmasta _diff_.
+  * näin näet commitin aiheuttamat muutokset [diff](https://fi.wikipedia.org/wiki/Diff)-muodossa
+  * jos oikealta on valittuna _tree_ näkyy vasemmalla puolella (valinnasta riippumatta) tiedostonjen commitin aikainen tilanne 
 
 ## .gitignore
 
