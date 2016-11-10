@@ -2,6 +2,12 @@
 
 Tutustumme tänään versionhallintaan.
 
+## viimeviikosta ...
+
+* tab-complete
+* terminaalin tabit
+
+
 ## Versionhallinta
 
 Mitä tarkoitetaan versionhallinnalla? Lainaus sivulta [https://www.atlassian.com/git/tutorials](https://www.atlassian.com/git/tutorials)
@@ -12,32 +18,28 @@ Vaikka ylläoleva puhuu versionhallinnasta ohjelmistotiimien yhteydessä, kannat
 
 Nykyään suosituin versionhallintaohjelmisto on [git](https://git-scm.com). Tutustumme tänään gitin alkeisiin. 
 
+**HUOM** tämä tehtävä tulee tehdä Linuxilla tai Macilla, jolle on asennettu Git. Helpointa lienee tehdä tehtävä laitoksen koneella. Git kannattaa joka tapauksessa asentaa omalle koneelle. Gitin voi asentaa myös windowsille.
+
 ## Gitin alkeet
 
-## own shit
+### konfiguraatioita
 
-<pre>
-mluukkai@melkinpaasi:~/otm_viikko3$ git commit -m"tiedosto.txt luotu"
-[master (root-commit) 0e12cfa] tiedosto.txt luotu
- Committer: Luukkainen Matti <mluukkai@melkinpaasi.cs.helsinki.fi>
-Your name and e-mail address were configured automatically, based
-on your username and hostname. Please check that they are accurate.
-You can suppress this message by setting them explicitly:
+Avaa terminaali. 
 
-    git config --global user.name "Your Name"
-    git config --global user.email you@example.com
+Määrittele gitille oma nimesi sekä käyttämäsi email-osoite antamalla komennot;
 
-After doing this, you may fix the identity used for this commit with:
+```
+ git config --global user.name "Your Name"
+ git config --global user.email you@example.com
+```
 
-    git commit --amend --reset-author
+Varmista, komennolla <code>git config -l</code>, että määrittelyt menivät oikein.
 
- 1 file changed, 0 insertions(+), 0 deletions(-)
- create mode 100644 tiedosto.txt
-</pre>
-
-Avaa terminaali ja luo sinne sopiva hakemisto. Mene hakemistoon.
+Määritellään vielä git käyttämään sopivia värejä komennolla <code>git config --global color.ui</code>
 
 ### repositorio
+
+Tee nyt sopiva hakemisto gitin harjoittelua varten ja mene hakemistoon
 
 Luodaan hakemistosta paikallinen _git-repositorio_ antamalla komento <code>git init</code>
 
