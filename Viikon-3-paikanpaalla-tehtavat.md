@@ -275,7 +275,7 @@ Untracked files:
 * tee jokin muutos projektin koodiin ja tarkasta että git huomaa tilanteen
 * commitoi muutoset
 
-## Github (viikolle 5/6)
+## Github (siirtyy ehkä viikolle 5/6)
 
 ### remote add
 ### push
