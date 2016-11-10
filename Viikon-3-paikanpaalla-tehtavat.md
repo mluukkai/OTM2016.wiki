@@ -51,7 +51,7 @@ Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_vii
 
 Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
 
-**HUOM** koska hakemiston nimi alkaa pisteellä (.git) ei komento _ls_ näytä sitä oletusarvoisesti. Parametri _a_ näyttää myös pisteellä alkavat tiedostot ja hakemistot.
+**HUOM** koska hakemiston nimi (_.git_) alkaa pisteellä, ei komento _ls_ näytä sitä oletusarvoisesti. Parametri _a_ näyttää myös pisteellä alkavat tiedostot ja hakemistot.
 
 Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>:
 
@@ -162,7 +162,7 @@ Committointi onnistuu komennolla _git commit_. Kuten edelliselläkin kerralla, a
 
 Tarkasta committoinnin jälkeen jälleen tilanne komennolla _git status_.
 
-Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen kolmessa eri tilassa. Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain working directoryssä ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat "staging"-alueella. Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden "commitin". 
+Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen kolmessa eri tilassa. Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat _staging_-alueella. Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden _commitin_. 
 
 Seuraava kuva havainnollistaa sitä, miten tiedoston muutosten tilat vaihtuvat git-komentoja tekemällä.
 
@@ -188,7 +188,7 @@ Date:   Mon Nov 7 16:11:33 2016 +0200
 mluukkai@melkinpaasi:~/otm_viikko3$
 </pre>
 
-Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tunnisteita käytetään, jos on esim tarvetta palata johonkin vanhan commitin tilaan. 
+Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tunnisteita käytetään, jos on esim. tarvetta palata johonkin vanhan commitin tilaan. 
 
 ## tehtäviä
 
@@ -196,11 +196,17 @@ Muista käyttää komentoa _git status_ mahdollisimman usein!
 
 * Luo tiedosto _kolmas.txt_. 
 * Lisää se commitoitavaksi ja commitoi. 
-* Muuta tiedostojen _toinen.txt_ ja _kolmas.txt_ sisältöä ja commitoi muutokset.
+* Muuta tiedostojen _toinen.txt_ ja _kolmas.txt_ sisältöä ja commitoi muutokset
 * Luo hakemisto _stuff_ ja sen sisälle jokin tiedosto. 
 * Lisää muutokset committoitavaksi ja committoi. 
   * Huomaa, että hakemiston lisääminen riittää, sen sisältämät tiedostot tulevat automaattisesti lisätyksi.
 * Katso miltä git logi näyttää
+
+## gitk
+
+Giting committeja voi tarkastella myös graafisella _gitk_-komennolla (Mac-käyttäjien kannattaa asentaa [gitx](http://gitx.frim.nl)). Suorita komento repositoriossa:
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-1.png)
 
 ## .gitignore
 
