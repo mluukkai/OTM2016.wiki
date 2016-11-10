@@ -217,6 +217,18 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
   * näin näet commitin aiheuttamat muutokset [diff](https://fi.wikipedia.org/wiki/Diff)-muodossa
   * jos oikealta on valittuna _tree_ näkyy vasemmalla puolella (valinnasta riippumatta) tiedostonjen commitin aikainen tilanne 
 
+## tiedoston poistaminen ja uudelleennimentä
+
+* Poista tiedosto _toinen.txt
+* suorita _git status_
+* commitoi muutos
+  * poista ensin tiedosto gitin alaisuudesta komennolla _git rm_
+* varmista komennolla _git status_ että kaikki on niinkuin kuuluukin
+* muuta tiedoston _tiedosto.txt_ nimeksi _eka.txt_
+  * uudelleennimentä tapahtuu komennolla _mv_
+* suorita _git status_
+* commitoi muutos
+
 ## .gitignore
 
 On tilanteita, joissa emme halua tiedostojen menevän versionhallinnan alaisuuteen. maven-projektien hakemisto _target_, joka sisältää [maven-komentojen aikaansaannokset](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat#3-maven-projektin-hakemistorakenne), on tyypillisesti hakemisto, jota emme halua versionhallinnan pariin.
@@ -263,9 +275,13 @@ Untracked files:
 
 ## Github
 
+Luo tunnus
 
+Luo repo
 
 ### remote add
+
+
 
 ### push
 
