@@ -1,5 +1,25 @@
 # KESKEN, ÄLÄ TEE VIELÄ!!!
 
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat)
+
+**HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
+
+Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai/OTM2016/tree/master/luennot/luento2.pdf?raw=true) asiaa. Tehtävät 3-6 käsittelevät [viikon 3 kalvojen](https://github.com/mluukkai/OTM2016/tree/master/luennot/luento3.pdf?raw=true) asiaa. Tehtävässä 7 tehdään yksikkötestejä.
+
+## Tehtävien palauttaminen
+
+Muut tehtävät (ellei tehtävässä muuta sanota) palautetaan tulemalla paikalle laskaritilaisuuteen.
+
+### Ohjelmointitehtävät
+
+Kurssin ohjelmointiin liittyvät tehtävät palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
+
+**TMC-tehtävien deadline on perjantai 18.11. klo 23:59**
+
+Jos et ole vielä asentanut TMC:tä, tee asennus seuraten Ohjelmoinnin perusteiden kurssisivun [https://www.cs.helsinki.fi/group/java/s16/](https://www.cs.helsinki.fi/group/java/s16/) ohjetta,
+
+Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurssiksi _hy-otm-s2016_. Kun teet käyttäjätunnusta TMC:hen, käytä opiskelijanumeroasi käyttäjätunnuksena.
+
 ## 1 
 
 Oluen verkkomyynti sallitaan Suomessa vuodesta 2016 alkaen. Kumpula Biershopin toimitusjohtaja Arto Vihavainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Arton visio sovelluksesta on seuraava:
@@ -286,9 +306,19 @@ Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa main(
 
 ## 7 
 
-Seuraavassa on hieman modifioitu versio Ohjelmoinnin perusteiden tehtävästä 102 [Joukkueet ja pelaajat](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko5/#102joukkueet_ja_pelaajat). Tee kattavat testit luokalle Joukkue. Testit voivat olettaa, että luokka Pelaaja toimii oikein.
+Seuraavassa on hieman modifioitu versio Ohjelmoinnin perusteiden tehtävästä 105 [Joukkueet ja pelaajat](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko5/#105joukkueet_ja_pelaajat). 
 
-Jos et olle vielä tehnyt yhtään testaamiseen liittyvää tehtävää, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2015/wiki/JUnit-ohje).
+Tee kattavat testit luokalle _Joukkue_. Testit voivat olettaa, että luokka _Pelaaja_ toimii oikein.
+
+**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**Tämän tehtävän deadline on perjantai 18.11. klo 23:59**
+
+Jos et jo tehny Netbeansiin nappia testien suorittamiseen tee se nyt [tätä ohjetta](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#nappi-testien-suoritukseen) seuraten.
+
+Jos et ole vielä tehnyt JUnit-testejä, katso ohjeita testien kirjoittamiseen [täältä](https://github.com/mluukkai/OTM2016/wiki/JUnit-ohje)
+
+
 
 ``` java
 import java.util.ArrayList;
