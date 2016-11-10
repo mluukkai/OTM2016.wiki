@@ -229,6 +229,8 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 * suorita _git status_
 * commitoi muutos
 
+## muutosten peruminen
+
 ## .gitignore
 
 On tilanteita, joissa emme halua tiedostojen menevän versionhallinnan alaisuuteen. maven-projektien hakemisto _target_, joka sisältää [maven-komentojen aikaansaannokset](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat#3-maven-projektin-hakemistorakenne), on tyypillisesti hakemisto, jota emme halua versionhallinnan pariin.
@@ -273,16 +275,9 @@ Untracked files:
 * tee jokin muutos projektin koodiin ja tarkasta että git huomaa tilanteen
 * commitoi muutoset
 
-## Github
-
-Luo tunnus
-
-Luo repo
+## Github (viikolle 5/6)
 
 ### remote add
-
-
-
 ### push
 
 ### git clone
