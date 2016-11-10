@@ -7,7 +7,6 @@ Tutustumme tänään versionhallintaan.
 * tab-complete
 * terminaalin tabit
 
-
 ## Versionhallinta
 
 Mitä tarkoitetaan versionhallinnalla? Lainaus sivulta [https://www.atlassian.com/git/tutorials](https://www.atlassian.com/git/tutorials)
@@ -26,7 +25,7 @@ Nykyään suosituin versionhallintaohjelmisto on [git](https://git-scm.com). Tut
 
 Avaa terminaali. 
 
-Määrittele gitille oma nimesi sekä käyttämäsi email-osoite antamalla komennot;
+Määrittele gitille oma nimesi sekä käyttämäsi email-osoite antamalla komennot:
 
 ```
  git config --global user.name "Your Name"
@@ -52,7 +51,7 @@ Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_vii
 
 Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
 
-Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>
+Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>:
 
 <pre>
 mluukkai@melkinpaasi:~/otm_viikko3$ touch tiedosto.txt
@@ -74,9 +73,10 @@ Git ilmoittaa, että on olemassa tiedosto, joka on tilassa _untracked_, eli tied
 
 Kuten komennon tuloste kertoo, tiedoston lisääminen gitin alaisuuteen (...to include in what will be committed) tapahtuu komennolla <code>git add tiedosto.txt</code>
 
-Suorita komennon jälkeen jälleen < code >git status</code>:
+Suorita lisäys ja sen jälkeen komento <code>git status</code>:
 
 <pre>
+mluukkai@melkinpaasi:~/otm_viikko3$ git add tiedosto.txt
 mluukkai@melkinpaasi:~/otm_viikko3$ git status
 On branch master
 
@@ -88,7 +88,7 @@ Changes to be committed:
 	new file:   tiedosto.txt
 </pre>
 
-Git kertoo nyt, että _tiedosto.txt_ on niiden muutosten joukossa, jotka voidaan _commitoida_
+Git kertoo nyt, että _tiedosto.txt_ on niiden muutosten joukossa, jotka voidaan _commitoida_.
 
 ### commit
 
