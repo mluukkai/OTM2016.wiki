@@ -219,21 +219,47 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 
 ## .gitignore
 
-On tilanteita, joissa emme halua tiedostojen menevän versionhallinnan. maven-projektien hakemisto _target_, joka sisältää [maven-komentojen aikaansaannokset](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat#3-maven-projektin-hakemistorakenne), on tyypillisesti hakemisto, jota emme halua versionhallinnan pariin.
+On tilanteita, joissa emme halua tiedostojen menevän versionhallinnan alaisuuteen. maven-projektien hakemisto _target_, joka sisältää [maven-komentojen aikaansaannokset](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-paikanpaalla-tehtavat#3-maven-projektin-hakemistorakenne), on tyypillisesti hakemisto, jota emme halua versionhallinnan pariin.
 
-Git-repositorion juureen sijoitettavassa [.gitignore](https://www.atlassian.com/git/tutorials/gitignore)-tiedostossa voidaan määritellä mitä tiedostoja ja hakemistoja git jättää huomioimatta. 
+Git-repositorion juureen sijoitettavassa [.gitignore](https://www.atlassian.com/git/tutorials/gitignore)-tiedostossa voidaan määritellä, mitä tiedostoja ja hakemistoja git jättää huomioimatta eli _ignoroi_
 
-* Muuta viime viikon paikanpäällä tehtävässä tekemäsi hakemisto _Unicafe_ git-repositorioksi.
-  * _git init_
-* Poista hakemisto target
-* luo repositorion juureen tiedosto _.gitignore_ ja määrittele siihen ignoroitavaksi hakemisto target
-  * joko geditillä tai nanolla
-  * ohje [täältä](https://www.atlassian.com/git/tutorials/gitignore)
-* lisää hakemistoon jäänyt sisältö repositorioon
+* Muuta viime viikon paikanpäällä tehtävässä tekemäsi hakemisto _Unicafe_ git-repositorioksi
+  * komento _git init_
+  * muista tässäkin myös komennon _git status_ aktiivinen käyttö!
+* Luo repositorion juureen tiedosto _.gitignore_ ja määrittele siihen ignoroitavaksi hakemisto _target_ ja tiedosto _nbactions.xml_
+  * luo tiedosto joko geditillä tai nanolla
+  * tiedoston sisällöksi tulee
+
+<pre>
+target
+nbactions.xml
+</pre>
+
+* kun nyt teet komennon _git status_ pitäisi tuloksen olla seuraava:
+
+<pre>
+mluukkai@melkki:~/Unicafe$ git status
+On branch master
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	.gitignore
+	pom.xml
+	src/
+</pre>
+
+* eli vaikka hakemistossa on tiedosto _nbactions.xml_ sekä alihakemisto _target_, ei git niitä huomioi
+* lisää hakemistoon sisältö repositorioon
 * commitoi 
-* git status
-* suorita testit
-* git status
+* tarkasta tilanne komennolla _git status_
+* kokeile nyt suorittaa maven-komentoja, jotka tekevät muutoksia hakemistoon _target_
+  * esim. testien suoritus ja testiraportin generointi
+* tarkasta komennolla _git status_, että git ei välitä muutoksista
+* tee jokin muutos projektin koodiin ja tarkasta että git huomaa tilanteen
+* commitoi muutoset
 
 ## Github
 
