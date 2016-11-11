@@ -327,13 +327,13 @@ Tiedoston tilaa kuvaava kaavio täydennettynä, eli jos tiedosto on lisätty com
 
 ## harjoittelua
 
-* luo hakemisto _x_ ja hakemiston sisälle tiedostot _1_, _2_ ja _3_
+* luo hakemisto _tiedostoja_ ja hakemiston sisälle tiedostot _file1_, _file2_ ja _file3_
 * commitoi muutokset
-* muuta tiedoton _1_ sisältöä ja poista tiedosto _2_
+* muuta tiedoston _file1_ sisältöä ja poista tiedosto _file2_
 * peru muutokset!
-* muuta tiedoston _3_ sisältöä, lisää commitoitavaksi
+* muuta tiedoston _file3_ sisältöä, lisää commitoitavaksi
 * peru muutokset!
-* poista tiedosto 1 ja uudelleennimeä tiedosto _2_ tiedostoksi _22_
+* poista tiedosto _file1_ ja uudelleennimeä tiedosto _file2_ tiedostoksi _file22_
 * committoi 
 
 ## .gitignore
