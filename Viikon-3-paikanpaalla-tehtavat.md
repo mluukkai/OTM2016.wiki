@@ -229,6 +229,14 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 * suorita _git status_
 * commitoi muutos
 
+## git add -p
+
+* Tee jotain muutoksia tiedostoihin _eka.txt_ ja _kolmas.txt_
+  * tee sekä lisäyksiä että poistoja
+* lisää ne commitoitavaksi komennolla _git add -p_
+  * jos olisi uusi file, ei näe
+* kannattaa _aina_ käyttää 
+
 ## muutosten peruminen
 
 ## .gitignore
