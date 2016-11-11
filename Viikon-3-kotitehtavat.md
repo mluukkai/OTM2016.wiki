@@ -1,6 +1,4 @@
-# KESKEN, ÄLÄ TEE VIELÄ!!!
-
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat)
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä yksin tai pareittain [tänne](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) ilmestyvät tehtävät.
 
 **HUOM:** tällä ja tulevilla viikoilla tehtäviä ei palauteta vaan ne käsitellään ryhmittäin laskaritilaisuuden alkupuolella.
 
@@ -8,7 +6,7 @@ Tehtävät 1 ja 2 käsittelevät [viikon 2 kalvojen](https://github.com/mluukkai
 
 ## Tehtävien palauttaminen
 
-Muut tehtävät (ellei tehtävässä muuta sanota) palautetaan tulemalla paikalle laskaritilaisuuteen.
+Muut kuin ohjelmointitehtävät palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 ### Ohjelmointitehtävät
 
