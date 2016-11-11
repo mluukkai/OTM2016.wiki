@@ -2,10 +2,23 @@
 
 Tutustumme tänään versionhallintaan.
 
-## viimeviikosta ...
+## huomioita viimeviikosta 
 
-* tab-complete
-* terminaalin tabit
+### tab complete
+
+Komentoriviä käyttäessä kannattaa ehdottomasti totutella _tab-completen_ käyttöön. Tab on näppäin, joka näyttää suunilleen seuraavalta
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/tab.jpg)
+
+Tab painamalla voit komentorivillä täydentää kirjoittamasi komennon nimen tai parametrin. Esim. jos olet siirtymässä hakemistoon nimeltään _ohjelmistotekniikanmenetelmatsyksy2016_, riittää että kirjoitat <code>cd oh</code> ja painat tabia. Jos hakemistossasi ei ole muita tiedostoja tai hakemistoja jotka alkavat merkeillä _oh_, nimi täydentyy. Jos on, niin voit joutua kirjoittamaan merkin tai kaksi lisää.
+
+Myös komentojen nimet voi täydentää tab-completella. Esim. haluat avat _chromium-browser_ web-selaimen komentorililtä, riittää että kirjoitat <code>chro</code> ja painat tabia. Komennon nimi täydentyy.
+
+Ei pidä myöskään unohtaa nuolta ylöspäin. Sen avulla voit selata aiemmin kirjoittamiasi komentoja.
+
+### yhtäaikaiset terminaalit / terminaalin tabit
+
+Suurin osa näytti pitävän edellisellä viikolla vain yhtä terminaali-ikkunaa kerrallaan auki. Useissa tilanteissa työtehosi moninkertaistuu jos avaat useita terminaaleja näytöllä tai avaat yhteen terminaaliin useita "tabeja" eli välilehtiä. Uuden tabin saat avautumaan painamalla yhtä aikaa _ctrl_, _shift_ ja _t_
 
 ## Versionhallinta
 
@@ -366,4 +379,3 @@ Untracked files:
 * tarkasta komennolla _git status_, että git ei välitä muutoksista
 * tee jokin muutos projektin koodiin ja tarkasta että git huomaa tilanteen
 * commitoi muutoset
-
