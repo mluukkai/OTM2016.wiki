@@ -236,10 +236,86 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 * lisää ne commitoitavaksi komennolla _git add -p_
   * git näyttää nyt jokaisen tekemäsi muutoksen _patch_-muodossa ja pyytää varmistamaan lisätäänkö muutos committoivaksi
   * hyväksy painamalla _y_ ja enter
+* commitoi muutoset
 * tee tiedostoihin tehtyjen muutosten commitoitavaksi lisääminen *aina* komennolla _git add -p_, näin pääset tarkastamaan, että muutokset ovat juuri ne mitä oletat olevasi lisäämässä
 * Huomaa, että kokonaan uudet tiedostot eivät siirry committoitavaksi komennolla _git add -p_ 
 
 ## muutosten peruminen
+
+Joskus tiedostoihin tulee tehtyä muutoksia, jotka on tarpeen perua. 
+* tee nyt joku muutos tiedostoon _eka.txt_, **älä** lisää tiedostoa committoitavaksi
+* suorita komento *git status*
+
+```bash
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   eka.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+Kuten oletettua, git kertoo että olemme tehneet muutoksia jotka eivät ole "staged for commit", eli lisättyjä commitoitavaksi. 
+* Päätetäänkin perua muutokset. Se onnistuu komennolla <code>git checkout -- eka.txt</code>
+* Kun suoritat uudelleen komennon _git status_ huomaat, että working directory ei enää sisällä muutoksia:
+
+```bash
+mluukkai@melkinpaasi:~/otm_viikko3$ git checkout -- eka.txt
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+nothing to commit, working directory clean
+```
+
+* Varmista vielä, että tiedoston sisältä on sama kuin ennen muutoksia.
+
+Myös stagingiin viety eli valmiina committoitavaksi oleva muutos voidaan perua. 
+* Tee muutoksia tiedostoon _kolmas.txt_ ja lisää se committoitavaksi. **Älä** kuitenkaan committoi. 
+* git statuksen pitäisi näyttää seuraavalta
+
+``` bash
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+
+	modified:   kolmas.txt
+
+mluukkai@melkinpaasi:~/otm_viikko3$
+```
+
+Ohje muutoksen perumiseen löytyy git stautuksen tulosteesta.
+* suorita muutokset peruva komento <code>git reset HEAD kolmas.txt</code>
+* katsotaan jälleen _git status_
+
+``` pre
+mluukkai@melkinpaasi:~/otm_viikko3$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   kolmas.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+Tiedosto ei siis enää ole _staged_-tilassa, muutokset ovat kuitenkin _working directoryssä_, eli jos katsot tiedoston sisällön, muutokset ovat vielä olemassa
+* pääset perumaan muutokset kokonaan antamalla komennon <code>git checkout -- kolmas.txt</code>
+* varmista, että tiedosto on palannut muutoksia edeltävään tilaan
+
+## harjoittelua
+
+* luo hakemisto _x_ ja hakemiston sisälle tiedostot _1_, _2_ ja _3_
+* commitoi muutokset
+* muuta tiedoton _1_ sisältöä ja poista tiedosto _2_
+* peru muutokset!
+* muuta tiedoston _3_ sisältöä, lisää commitoitavaksi
+* peru muutokset!
+* poista tiedosto 1 ja uudelleennimeä tiedosto _2_ tiedostoksi _22_
+* committoi 
 
 ## .gitignore
 
