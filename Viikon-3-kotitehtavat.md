@@ -20,7 +20,7 @@ Valitse NetBeansin TMC-asetuksista palvelimeksi _https://tmc.mooc.fi/hy_ ja kurs
 
 ## 1 
 
-Oluen verkkomyynti sallitaan Suomessa vuodesta 2016 alkaen. Kumpula Biershopin toimitusjohtaja Arto Vihavainen haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Arton visio sovelluksesta on seuraava:
+Oluen verkkomyynti sallitaan Suomessa vuodesta 2017 alkaen. Kumpula Biershopin toimitusjohtaja Arto Hellas haluaa avata verkkokaupan heti vuoden alussa ja on päättänyt pyytää meitä toimittamaan sovelluksen. Arton visio sovelluksesta on seuraava:
 
 Haluamme markkinoille niin pian kuin mahdollista. Sen takia onkin tärkeää että ensin laitetaan kaupan perustoiminnallisuus kuntoon, lisätoimintoja ehdimme viritellä sivuille myöhemminkin.
 
