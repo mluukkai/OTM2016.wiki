@@ -190,7 +190,7 @@ mluukkai@melkinpaasi:~/otm_viikko3$
 
 Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tunnisteita käytetään, jos on esim. tarvetta palata johonkin vanhan commitin tilaan. 
 
-## tehtäviä
+## lisää harjoittelua
 
 Muista käyttää komentoa _git status_ mahdollisimman usein!
 
@@ -234,8 +234,10 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 * Tee jotain muutoksia tiedostoihin _eka.txt_ ja _kolmas.txt_
   * tee sekä lisäyksiä että poistoja
 * lisää ne commitoitavaksi komennolla _git add -p_
-  * jos olisi uusi file, ei näe
-* kannattaa _aina_ käyttää 
+  * git näyttää nyt jokaisen tekemäsi muutoksen _patch_-muodossa ja pyytää varmistamaan lisätäänkö muutos committoivaksi
+  * hyväksy painamalla _y_ ja enter
+* tee tiedostoihin tehtyjen muutosten commitoitavaksi lisääminen *aina* komennolla _git add -p_, näin pääset tarkastamaan, että muutokset ovat juuri ne mitä oletat olevasi lisäämässä
+* Huomaa, että kokonaan uudet tiedostot eivät siirry committoitavaksi komennolla _git add -p_ 
 
 ## muutosten peruminen
 
