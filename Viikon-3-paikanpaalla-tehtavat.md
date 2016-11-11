@@ -164,9 +164,11 @@ Tarkasta committoinnin jälkeen jälleen tilanne komennolla _git status_.
 
 Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen kolmessa eri tilassa. Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat _staging_-alueella. Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden _commitin_. 
 
-Seuraava kuva havainnollistaa sitä, miten tiedoston muutosten tilat vaihtuvat git-komentoja tekemällä.
+Seuraava kuva havainnollistaa sitä, miten tiedoston _tila_ vaihtuu git-komentoja tekemällä.
 
-![](http://www.cs.tut.fi/~opersk/S2015/kuvat/git-tyonkulku.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-2.png)
+
+Kun tiedosto luodaan, menee se gitin _working directoryyn_. Komennolla _git add_ tiedosto siirtyy _staging_, alueelle, eli valmiiksi committointia varten. Stagingissa oleva tiedosto talletetaan repositorioon komennolla _git commit_
 
 ## git commit
 
@@ -305,6 +307,8 @@ no changes added to commit (use "git add" and/or "git commit -a")
 Tiedosto ei siis enää ole _staged_-tilassa, muutokset ovat kuitenkin _working directoryssä_, eli jos katsot tiedoston sisällön, muutokset ovat vielä olemassa
 * pääset perumaan muutokset kokonaan antamalla komennon <code>git checkout -- kolmas.txt</code>
 * varmista, että tiedosto on palannut muutoksia edeltävään tilaan
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-3.png)
 
 ## harjoittelua
 
