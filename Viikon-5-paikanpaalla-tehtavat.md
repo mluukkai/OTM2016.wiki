@@ -6,6 +6,10 @@
 * ssh key
 * release
 
+## git
+
+* vanhojen committien katsominen
+
 ## mvn
 
 * jar
