@@ -367,9 +367,3 @@ Untracked files:
 * tee jokin muutos projektin koodiin ja tarkasta että git huomaa tilanteen
 * commitoi muutoset
 
-## Github (siirtyy ehkä viikolle 5/6)
-
-### remote add
-### push
-
-### git clone
