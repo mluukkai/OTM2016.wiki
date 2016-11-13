@@ -20,6 +20,7 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * vastauksia
   * Etukäteen tehtävät [1 ja 2](https://github.com/mluukkai/OTM2016/wiki/mallivastaus-viikko2)
+  * [Paikanpäällä tehdyt](https://github.com/mluukkai/OTM2016/wiki/mallivastaus-viikko2-paikanpaalla)
 
 ## viikko 3
 
