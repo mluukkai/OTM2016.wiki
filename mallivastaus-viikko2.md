@@ -1,5 +1,8 @@
 ##Tehtävä 1##
 
+![](https://github.com/mluukkai/otm2016/raw/master/img/malli2-1.png)
+
+
 ##Tehtävä 2##
 
 Esimerkiksi:
