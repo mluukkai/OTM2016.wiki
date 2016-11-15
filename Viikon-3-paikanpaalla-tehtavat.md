@@ -1,5 +1,3 @@
-# KESKEN, ÄLÄ TEE
-
 ## huomioita viimeviikosta 
 
 ### tab complete
