@@ -26,3 +26,4 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
 
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat)
+  * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat)
