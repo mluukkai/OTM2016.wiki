@@ -188,7 +188,7 @@ Seuraava kuva havainnollistaa sitä, miten tiedoston _tila_ vaihtuu git-komentoj
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-2.png)
 
-Kun tiedosto luodaan, menee se gitin _working directoryyn_. Komennolla _git add_ tiedosto siirtyy _staging_, alueelle, eli valmiiksi committointia varten. Stagingissa oleva tiedosto talletetaan repositorioon komennolla _git commit_. Kun committoitua tiedostoa editoidaan, menevät muutokset jälleen _working directoryyn_.
+Kun tiedosto luodaan, menee se gitin _working directoryyn_. Komennolla _git add_ tiedosto siirtyy _staging_, alueelle, eli valmiiksi committointia varten. Stagingissa oleva tiedosto viedään (eli "commitoidaan") repositorioon komennolla _git commit_. Kun committoitua tiedostoa taas editoidaan, menevät muutokset jälleen _working directoryyn_.
 
 ## git commit
 
