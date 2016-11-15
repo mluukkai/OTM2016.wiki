@@ -64,7 +64,7 @@ Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_vii
 
 Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
 
-**HUOM** koska hakemiston nimi (_.git_) alkaa pisteellä, ei komento _ls_ näytä sitä oletusarvoisesti. Parametri _a_ näyttää myös pisteellä alkavat tiedostot ja hakemistot.
+**HUOM** koska hakemiston nimi (_.git_) alkaa pisteellä, ei komento _ls_ näytä sitä oletusarvoisesti. Parametri _a_ näyttää myös pisteellä alkavat tiedostot ja hakemistot. Kokeile, miten _ls -a_ ja _ls -la_ eroavat toisistaan!
 
 Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>:
 
@@ -107,7 +107,7 @@ Git kertoo nyt, että _tiedosto.txt_ on niiden muutosten joukossa, jotka voidaan
 
 ### commit
 
-Commitoimisella tarkoitetaan tiedostojen ja niihin liittyvien muutosten tallentamista _git-repositorioon_.
+Commitoimisella tarkoitetaan tiedostojen ja hakemistojen sekä niihin liittyvien muutosten tallentamista _git-repositorioon_.
 
 Suoritetaan commitointi antamalla komento <code>git commit -m"tiedosto.txt luotu"</code>
 
@@ -130,7 +130,11 @@ Git ilmoittaa, että _working directory clean_, eli hakemistosi on samassa tilas
 
 ### working directory, index/staging,  repository  
 
-Kun teet muutoksia hakemistosi alla oleviin tiedostoihin (tai hakemistoihin), kohdistuvat muutokset _working directoryyn_ eli työhakemistoon. Tee jokin muutos tiedostoon tiedosto.txt (esim. komennolla _gedit_-käynnistyvällä graafisella editorilla tai komentoriviltä toimivalla _nano_-editorilla) sekä luo hakemistoon uusi tiedosto, nimeltään _toinen.txt_
+**Muista käyttää tab-completea tehtäviä tehdessäsi!**
+
+Kun teet muutoksia hakemistosi alla oleviin tiedostoihin (tai hakemistoihin), kohdistuvat muutokset _working directoryyn_ eli työhakemistoon. 
+* Tee jokin muutos tiedostoon tiedosto.txt (esim. komennolla _gedit_-käynnistyvällä graafisella editorilla tai komentoriviltä toimivalla _nano_-editorilla) 
+* Luo hakemistoon uusi tiedosto, nimeltään _toinen.txt_
 
 Suorita jälleen <code>git status</code>
 
@@ -175,7 +179,10 @@ Committointi onnistuu komennolla _git commit_. Kuten edelliselläkin kerralla, a
 
 Tarkasta committoinnin jälkeen jälleen tilanne komennolla _git status_.
 
-Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen kolmessa eri tilassa. Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat _staging_-alueella. Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden _commitin_. 
+Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen _kolmessa eri tilassa_. 
+* Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. 
+* Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat _staging_-alueella.
+*  Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden _commitin_. 
 
 Seuraava kuva havainnollistaa sitä, miten tiedoston _tila_ vaihtuu git-komentoja tekemällä.
 
