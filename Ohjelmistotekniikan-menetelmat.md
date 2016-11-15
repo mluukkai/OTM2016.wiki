@@ -15,10 +15,10 @@
 |-----|------|-----------------|
 |  1.11.  | [Johdanto ohjelmistotuotantoon, Yksikkötestaus, JUnit-testauskehys](../raw/master/luennot/luento1.pdf?raw=true) | 1-5 |
 |  8.11.  | Käyttötapausmalli | 5-21 |
-|  15.11. | Luokkakaavio | |
-|  22.11. | Sekvenssikaavio | |
-|  29.11. | Ohjelmiston suunnittelu | |
-|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu jatkuu | |
+|  15.11. | Luokkakaavio | 21-35 |
+|  22.11. | Luokkamallin muodostaminen | 36-53 |
+|  29.11. | Sekvenssikaavio ja kommunikaatiokaavio | 54-65 |
+|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu | |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
