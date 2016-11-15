@@ -1,3 +1,5 @@
+# KESKEN ÄLÄ TEE
+
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
 
@@ -38,4 +40,8 @@ Elokuvatietokantaan tallennetaan tietoja eri tuotantoyhtiöiden elokuvista. Elok
 
 ## 6
 
-more...
+Testaus, exeption
+
+## 7
+
+Testaus, xxx
