@@ -192,7 +192,7 @@ Kun tiedosto luodaan, menee se gitin _working directoryyn_. Komennolla _git add_
 
 ## git commit
 
-Jokainen komennon _git commit_ suorittaminen siis synnyttää repositorioon uuden commitin, eli uuden "tilan". Komennolla <code>git log</code> on mahdollista nähdä mitä committeja repositorio sisältää:
+Jokainen komennon _git commit_ suorittaminen siis synnyttää repositorioon uuden commitin, eli uuden "tilan". Komennolla <code>git log</code> on mahdollista nähdä, mitä committeja repositorio sisältää:
 
 <pre>
 mluukkai@melkinpaasi:~/otm_viikko3$ git log
@@ -215,6 +215,7 @@ Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tun
 ## lisää harjoittelua
 
 Muista käyttää komentoa _git status_ mahdollisimman usein!
+* älä myöskään unohda tab-completea
 
 * Luo tiedosto _kolmas.txt_. 
 * Lisää se commitoitavaksi ja commitoi. 
@@ -230,11 +231,14 @@ Giting committeja voi tarkastella myös graafisella _gitk_-komennolla (OSx:lle v
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-1.png)
 
-Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimman commitin nimi on *master*. Klikkaamalla commitia, näet muissa ikkunoissa commitiin liittyviä tietoja. Oikealla alakulmassa näet ne tiedostot, jotka ovat muuttuneet commitissa (jos valinta on _patch_) tai ne tiedostot, joita repositoriossa oli olemassa commitin aikana (jos valinta on _tree_). Vasemmassa alakulmassa pystyt tarkastelemaan commitin tiedostoihin tekemiä muutoksia. Vainnat ovat hieman hämäävät sillä ne toimivat eri tavoin riippuen oikean puolen moodista.
+Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimman commitin nimi on *master*. Klikkaamalla commitia, näet muissa ikkunoissa commitiin liittyviä tietoja. Oikealla alakulmassa näet ne tiedostot, jotka ovat muuttuneet commitissa (jos valinta on _patch_) tai ne tiedostot, joita repositoriossa oli olemassa commitin aikana (jos valinta on _tree_). Vasemmassa alakulmassa pystyt tarkastelemaan commitin tiedostoihin tekemiä muutoksia tai tiedostojen tilaa commitin aikana.  Valinnat ovat hieman hämäävät sillä ne toimivat eri tavoin riippuen oikean puolen moodista.
+
+Seuraavaa tehtävää tekiessäsi kannattaa terminaaliin avata uusi välilehti jotta voit pitää gitk:ta käynnissä.
 
 * Kopioi tiedostoon _tiedosto.txt_ jostain paljon tekstiä ja commitoi tiedosto.
 * Poista nyt osa tiedoston tekstistä ja lisää tiedostoon hieman lisää tekstiä.
-* Päivitä gitk:n näkymä (file/update) ja katso miten muutokset näkyvät (kaksi ylintä committia) 
+* commitoi muutosten jälkeen
+* Päivitä gitk:n näkymä (file/update) ja katso miten muutokset näkyvät (tarkastele kahta ylintä committia) 
   * valitse oikeasta alakulmasta _patch_ ja vasemmasta _diff_.
   * näin näet commitin aiheuttamat muutokset [diff](https://fi.wikipedia.org/wiki/Diff)-muodossa
   * jos oikealta on valittuna _tree_ näkyy vasemmalla puolella (valinnasta riippumatta) tiedostonjen commitin aikainen tilanne 
@@ -249,6 +253,7 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 * muuta tiedoston _tiedosto.txt_ nimeksi _eka.txt_
   * uudelleennimentä tapahtuu komennolla _mv_
 * suorita _git status_
+  * miten git käsittelee uudelleennimennän?
 * commitoi muutos
 
 ## git add -p
@@ -264,7 +269,7 @@ Vasemmalla yläkulmassa näet kaikki commitit. Uusin tilanne ylimpänä. Uusimma
 
 ## muutosten peruminen
 
-Joskus tiedostoihin tulee tehtyä muutoksia, jotka on tarpeen perua. 
+Joskus tiedostoihin tulee tehtyä muutoksia, jotka on tarpeen perua 
 * tee nyt joku muutos tiedostoon _eka.txt_, **älä** lisää tiedostoa committoitavaksi
 * suorita komento *git status*
 
@@ -291,7 +296,7 @@ On branch master
 nothing to commit, working directory clean
 ```
 
-* Varmista vielä, että tiedoston sisältä on sama kuin ennen muutoksia.
+* Varmista vielä, että tiedoston sisältä on sama kuin ennen muutoksia
 
 Myös stagingiin viety eli valmiina committoitavaksi oleva muutos voidaan perua. 
 * Tee muutoksia tiedostoon _kolmas.txt_ ja lisää se committoitavaksi. **Älä** kuitenkaan committoi. 
@@ -328,7 +333,7 @@ Tiedosto ei siis enää ole _staged_-tilassa, muutokset ovat kuitenkin _working 
 * pääset perumaan muutokset kokonaan antamalla komennon <code>git checkout -- kolmas.txt</code>
 * varmista, että tiedosto on palannut muutoksia edeltävään tilaan
 
-Tiedoston tilaa kuvaava kaavio täydennettynä, eli jos tiedosto on lisätty committoitavaksi, eli _staged_, voidaan muutos perua komennolla _git reset HEAD_. Tällöin muutokset kuitenkin vielä jäävät tiedostoon, eli ovat _working directoryssä. Tiedosto saadaan palautettua repositoriossa olevaan edellisen  commitin sisältöön komennolla _git checkout_.
+Seuraavassa tiedoston tilaa kuvaava kaavio täydennettynä, eli jos tiedosto on lisätty committoitavaksi, eli se on  _staged_, voidaan muutos perua komennolla _git reset HEAD_. Tällöin muutokset kuitenkin vielä jäävät tiedostoon, eli ovat _working directoryssä. Tiedosto saadaan palautettua repositoriossa olevaan edellisen  commitin tilaan komennolla _git checkout_.
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh3-3.png)
 
@@ -336,6 +341,7 @@ Tiedoston tilaa kuvaava kaavio täydennettynä, eli jos tiedosto on lisätty com
 
 * luo hakemisto _tiedostoja_ ja hakemiston sisälle tiedostot _file1_, _file2_ ja _file3_
 * commitoi muutokset
+  * muista miten pystyt lisäämään kokonaisen hakemiston sisällön committoitavaksi yhdellä komennolla
 * muuta tiedoston _file1_ sisältöä ja poista tiedosto _file2_
 * peru muutokset!
 * muuta tiedoston _file3_ sisältöä, lisää commitoitavaksi
