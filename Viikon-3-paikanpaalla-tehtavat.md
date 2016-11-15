@@ -1,4 +1,4 @@
-## huomioita viimeviikosta 
+## huomioita viime viikosta 
 
 ### tab complete
 
@@ -8,7 +8,7 @@ Komentoriviä käyttäessä kannattaa ehdottomasti totutella _tab-completen_ kä
 
 Tab:ia painamalla voit komentorivillä täydentää kirjoittamasi komennon nimen tai parametrin. Esim. jos olet siirtymässä hakemistoon nimeltään _ohjelmistotekniikanmenetelmatsyksy2016_, riittää, että kirjoitat <code>cd oh</code> ja painat tabia. Jos hakemistossasi ei ole muita tiedostoja tai hakemistoja, jotka alkavat merkeillä _oh_, nimi täydentyy. Jos on, niin voit joutua kirjoittamaan merkin tai kaksi lisää.
 
-Myös komentojen nimet voi täydentää tab-completella. Esim. haluat avat _chromium-browser_ web-selaimen komentorililtä, riittää että kirjoitat <code>chro</code> ja painat tabia. Komennon nimi täydentyy.
+Myös komentojen nimet voi täydentää tab-completella. Esim. haluat avat _chromium-browser_ web-selaimen komentoriviltä, riittää että kirjoitat <code>chro</code> ja painat tabia. Komennon nimi täydentyy.
 
 Ei pidä myöskään unohtaa _nuolta ylöspäin_. Sen avulla voit selata aiemmin kirjoittamiasi komentoja.
 
@@ -180,7 +180,7 @@ Tarkasta committoinnin jälkeen jälleen tilanne komennolla _git status_.
 Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen _kolmessa eri tilassa_. 
 * Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. 
 * Tämän jälkeen tiedostot ovat valmiina commitoitavaksi. Gitin terminologian mukaan valmiina committoitavaksi olevat tiedostot ovat _staging_-alueella.
-*  Komento <code>git commit</code> siirtää stagingissa olevat muutokset muutokset repositorioon eli luo uuden _commitin_. 
+*  Komento <code>git commit</code> siirtää stagingissa olevat muutokset repositorioon eli luo uuden _commitin_. 
 
 Seuraava kuva havainnollistaa sitä, miten tiedoston _tila_ vaihtuu git-komentoja tekemällä.
 
@@ -239,7 +239,7 @@ Seuraavaa tehtävää tekiessäsi kannattaa terminaaliin avata uusi välilehti j
 * Päivitä gitk:n näkymä (file/update) ja katso miten muutokset näkyvät (tarkastele kahta ylintä committia) 
   * valitse oikeasta alakulmasta _patch_ ja vasemmasta _diff_.
   * näin näet commitin aiheuttamat muutokset [diff](https://fi.wikipedia.org/wiki/Diff)-muodossa
-  * jos oikealta on valittuna _tree_ näkyy vasemmalla puolella (valinnasta riippumatta) tiedostonjen commitin aikainen tilanne 
+  * jos oikealta on valittuna _tree_ näkyy vasemmalla puolella (valinnasta riippumatta) tiedostojen commitin aikainen tilanne 
 
 ## tiedoston poistaminen ja uudelleennimentä
 
@@ -259,7 +259,7 @@ Seuraavaa tehtävää tekiessäsi kannattaa terminaaliin avata uusi välilehti j
 * Tee jotain muutoksia tiedostoihin _eka.txt_ ja _kolmas.txt_
   * tee sekä lisäyksiä että poistoja
 * lisää ne commitoitavaksi komennolla _git add -p_
-  * git näyttää nyt jokaisen tekemäsi muutoksen _patch_-muodossa ja pyytää varmistamaan lisätäänkö muutos committoivaksi
+  * git näyttää nyt jokaisen tekemäsi muutoksen _patch_-muodossa ja pyytää varmistamaan lisätäänkö muutos commitoivaksi
   * hyväksy painamalla _y_ ja enter
 * commitoi muutoset
 * tee tiedostoihin tehtyjen muutosten commitoitavaksi lisääminen *aina* komennolla _git add -p_, näin pääset tarkastamaan, että muutokset ovat juuri ne mitä oletat olevasi lisäämässä
@@ -294,7 +294,7 @@ On branch master
 nothing to commit, working directory clean
 ```
 
-* Varmista vielä, että tiedoston sisältä on sama kuin ennen muutoksia
+* Varmista vielä, että tiedoston sisältö on sama kuin ennen muutoksia
 
 Myös stagingiin viety eli valmiina committoitavaksi oleva muutos voidaan perua. 
 * Tee muutoksia tiedostoon _kolmas.txt_ ja lisää se committoitavaksi. **Älä** kuitenkaan committoi. 
@@ -311,7 +311,7 @@ Changes to be committed:
 mluukkai@melkinpaasi:~/otm_viikko3$
 ```
 
-Ohje muutoksen perumiseen löytyy git stautuksen tulosteesta.
+Ohje muutoksen perumiseen löytyy git statuksen tulosteesta.
 * suorita muutokset peruva komento <code>git reset HEAD kolmas.txt</code>
 * katsotaan jälleen _git status_
 
