@@ -45,7 +45,7 @@ Määrittele gitille oma nimesi sekä käyttämäsi email-osoite antamalla komen
 
 Varmista, komennolla <code>git config -l</code>, että määrittelyt menivät oikein.
 
-Määritellään vielä git käyttämään sopivia värejä komennolla <code>git config --global color.ui</code> ja vaihdetaan gitin käyttämäksi oletuseditoriksi _nano_ komennolla <code>git config --global core.editor nano</code>
+Määritellään vielä git käyttämään sopivia värejä komennolla <code>git config --global color.ui</code> ja **vaihdetaan gitin käyttämäksi oletuseditoriksi** _nano_ komennolla <code>git config --global core.editor nano</code>
 * jos käytät vimiä, voit jättää oletuseditorin muuttamatta
 
 ### repositorio
@@ -186,6 +186,8 @@ Committointi onnistuu komennolla _git commit_. Kuten edelliselläkin kerralla, a
 <code>git commit -m"muutos ja lisäys"</code>
 
 Tarkasta committoinnin jälkeen jälleen tilanne komennolla _git status_.
+
+**HUOM** jos suoritat commitoinnin vahingossa ilman commit-viestiä, eli parametria _-m_, avaa git tekstieditorin ja olettaa että haluat kirjoittaa commit-viestin editoriin.
 
 Tiedostot ja niihin tehdyt muutokset voivat siis olla gitin suhteen _kolmessa eri tilassa_. 
 * Aluksi tiedostot (tai niihin tehdyt muutokset) ovat vain _working directoryssä_ ja git ei noteeraa niitä ennen kun ne lisätään komennolla <code>git add</code>. 
