@@ -1,10 +1,13 @@
+## git
+
+* gitignoraa matotiedosto
+
 ## Github 
 
 * remote add
 * push
 * clone
 * ssh key
-* release
 
 ## git
 
@@ -13,3 +16,7 @@
 ## mvn
 
 * jar
+
+## Github 
+
+* release
