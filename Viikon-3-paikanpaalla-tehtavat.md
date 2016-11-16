@@ -45,11 +45,16 @@ Määrittele gitille oma nimesi sekä käyttämäsi email-osoite antamalla komen
 
 Varmista, komennolla <code>git config -l</code>, että määrittelyt menivät oikein.
 
-Määritellään vielä git käyttämään sopivia värejä komennolla <code>git config --global color.ui</code>
+Määritellään vielä git käyttämään sopivia värejä komennolla <code>git config --global color.ui</code> ja vaihdetaan gitin käyttämäksi oletuseditoriksi _nano_ komennolla <code>git config --global core.editor nano</code>
+* jos käytät vimiä, voit jättää oletuseditorin muuttamatta
 
 ### repositorio
 
-Tee nyt sopiva hakemisto gitin harjoittelua varten ja mene hakemistoon.
+Tee nyt sopiva hakemisto gitin harjoittelua varten ja mene hakemistoon, eli anna esim. komennot:
+* mkdir otm_viikko3
+* cd otm_viikko3
+
+**HUOM:** varmista nyt että olet luomassasi hakemistossa, eli jos suoritat komennon _ls_, ei hakemistossa pitäisi olla mitään.
 
 Luodaan hakemistosta paikallinen _git-repositorio_ antamalla komento <code>git init</code>
 
@@ -63,6 +68,8 @@ Initialised empty Git repository in /home/ad/fshome4/u4/m/mluukkai/Linux/otm_vii
 Jos katsot hakemiston sisältöä komennolla <code>ls -la</code> huomaat, että hakemiston sisälle on ilmestynyt hakemisto <code>.git</code>. Git käyttää luotua hakemistoa pitääkseen kirjaa repositorioon talletetuista tiedostoista.
 
 **HUOM** koska hakemiston nimi (_.git_) alkaa pisteellä, ei komento _ls_ näytä sitä oletusarvoisesti. Parametri _a_ näyttää myös pisteellä alkavat tiedostot ja hakemistot. Kokeile, miten _ls -a_ ja _ls -la_ eroavat toisistaan!
+
+Pysy edelleen repositorion sisältävässä hakemistossasi _ otm_viikko3_.
 
 Luo hakemistoon tiedosto nimeltään _tiedosto.txt_, esim. komennolla <code>touch</code>. Luotuasi tiedoston, suorita komento <code>git status</code>:
 
@@ -131,7 +138,10 @@ Git ilmoittaa, että _working directory clean_, eli hakemistosi on samassa tilas
 **Muista käyttää tab-completea tehtäviä tehdessäsi!**
 
 Kun teet muutoksia hakemistosi alla oleviin tiedostoihin (tai hakemistoihin), kohdistuvat muutokset _working directoryyn_ eli työhakemistoon. 
-* Tee jokin muutos tiedostoon tiedosto.txt (esim. komennolla _gedit_-käynnistyvällä graafisella editorilla tai komentoriviltä toimivalla _nano_-editorilla) 
+* Tee jokin muutos tiedostoon tiedosto.txt 
+  * käytä tiedostojen editointiin _nano_-editoria. Editori käynnistyy komentoriviltä komennolla _nano tiedosto.txt_
+  * saat tallennettua nanossa tiedoston painamalla yhtä aikaa _ctrl_ ja _o_
+  * editori sulkeutuu painamalla _ctrl_ ja _x_
 * Luo hakemistoon uusi tiedosto, nimeltään _toinen.txt_
 
 Suorita jälleen <code>git status</code>
@@ -210,6 +220,9 @@ mluukkai@melkinpaasi:~/otm_viikko3$
 
 Gitin logi kertoo jokaisen commitin ajan, tekijän, viestin ja _tunnisteen_. Tunnisteita käytetään, jos on esim. tarvetta palata johonkin vanhan commitin tilaan. 
 
+
+Voit selata logia nuolinäppäimillä. Pääset ulos _git log_:ista painamalla _q_.
+
 ## lisää harjoittelua
 
 Muista käyttää komentoa _git status_ mahdollisimman usein!
@@ -243,7 +256,7 @@ Seuraavaa tehtävää tekiessäsi kannattaa terminaaliin avata uusi välilehti j
 
 ## tiedoston poistaminen ja uudelleennimentä
 
-* Poista tiedosto _toinen.txt
+* Poista tiedosto _toinen.txt_
 * suorita _git status_
 * commitoi muutos
   * poista ensin tiedosto gitin alaisuudesta komennolla _git rm_
@@ -355,9 +368,10 @@ Git-repositorion juureen sijoitettavassa [.gitignore](https://www.atlassian.com/
 
 * Muuta viime viikon paikanpäällä tehtävässä tekemäsi hakemisto _Unicafe_ git-repositorioksi
   * komento _git init_
+  * **HUOM:** älä vielä lisää mitään commitoitavaksi!
   * muista tässäkin myös komennon _git status_ aktiivinen käyttö!
-* Luo repositorion juureen tiedosto _.gitignore_ ja määrittele siihen ignoroitavaksi hakemisto _target_ ja tiedosto _nbactions.xml_
-  * luo tiedosto joko geditillä tai nanolla
+* Luodaan repositorion juureen tiedosto _.gitignore_ ja määritellään siihen ignoroitavaksi hakemisto _target_ ja tiedosto _nbactions.xml_, eli
+  * luo tiedosto nanolla
   * tiedoston sisällöksi tulee
 
 <pre>
@@ -382,7 +396,7 @@ Untracked files:
 </pre>
 
 * eli vaikka hakemistossa on tiedosto _nbactions.xml_ sekä alihakemisto _target_, ei git niitä huomioi
-* lisää hakemistoon sisältö repositorioon
+* lisää hakemiston sisältö repositorioon
 * commitoi 
 * tarkasta tilanne komennolla _git status_
 * kokeile nyt suorittaa maven-komentoja, jotka tekevät muutoksia hakemistoon _target_
