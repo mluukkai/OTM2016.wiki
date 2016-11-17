@@ -3,7 +3,7 @@
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
 
-Tehtävät 1-3 liittyvät olio- ja luokkakaavioihin eli [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 
+Tehtävät 1-5 liittyvät olio- ja luokkakaavioihin eli [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävässä 5 voi olla apua [neljännen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoista 1-xx.
 
 ## 1.
 
