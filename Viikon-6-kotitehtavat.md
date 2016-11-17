@@ -1,5 +1,9 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
+## 0
+
+määrittelyv luokkakaavio, tilakaavio, aktiviteettikaavio
+
 ## 1
 
 [AppsForFinland-kilpailuun](http://www.apps4finland.fi) pari vuotta sitten osallistuneen [STOPPI-sovelluksen]( http://www.apps4finland.fi/kilpailutyo/stoppi/) toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
