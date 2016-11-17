@@ -8,33 +8,7 @@
 
 Mallinna sekvenssikaaviona sovelluksen eri osapuolten (matkustaja, puhelin, GPS-palvelu, HSL-verkkopalvelu, bussin sovellus, bussin kuljettaja) käymä interaktio.
 
-##  2
-
-Ohjelmointikursseilla on tutustuttu hyödylliseen luokkaan <code>ArrayList</code>. ArrayList-luokan olioden voi ajatella olevan automaattisesti itseään kasvattavia vaihtelevanmittaisia taulukoita, joihin voidaan säilöä muita olioita. Lyhyesti ilmaistuna ArrayList-oliot ovat "oliosäiliöitä".
-
-Etsi [Java-API:sta](http://docs.oracle.com/javase/8/docs/api/) luokka ArrayList.
-
-Tutkitaan ArrayListin ominaisuuksia. Tällä kertaa ei kiinnitetä huomiota ArrayListin metodeihin vaan sen sijaintiin Java-API:n luokkahierarkiassa. Eli mikä on ArrayList:in yläluokka, mitä sisarluokkia (eli yliluokan muita aliluokkia) sillä on, mikä on ArrayListin yliluokan yliluokka, mitä serkkuluokkia ArrayListilla on, jne ...
-
-**Erityisesti on syytä selvittää, mitä rajapintoja ArrayList mainitsee toteuttavansa? Mitä toteutettavissa rajapinnoissa luvataan?**
-
-Piirrä tilanteesta luokkakaavio. Jos kaavio kasvaa liian isoksi, älä tunge kaikkea kuvaan. Metodinimiä ei kannata luokkakaavioon ainakaan montaa merkitä.
- 
-ArrayList ja muut oliosäiliöt liittyvät läheisesti kurssin _Tietorakenteet ja algoritmit_ aihepiiriin. Erilaisten "oliosäiliöiden" luokkaperhe on erittäin hyödyllinen. Kuten huomataan, on erilaisia säiliöluokkia todella suuri määrä. Joskus onkin haastavaa löytää parhaiten omiin tarpeisiin soveltuva luokka.
-
-Ohjelmoinnin jatkokurssin [kolmannella viikolla](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/) tutustuttiin hieman ArrayListin tapaan toimivaan HashSet-luokkaan. **Miten HashSet sijoittuu Javan luokkahierarkiaan ArrayList:in suhteen? Mikä selittää sen, että HashSet:iä ja ArrayList:iä voi käyttää monin paikoin toistensa tilalla? Mitä eroavaisuuksia löytyy?**
-
-## 3
-
-Ohjelmoinnin jatkokurssilla myös <code>HashMap</code>:it ovat käyneet tutuksi. Tee sama HashMapien suhteen kuin mitä teit edellisessä tehtävässä ArrayListille, eli 
-
-* Mitä HashMap mainitsee toteuttavansa, ja rajapinnoissa luvataan? 
-* Mitä luokkia HashMap perii ja mitä ovat sen "sisarluokat"?
-  * Erityisen kiinnostava näistä on TreeMap, miten se eroaa HashMap:ista
-
-Tee myös HashMapin suhteista rajapintoihin ja muihin luokkiin luokkakaavio.
-
-## 4
+## 2
 
 Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Palkanlaskenta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Palkanlaskenta.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti, joka sisältää yrityksen palkanlaskentaa ja -maksuja hoitavan sovelluksen.
 
@@ -50,7 +24,7 @@ Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanM
 
 **Huom:** sovellus "suorittaa" tilisiirron lähettämällä tilisiirtopyynnön osoitteeseen [https://otmpaymentinterface.herokuapp.com/](https://otmpaymentinterface.herokuapp.com/). Kun suoritat ohjelman ensimmäistä kertaa, tilisiirtopalvelulta kuluu hetki (noin 10 sek) käynnistymiseen. 
 
-## 5
+## 3
 
 Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
 * Single responsibility principle
@@ -62,7 +36,7 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
-## 6
+## 4
 
 **Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
@@ -112,10 +86,13 @@ ja "kopioi" oleellisilta osin koodi mainiin:
 
 Näin debuggaus muuttunee helpommaksi.
 
-## 7
+## 5
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
 
+## 6 
+
+test exception...
