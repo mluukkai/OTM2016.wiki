@@ -1,9 +1,11 @@
-# KESKEN ÄLÄ TEE
-
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
 
-Tehtävät 1-4 liittyvät [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävät 5-7 liittyvät  [neljännen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 1-xx.
+Tehtävät 1-4 liittyvät [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävät 5-7 liittyvät  [neljännen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin 1-41.
+
+## Tehtävien palauttaminen
+
+Viikon kaikki tehtävät palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 ## 1.
 
