@@ -28,6 +28,9 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat)
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat)
 
+* vastauksia
+  * Etukäteen tehtävät [1 ja 2](https://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop.pdf) [3-6](https://www.cs.helsinki.fi/u/mluukkai/otm2016/malli3.pdf)
+
 ## viikko 4
 
 * tehtävät:
