@@ -21,7 +21,7 @@ Huomaa että isompia luokkamalleja kannattaa tehdä pala kerrallaan. Piirrä ens
 
 ## 2
 
-Pizzeriassa voi tilata annoksia, jotka ovat joko kebab- tai pizza- annoksia. Annokseen kuuluu aina jokin juoma. Pizzoissa on 2 - 5 täytettä, joiden perusteella pizzoja täytyy pystyä etsimään verkkosivulta. Täyte voi olla joko perinteinen täyte tai päivämäärän mukaan määräytyvä sesonki-täyte, jota on saatavissa vain tiettynä aikana. Joikaisen tilauksen yhteydessä asiakkaalle merkitään leima, joka oikeuttaa 25\% alennukseen kun leimoja on kertynyt yhteensä viisi kappaletta.
+Pizzeriassa voi tilata annoksia, jotka ovat joko kebab- tai pizza- annoksia. Annokseen kuuluu aina jokin juoma. Pizzoissa on 2 - 5 täytettä, joiden perusteella pizzoja täytyy pystyä etsimään verkkosivulta. Täyte voi olla joko perinteinen täyte tai päivämäärän mukaan määräytyvä sesonki-täyte, jota on saatavissa vain tiettynä aikana. Joikaisen tilauksen yhteydessä asiakkaalle merkitään leima, joka oikeuttaa 25% alennukseen kun leimoja on kertynyt yhteensä viisi kappaletta.
 
 
 ## 3.
