@@ -2,7 +2,7 @@
 
 **Jakaantukaa 3-5 hengen ryhmiin**
 
-Tehkää kohdealueen eli määrittelyvaiheen luokkamalli viime viikon laskarien verkkokaupasta. Verkkokaupan kuvaus [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat)
+Tehkää kohdealueen eli määrittelyvaiheen luokkamalli viime viikon laskarien verkkokaupasta. Verkkokaupan kuvaus [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat#1)
 
 Etsikää luokkakandidaatit [luennolla 4]((../raw/master/luennot/luento4.pdf?raw=true)) esitettyä käsiteanalyysiä käyttäen, eli kerätkää tehtäväkuvauksessa esiintyvät substantiivit. Karsikaa sen jälkeen ylimääräiset kandidaatit, eli attribuutit, synonyymit ja muut asiaan kuulumattomat (esim. toimintaa tai käyttöliittymäelementtejä kuvaavat nimet). Miettikää tämän jälkeen luokkien yhteydet ja yhteyksien laadut.
 
