@@ -41,6 +41,7 @@ Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa tilan
 
 Elokuvatietokantaan tallennetaan tietoja eri tuotantoyhtiöiden elokuvista. Elokuvalle määritetään aina sen nimi, kategoria (esim. animaatio, toiminta, seikkailu), pituus minuutteina, ikärajoitus (esim. K-13) ja lyhyt kuvaus sen juonesta. Elokuva voi olla jatko-osa toiselle elokuvalle. Elokuvaan liittyy myös lista sen tekijöistä, eli näyttelijöistä, ohjaajista ja käsikirjoittajista. Sama näyttelijä voi esiintyä elokuvassa useammassa roolissa, mutta samassa roolissa ei koskaan esiinny useampia kuin yksi näyttelijä (esim. ``Paul lapsena`` ja ``Paul aikuisena`` ovat eri rooleja). Käsikirjoittajat ja ohjaajat voivat myös näytellä elokuvissa. Kaikista elokuvan tekijöistä tallennetaan elokuvatietokantaan nimi ja syntymävuosi, sekä lista elokuvista, jota he ovat olleet tekemässä, mutta näyttelijöistä tallennetaan lisäksi lista palkinnoista, joita he ovat voittaneet tietystä roolisuorituksesta elokuvassa.
 
+Mallinna tilanne luokkakaaviona.
 
 ##  6
 
