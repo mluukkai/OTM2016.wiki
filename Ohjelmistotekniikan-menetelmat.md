@@ -17,8 +17,8 @@
 |  8.11.  | Käyttötapausmalli | 5-21 |
 |  15.11. | Luokkakaavio | 21-35 |
 |  22.11. | Luokkamallin muodostaminen | 36-53 |
-|  29.11. | Sekvenssikaavio ja kommunikaatiokaavio | 54-65 |
-|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu | |
+|  29.11. | Sekvenssikaavio, kommunikaatiokaavio, tilakaavio, aktiviteettikaavio | 54-65, 103-112 |
+|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu | 66-102 |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
