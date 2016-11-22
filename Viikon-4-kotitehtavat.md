@@ -1,11 +1,15 @@
 
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
 
-Tehtävät 1-4 liittyvät [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävät 5-7 liittyvät  [neljännen luennon](../raw/master/luennot/luento4.pdf?raw=true) kalvoihin 1-41.
+Tehtävät 1-3 liittyvät [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävät 4-7 liittyvät  [neljännen luennon](../raw/master/luennot/luento4.pdf?raw=true) kalvoihin 1-41.
 
 ## Tehtävien palauttaminen
 
 Viikon kaikki tehtävät palautetaan tulemalla paikalle laskaritilaisuuteen.
+
+## HUOM
+
+Tehtävä 2 siirretty tehtäväksi 4 tiistaina klo 11.14
 
 ## 1.
 
@@ -19,13 +23,7 @@ Voit olettaa, että luokat ovat pelilauta, ruutu, pelinappula, pelaaja, noppa ja
 
 Huomaa että isompia luokkamalleja kannattaa tehdä pala kerrallaan. Piirrä ensin vaikkapa kaikki luokat paperille. Mieti yhteyksiä esim. kahden luokan välillä kerrallaan. 
 
-## 2
-
-Pizzeriassa voi tilata annoksia, jotka ovat joko kebab- tai pizza- annoksia. Annokseen kuuluu aina jokin juoma. Pizzoissa on 2 - 5 täytettä, joiden perusteella pizzoja täytyy pystyä etsimään verkkosivulta. Täyte voi olla joko perinteinen täyte tai päivämäärän mukaan määräytyvä sesonki-täyte, jota on saatavissa vain tiettynä aikana. Jokaisen tilauksen yhteydessä asiakkaalle merkitään leima, joka oikeuttaa 25% alennukseen kun leimoja on kertynyt yhteensä viisi kappaletta.
-
-Mallinna tilanne luokkakaaviona.
-
-## 3.
+## 2.
 
 Tarkastellaan seuraavaa yliopiston kursseihin, niiden esitietovaatimuksiin, kurssitoteutuksiin sekä opettajiin liittyvä tilannetta.
 
@@ -33,9 +31,16 @@ Kurssilla voi olla esitietovaatimuksina useampi muu kurssi. Välttämättä esit
 
 Mallinna tilanne luokkakaaviona. Voit olettaa, että luokat ovat kurssi, kurssitoteutus, koe, harjoitusryhmä ja henkilökunnan jäsen. Muut tekstissä mainitut käsitteet eivät siis ole luokkia vaan yhteyksiä, yhteyden rooleja tai attribuutteja.
 
-## 4.
+## 3.
  
 Piirrä edellisen tehtävän luokkakaavion mukainen oliokaavio, joka kuvaa tilanteen kurssien Ohjelmoinnin perusteet, Ohjelmistotekniikan menetelmät ja Johdatus tietojenkäsittelytieteeseen sekä niiden tämän syksyn toteutusten osalta. Kaikkia laskariryhmiä ja opettajia ei tarvitse oliokaaviossa huomioida.
+
+## 4
+
+Pizzeriassa voi tilata annoksia, jotka ovat joko kebab- tai pizza- annoksia. Annokseen kuuluu aina jokin juoma. Pizzoissa on 2 - 5 täytettä, joiden perusteella pizzoja täytyy pystyä etsimään verkkosivulta. Täyte voi olla joko perinteinen täyte tai päivämäärän mukaan määräytyvä sesonki-täyte, jota on saatavissa vain tiettynä aikana. Jokaisen tilauksen yhteydessä asiakkaalle merkitään leima, joka oikeuttaa 25% alennukseen kun leimoja on kertynyt yhteensä viisi kappaletta.
+
+Mallinna tilanne luokkakaaviona.
+
 
 ## 5
 
