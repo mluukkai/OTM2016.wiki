@@ -1,5 +1,3 @@
-# KESKEN, ÄLÄ TEE
-
 **Jakaantukaa 3-5 hengen ryhmiin**
 
 Tehkää kohdealueen eli määrittelyvaiheen luokkamalli viime viikon laskarien verkkokaupasta. Verkkokaupan kuvaus [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat#1)
