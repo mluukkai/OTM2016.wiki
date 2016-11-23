@@ -287,11 +287,46 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 Haluamme suorittaa ohjelmamme komentoriviltä ja laittaa ohjelmamme julkisesti saataville, siten että kuka tahasa pystyy käyttämään ohjelmaa. Tämä onnistuu helposti jos paketoimme ohjelmamme [jar-paketiksi](https://en.wikipedia.org/wiki/JAR_(file_format))
 
-Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia
+Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
+* Lisää seuraava tiedoston pom.xml sisälle, esim. juuri ennen viimeistä riviä.
 
 
+´´´xml
+        <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>1.6</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+                            <transformers>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                    <mainClass>fi.helsinki.cs.otmtestiappi.Main</mainClass>
+                                </transformer>
+                            </transformers>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
 
-## Github 
+    </build>        
+´´´ 
+
+Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman sisältävän luokan täydellinen nimi:
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png)
+
+* Saat nyt luotua jar-tiedoston antamalla komentoriviltä komennon _mvn package_
+* komento luo hakemiston _target_ sisälle kaksi jar-päätteistä tiedostoa, niistä oikea on se, jonka nimessä *ei* ole sanaa original
+* ohjelman voi nyt suorittaa komennolla <code>java -jar jartiedoston_nimi.jar</code>
+* suorita ohjelma komentoriviltä
+
+## Github release
 
 * release
 
