@@ -340,15 +340,23 @@ Yksi mahdollisuus on luoda GitHubiin release, eli julkaistu versio.
 
 Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositoriosi klikkaamalla repositoriosivusi kohtaa "1 release" ja suoritettavissa komennolla <code>java -jar tiedostonnimi.jar</code> olettaen että koneelle on asennettu Javan versio 1.8
 
-## lisää gittiä
-
 Tämän kurssin osalta git-harjoittelumme loppuu tähän. Nyt opittu riittää hyvin yhden ihmisen käyttöön, esim. ohjelmoinnin harjoitustyön yhteydessä.
 
-Kurssilla Ohjelmistotuotanto jatkamme tutustumalla mm
-* vanhojen committien tietojen palauttamiseen
-* brancheihin, eli mahdollisuuteen pitää yhdestä repositoriossa useita "rinnakkaisia" commit-historioita
+Gitissä on runsaasti hyödyllisiä ominaisuuksia. Nopeimmat voivat vielä tehdä seuraavan bonus-tehtävän.
 
-Gating opiskelua kannattaa ilman muuta jatkaa myös omin päin. Internetistä löytyy suuri määrä enemmän tai vähemmän hyviä tuoriaaleja. Seuraavassa muutama linkki
+## bonustehtävä: branchit
+
+Tutustu gitin brancheihin lukemalla [tämä](https://www.atlassian.com/git/tutorials/using-branches/git-branch)
+* Tee projektiisi uusi branchi ja siirry branchiin
+* Laajenna ohjelmaasi haluamallasi tavalla, lisää ja committoi muutokset uuteen branchiin
+* Kun olet tyytyväinen muutoksiisi, pushaa branchi GitHubiin
+* Tee uuteen branchiin jokin muutos GitHubissa
+* Pullaa muutokset paikalliseen repositorioon
+* Mergel branchiin tekemät muutoksesi GitHubiin
+
+## lisää gitiä
+
+Gitin opiskelua kannattaa ilman muuta jatkaa myös omin päin. Internetistä löytyy suuri määrä enemmän tai vähemmän hyviä tuoriaaleja. Seuraavassa muutama linkki
 * <https://www.atlassian.com/git/tutorials/>
 * <http://learngitbranching.js.org>
 * <http://ohshitgit.com>
