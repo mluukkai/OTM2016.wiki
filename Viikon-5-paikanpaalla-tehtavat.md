@@ -247,7 +247,7 @@ Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepo
 * push muutokset githubiin
 * varmista GitHubista että muutos menee perille
 
-## hieman mavenia
+## hieman lisää mavenia
 
 * Luo NetBeansilla maven-muotoinen projekti, jonka sijoitat tehtävien alussa tekemäsi _repositoriosi juureen_.
   * projektin sijainnin pystyt määrittelemään uuden projektin luomisdialogin kohdassa _project location_
@@ -352,7 +352,9 @@ Tutustu gitin brancheihin lukemalla [tämä](https://www.atlassian.com/git/tutor
 * Kun olet tyytyväinen muutoksiisi, pushaa branchi GitHubiin
 * Tee uuteen branchiin jokin muutos GitHubissa
 * Pullaa muutokset paikalliseen repositorioon
-* Mergel branchiin tekemät muutoksesi GitHubiin
+* katso komennolla _gitk -a_ miltä repositoriosi tällä hetkellä näyttää
+* Mergeä branchiin tekemät muutoksesi masteriin
+* katso repositorion tila mergeämisen jälkeen komennolla _gitk -a_
 
 ## lisää gitiä
 
