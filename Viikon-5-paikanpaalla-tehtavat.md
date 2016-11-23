@@ -161,8 +161,9 @@ Branch master set up to track remote branch master from origin.
 * varmista GitHubista että muutokset näkyvät
 
 * Paikallinen repositoriosi ja GitHubin etärepositorio ovat jälleen samassa tilassa. 
-* Lisää GitHubin avulla hakemistoon _dokumentaatio_ uusi tiedosto, nimeltään *maarittely.md*
-  * kirjoita tiedotoon jotain
+* Lisää GitHubin avulla hakemistoon _dokumentaatio_ uusi tiedosto, nimeltään *maarittelydokumentti.md*
+  * piirrä [yuml.me](http://yuml.me):lla joku kaavio (valmiit esimerkkikaaviot käyvät)
+  * lisää kaavio kuvaksi määrittelydokumenttiin
 * Tee README.md:sta linkki uuteen tiedostoon
 * pullaa muutokset paikalliselle koneelle
 
