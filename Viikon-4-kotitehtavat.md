@@ -1,5 +1,5 @@
 
-Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat) oleva tehtävä
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-4-paikanpaalla-tehtavat) oleva tehtävä
 
 Tehtävät 1-3 liittyvät [kolmannen luennon](../raw/master/luennot/luento3.pdf?raw=true) kalvoihin. Tehtävät 4-7 liittyvät  [neljännen luennon](../raw/master/luennot/luento4.pdf?raw=true) kalvoihin 1-41.
 
