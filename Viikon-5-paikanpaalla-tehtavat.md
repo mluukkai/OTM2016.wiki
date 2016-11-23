@@ -153,10 +153,9 @@ Branch master set up to track remote branch master from origin.
 * saamme tuotua muutokset paikalliselle koneelle komennolla _git pull_
 * kokeile komentoa ja varmista, että muuttunut sisältö on nyt paikallisessa repositoriossa
 
-
 ## lisää githubia
 
-* pull
+* muutos ja push
 
 * forwardissue
 
