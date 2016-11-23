@@ -6,6 +6,8 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 
 **NOTE** onhan editori setattu?
 
+**NOTE2** kovaa mluukkai@melkki...
+
 * Tee uusi hakemisto
 * Tee hakemistosta git-repositorio
   * muista koko ajan käyttää tärkeää komentoa _git status_
@@ -244,14 +246,59 @@ Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepo
 * push muutokset githubiin
 * varmista GitHubista että muutos menee perille
 
-## mvn
+## hieman mavenia
 
-* jar
+* Luo NetBeansilla maven-muotoinen projekti, jonka sijoitat tehtävien alussa tekemäsi _repositoriosi juureen_.
+  * projektin sijainnin pystyt määrittelemään uuden projektin luomisdialogin kohdassa _project location_
+* Jos loit sovelluksen oikeaan paikkaan _git status_ -komennon tuloste on suunilleen seuraavanlainen
+
+´´´ 
+➜  mluukkai@melkki:~/otm_viikko5$ git status
+On branch master
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	otmtestiappi/
+
+nothing added to commit but untracked files present (use "git add" to track)
+´´´ 
+
+* lisää ja commitoi sovellus repositorioon
+* tee sovellukselle yksinkertainen pääohjelma, eli luokka jonka sisällä on metodi
+
+´´´ java
+    public static void main(String[] args) {
+        System.out.println("testing...");
+    }
+´´´ 
+
+* **ÄLÄ** vielä suorita ohjelmaa
+* lisää ja commitoi sovellus repositorioon
+* kuten muistamme, maven-projektien alle syntyy komentojen suorittamisen seurauksena hakemisto _target_
+* emme halua hakemistoa git-repositorioomme, eli se tulee ignoroida
+* suorita nyt ohjelma
+* huomaat että sovelluksen alle muodostuu hakemisto _target_
+* jos kokeilet mitä _git stautus_ sanoo, huomaat että yllättäen git ignoroi syntyneen target-hakemiston
+* NetBeans onkin lisännyt automaattisesti hakemiston ignoroitavksi
+* Katso miltä .gitignore näyttää, lisää ja commitoi siihen tuulut muutos
+
+Haluamme suorittaa ohjelmamme komentoriviltä ja laittaa ohjelmamme julkisesti saataville, siten että kuka tahasa pystyy käyttämään ohjelmaa. Tämä onnistuu helposti jos paketoimme ohjelmamme [jar-paketiksi](https://en.wikipedia.org/wiki/JAR_(file_format))
+
+Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia
+
+
 
 ## Github 
 
 * release
 
-## git
+## lisää gittiä
 
-* vanhojen committien katsominen
+* workflow monella koneella
+* vanhoihin committeihin palaaminen
+* monta käyttäjä per repo
+* branchit
+* giignoreja <https://github.com/github/gitignore>
