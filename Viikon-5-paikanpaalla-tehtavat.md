@@ -9,7 +9,7 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
   * muista koko ajan käyttää tärkeää komentoa _git status_
 * Lisää hakemistoon tiedosto nimeltään README.md
 * Kirjoita tiedostoon jotain
-  * muotoile tekstisi [markup-notaatiota](https://jira.atlassian.com/secure/WikiRendererHelpAction.jspa?section=all) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
+  * muotoile tekstisi [markup-notaatiota](https://guides.github.com/features/mastering-markdown/) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
   * näemme pian tekstin ruudulla muotoiltuna
   * käytä nano-editoria
 * commitoi tiedosto
@@ -25,7 +25,7 @@ Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuks
 **HUOM** tee komennot täsmälleen ohjeen mukaisessa järjestyksessä
 
 * editoi tiedostoa README.md geditillä
-  * lisää tekstiin esim. _quote_-osio
+  * lisää tekstiin esim. _blockquote_
 * talleta muutokset
 * tarkista nyt hakemiston tilanne (komennolla ls) sekä git status
 * hakemistoon olisi pitänyt syntyä "matotiedosto" _README.md~_ 
@@ -109,11 +109,53 @@ Please make sure you have the correct access rights
 and the repository exists.
 ´´´
 
-Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suorittaa _julkisen avaimen_ autentikoinnin. Se ei kuitenkaan onnistu koska emme ole kertoneet gitille julkista salausavaintamme.
+Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suorittaa [julkisen avaimen](https://the.earth.li/~sgtatham/putty/0.55/htmldoc/Chapter8.html) autentikoinnin. Se ei kuitenkaan onnistu koska emme ole kertoneet gitille julkista salausavaintamme.
 
-* ssh key
+* luo salausavain antamalla komentoriviltä komento _ssh-keygen_
+  * voit vastata kaikkiin kysymyksiin enterillä
+* syntyy kaksi salausavainta, salainen ja julkinen. ne sijoitetaan kotihakemistosi alla olevaa hakemistoon _.ssh_
+* mene hakemistoon ja katso hakemiston sisältöä
+* tiedosto _id_rsa.pub_ sisältää julkisen avaimen, se on tarkoitus kopioida githubiin jotta avaimeen perustuva kirjautuminen onnistuisi
+* näet tiedoston sisällön komennolla _cat id_rsa.pub_
 
-* push
+* mene GitHubin asetussivulle klikkamalla oikean yläkulman symbolista ja valitsemalla _settings_
+* valitse settingseistä _SSH and GPG keys_
+* luo uusi _SSH avain_ 
+  * anna avaimelle joku _title_ (esim. laitos) ja kopioi tiedoston id_rsa.pub sisältö kohtaan _key_
+
+* Suorita uudelleen push:
+
+´´´
+mluukkai@melkki:~/otm_viikko5$ git push --set-upstream origin master
+Counting objects: 8, done.
+Delta compression using up to 4 threads.
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (8/8), 714 bytes | 0 bytes/s, done.
+Total 8 (delta 0), reused 0 (delta 0)
+To git@github.com:mluukkai-cs/otm2016-viikko5.git
+ * [new branch]      master -> master
+Branch master set up to track remote branch master from origin.
+´´´ 
+
+* nyt kaikki näyttää toimivan
+* mene GitHub-repositoriosi sivulle
+  * löydät kaikki repositoriosi valitsemalla GitHubin oikeasta yläkulmasta klikkaamalla "your profile" ja avautuvasta näkymästä "repositories"
+* huomaat että tiedostot näkyvät nyt repositorion sivulla. sivulle renderöityy repositorion juuressa olevan README.md:n sisältö markdown-muotoiltuna
+
+* voit editoida repositoriossa olevia tiedostoja suoraan githubin editorilla menemällä tiedoston sivulle ja painamalla kynäsymbolia
+* tee README.md:hen linkki käyttöohjeeseen, eli repositoriossa olevan hakemiston dokumentointi sisältämään tiedostoon kaytto-ohje.md
+  * ohje linkin muodostamiseen löytyy[täältä](https://guides.github.com/features/mastering-markdown/l)
+  * käyttöohjeen urlin saat navigoimalla GitHubissa tiedostoon ja kopioimalla osoitteen selaimen osoiteriviltä 
+* jos teet kaiken oikein, pääset README.md:ssä olevaa luomaasi linkkiä klikkaamalla käyttöohjeeseen
+
+* GitHubissa tekemämme muutokset ovat tehneet etärepositorioon uuden commitin
+* etärepositorio on nyt _edellä_ paikallista repositorioamme
+* saamme tuotua muutokset paikalliselle koneelle komennolla _git pull_
+* kokeile komentoa ja varmista, että muuttunut sisältö on nyt paikallisessa repositoriossa
+
+
+## lisää githubia
+
 * pull
 
 * forwardissue
