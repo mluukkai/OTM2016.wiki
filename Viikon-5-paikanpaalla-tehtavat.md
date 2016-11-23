@@ -155,7 +155,16 @@ Branch master set up to track remote branch master from origin.
 
 ## lisää githubia
 
-* muutos ja push
+* Tee paikallisella koneella jokin muutos esim. tiedostoon README.md
+* lisää ja committaa muutos
+* vie muutokset githubiin komennolla _git push_
+* varmista GitHubista että muutokset näkyvät
+
+* Paikallinen repositoriosi ja GitHubin etärepositorio ovat jälleen samassa tilassa. 
+* Lisää GitHubin avulla hakemistoon _dokumentaatio_ uusi tiedosto, nimeltään *maarittely.md*
+  * kirjoita tiedotoon jotain
+* Tee README.md:sta linkki uuteen tiedostoon
+* pullaa muutokset paikalliselle koneelle
 
 * forwardissue
 
