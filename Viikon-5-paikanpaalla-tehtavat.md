@@ -69,7 +69,7 @@ Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https:/
   * uuden repositorion luomistoiminto löytyy vasemman ylänurkan plus-symboolin alta
 * Älä laita rastia kohtaan *Initialize this repository with a README*
 
-<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png" alt="alt text" width="400">
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png" alt="alt text" width="600">
 
 Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
 * etärepositorion lisääminen onnistuu komennolla _git remote add_
