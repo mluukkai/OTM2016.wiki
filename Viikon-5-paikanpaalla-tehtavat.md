@@ -76,36 +76,36 @@ Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen 
 * kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta ...or push an existing repository from the command line*
 * omassa esimerkissäni rivi on
 
-´´´ bash
+``` bash 
 git remote add origin git@github.com:mluukkai-cs/otm2016-viikko5.git
-´´´
+```
 
 * pastea rivi komentoriville ja suorita komento painamalla enter
 * suorita komento _git remote -v_
 * tulostus kertoo, että githubin etärepositorio on liitetty paikalliseen repositorioosi nimellä _origin_
 
-´´´ bash
+``` bash
 mluukkai@melkki:~/otm_viikko5$ git remote  -v
 origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (fetch)
 origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
-´´´
+```
 
 * _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi mikä tahansa ja etärepositorioitakin voi olla useita
 
 * voimme siirtää repositoriomme tilan etärepositorioon komennolla _git push_
 * kokeillaan
 
-´´´
+```
 mluukkai@melkki:~/otm_viikko5$ git push
 fatal: The current branch master has no upstream branch.
 To push the current branch and set the remote as upstream, use
 
     git push --set-upstream origin master
-´´´
+```
 
 Tulee pieni valitus ja git ehdottaa komennon parametrillista versiota. Kokeillaan sitä:
 
-´´´
+```
 mluukkai@melkki:~/otm_viikko5$ git push --set-upstream origin master
 Warning: Permanently added the RSA host key for IP address '192.30.253.112' to the list of known hosts.
 Permission denied (publickey).
@@ -113,7 +113,7 @@ fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights
 and the repository exists.
-´´´
+```
 
 Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suorittaa [julkisen avaimen](https://the.earth.li/~sgtatham/putty/0.55/htmldoc/Chapter8.html) autentikoinnin. Se ei kuitenkaan onnistu koska emme ole kertoneet gitille julkista salausavaintamme.
 
@@ -131,7 +131,7 @@ Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suoritta
 
 * Suorita uudelleen push:
 
-´´´
+```
 mluukkai@melkki:~/otm_viikko5$ git push --set-upstream origin master
 Counting objects: 8, done.
 Delta compression using up to 4 threads.
@@ -141,7 +141,7 @@ Total 8 (delta 0), reused 0 (delta 0)
 To git@github.com:mluukkai-cs/otm2016-viikko5.git
  * [new branch]      master -> master
 Branch master set up to track remote branch master from origin.
-´´´ 
+``` 
 
 * nyt kaikki näyttää toimivan
 * mene GitHub-repositoriosi sivulle
@@ -180,7 +180,7 @@ Branch master set up to track remote branch master from origin.
 * yritä nyt pushata paikallisen repositorion muutokset githubiin
 * seurauksena on virheilmoitus
 
-´´´ 
+``` 
 mluukkai@melkki:~/otm_viikko5$ git push
 To git@github.com:mluukkai-cs/otm2016-viikko5.git
  ! [rejected]        master -> master (fetch first)
@@ -191,7 +191,7 @@ hint: to the same ref. You may want to first integrate the remote changes
 hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 mluukkai@melkki:~/otm_viikko5$
-´´´ 
+``` 
 
 * Tulet törmäämään tähän varmaan useasti jatkossakin.
 * Ongelma ei ole paha. Koska paikalliset ja GitHubin muutokset ovat kohdistuneet eri tiedostoihin selviämme helposti 
@@ -225,7 +225,7 @@ Teimme äsken repositorion ensin paikallisesti ja linkitimme sen GitHubissa olev
   * **ÄLÄ** kuitenkaan mene minkään git-repositorion sisälle
 * anna kloonauskomento, parametrina kloonausurl
 
-´´´ 
+``` 
 mluukkai@melkinkari:~$ git clone git@github.com:mluukkai-cs/otm2016-uusi.git
 Cloning into 'otm2016-uusi'...
 remote: Counting objects: 9, done.
@@ -234,13 +234,13 @@ remote: Total 9 (delta 0), reused 0 (delta 0), pack-reused 0
 Receiving objects: 100% (9/9), done.
 Checking connectivity... done.
 mluukkai@melkinkari:~$
-´´´ 
+``` 
 
 Hakemistoosi syntyy uusi hakemisto, esimerkissä nimeltään _otm2016-uusi_, eli oletusarvoisesti nimi päätellään kloonausurkista. Uuden hakemiston nimen voi myös määritellä itse antamalla komennolle lisäparametrin:
 
-´´´ 
+``` 
 git clone git@github.com:mluukkai-cs/otm2016-uusi.git hakemiston_nimi
-´´´ 
+``` 
 
 Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepositoriossa.
 * tee repositorioon jokin muutos, lisää ja committoi
@@ -253,7 +253,7 @@ Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepo
   * projektin sijainnin pystyt määrittelemään uuden projektin luomisdialogin kohdassa _project location_
 * Jos loit sovelluksen oikeaan paikkaan _git status_ -komennon tuloste on suunilleen seuraavanlainen
 
-´´´ 
+``` 
 ➜  mluukkai@melkki:~/otm_viikko5$ git status
 On branch master
 
@@ -265,16 +265,16 @@ Untracked files:
 	otmtestiappi/
 
 nothing added to commit but untracked files present (use "git add" to track)
-´´´ 
+``` 
 
 * lisää ja commitoi sovellus repositorioon
 * tee sovellukselle yksinkertainen pääohjelma, eli luokka jonka sisällä on metodi
 
-´´´ java
+``` java
     public static void main(String[] args) {
         System.out.println("testing...");
     }
-´´´ 
+``` 
 
 * **ÄLÄ** vielä suorita ohjelmaa
 * lisää ja commitoi sovellus repositorioon
@@ -292,7 +292,7 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
 * Lisää seuraava tiedoston pom.xml sisälle, esim. juuri ennen viimeistä riviä.
 
 
-´´´xml
+```xml
         <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
@@ -316,7 +316,7 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
         </plugins>
 
     </build>        
-´´´ 
+``` 
 
 Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman sisältävän luokan täydellinen nimi:
 
