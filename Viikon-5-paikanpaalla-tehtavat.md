@@ -25,7 +25,7 @@ Monet ohjelmat generoivat tiedostoja ja hakemistoja omien konfiguraatioidensa ym
 
 Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuksista (edit/preferences), että se on määritelty tekemään automaattisia backup-tiedostoja
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png =250x)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
 
 **HUOM** tee komennot täsmälleen ohjeen mukaisessa järjestyksessä
 
@@ -69,7 +69,7 @@ Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https:/
   * uuden repositorion luomistoiminto löytyy vasemman ylänurkan plus-symboolin alta
 * Älä laita rastia kohtaan *Initialize this repository with a README*
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png)
 
 Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
 * etärepositorion lisääminen onnistuu komennolla _git remote add_
