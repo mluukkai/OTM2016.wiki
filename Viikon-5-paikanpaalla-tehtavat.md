@@ -4,9 +4,12 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 
 ## kertausta
 
+**NOTE** onhan editori setattu?
+
 * Tee uusi hakemisto
 * Tee hakemistosta git-repositorio
   * muista koko ajan käyttää tärkeää komentoa _git status_
+  * muista myös _git add -p_ muutoksia lisätessäsi
 * Lisää hakemistoon tiedosto nimeltään README.md
 * Kirjoita tiedostoon jotain
   * muotoile tekstisi [markup-notaatiota](https://guides.github.com/features/mastering-markdown/) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
@@ -167,12 +170,41 @@ Branch master set up to track remote branch master from origin.
 * Tee README.md:sta linkki uuteen tiedostoon
 * pullaa muutokset paikalliselle koneelle
 
-* forwardissue
+* joskus käy niin, että paikallinen ja etärepositorio menevät epäsynkroniin, siten että molempiin tehdään yhtäaikaa uusi commit
+* luodaan tälläinen tilanne
+* tee paikalliseen repositorioon muutos tiedostoon _README.md_, lisää ja committoi muutos
+* tee GitHubiin muutos johonkin muualle, esim. tiedostoon _kaytto-ohje.md_
+* yritä nyt pushata paikallisen repositorion muutokset githubiin
+* seurauksena on virheilmoitus
+
+´´´ 
+mluukkai@melkki:~/otm_viikko5$ git push
+To git@github.com:mluukkai-cs/otm2016-viikko5.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'git@github.com:mluukkai-cs/otm2016-viikko5.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+mluukkai@melkki:~/otm_viikko5$
+´´´ 
+
+* Tulet törmäämään tähän varmaan useasti jatkossakin.
+* Ongelma ei ole paha. Koska paikalliset ja GitHubin muutokset ovat kohdistuneet eri tiedostoihin selviämme helposti 
+* ensin pullaamme muutokset paikalliseen repositorioon komennolla _git pull_
+  * pullaaminen synnyttää ns. merge commitin jolle joudumme määrittelemään commit-viestin avautuvaan editoriin
+  * oletusarvoinen viesti käy, eli riittää että poistut editorista tallentaen muutokset
+* ja pushaamme ne uudelleen githubiin
+* nyt paikallinen ja etärepositorio ovat taas synkroonissa*
+
+Jos muutokset olisivat kohdistuneet samaan tiedostoon, olisi syntynyt hieman vakavampi tilanne, eli _merge konflikti_. Konfliktit on pakko selvittää itse editorin avulla. On toki olemassa työkaluja, mergetooleja, jotka auttavat konfliktin selvittämisessä. Emme kuitenkaan mene tällä kurssilla git-konflikteihin.
+
+Nyrkkisääntönä kannattaa pitää aina sitä, että kun rupeat työskentelemään paikallisessa repositoriossa, pullaa ensin kaikki muutokset etärepositorriosta. Ja kun lopetat työskentelyn, pushaa muutokset etärepositorioon. Näin konflikteja ei yhden ihmisen työskentelyssä todennäköisesti tule.
+
+## GitHubissa olevan reposition kloonaaminen
 
 * clone
-
-
-## readmen linkki
 
 ## git
 
