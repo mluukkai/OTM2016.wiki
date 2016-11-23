@@ -37,7 +37,7 @@ Koska käytämme versionhallintaa, ei editorin tekemille backupeille ole käytt�
 * gitignoraa matotiedosto
   * eli tee hakemistoon tiedosto _.gitignore_ ja merkkaa siihen README.md~ ignoroitavksi
 * varmista nyt komennolla _git status_ että README.md:n matoversio on ignoroitu
-* commitoi tiedosto .gitignore
+* lisää ja commitoi tiedosto .gitignore
 
 * Tee repositoriosi sisälle uusi hakemisto _dokumentointi_ ja sen sisälle tiedosto _kaytto-ohje.md_ kirjota tiedostoon jotain
 * lisää ja commitoi muutokset
