@@ -58,9 +58,36 @@ Vaikka käytimme nyt gedit-editoria, kyseessä on niin huono editori, että sen 
 Gitin käytöstä on toki hyötyä jo harjoittelemallammekin tavalla, eli muodostamalla paikallisen koneen hakemistosta repositorio. Pääsemme kuitenkin nauttimaan kertaluokkaa suuremmista hyödyistä liittämällä repositoriomme internetissä olevaan _etärepositorioon_. Etärepositorion kautta repositorion tiedostot on helppo jakaa useiden koneiden tai/ja useiden käyttäjien kesken.
 
 Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https://github.com)
-* luo tunnus
 
-* remote add
+* Luo itsellesi tunnus GitHubiin 
+* Luo uusi repositorio
+  * uuden repositorion luomistoiminto löytyy vasemman ylänurkan plus-symboolin alta
+* Älä laita rastia kohtaan *Initialize this repository with a README*
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
+
+Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
+* etärepositorion lisääminen onnistuu komennolla _git remote add_
+* kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta ...or push an existing repository from the command line*
+* omassa esimerkissäni rivi on
+
+´´´
+git remote add origin git@github.com:mluukkai-cs/otm2016-viikko5.git
+´´´
+* pastea rivi komentoriville ja suorita komento painamalla enter
+* suorita komento _git remote -v_
+* tulostus kertoo, että githubin etärepositorio on liitetty paikalliseen repositorioosi nimellä _origin_
+
+´´´
+mluukkai@melkki:~/otm_viikko5$ git remote  -v
+origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (fetch)
+origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
+´´´
+
+* _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi mikä tahansa ja etärepositorioitakin voi olla useita
+
+* voimme siirtää repositoriomme tilan etärepositorioon komennolla _git push_
+
 * push
 * clone
 * ssh key
