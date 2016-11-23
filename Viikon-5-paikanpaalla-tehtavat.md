@@ -27,6 +27,8 @@ Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuks
 
 ![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
 
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png" alt="alt text" width="100" height="200">
+
 **HUOM** tee komennot täsmälleen ohjeen mukaisessa järjestyksessä
 
 * editoi tiedostoa README.md geditillä
