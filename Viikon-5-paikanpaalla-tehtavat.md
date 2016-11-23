@@ -6,7 +6,7 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 
 **NOTE** onhan editori setattu?
 
-**NOTE2** kovaa mluukkai@melkki...
+**NOTE2** korvaa mluukkai@melkki...
 
 * Tee uusi hakemisto
 * Tee hakemistosta git-repositorio
@@ -338,12 +338,18 @@ Yksi mahdollisuus on luoda GitHubiin release, eli julkaistu versio.
 
 <img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-6.png" alt="alt text" width="800">
 
-Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositoriosi klikkaamalla repositoriosivusi kohtaa "1 release"
+Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositoriosi klikkaamalla repositoriosivusi kohtaa "1 release" ja suoritettavissa komennolla <code>java -jar tiedostonnimi.jar</code> olettaen että koneelle on asennettu Javan versio 1.8
 
 ## lisää gittiä
 
-* workflow monella koneella
-* vanhoihin committeihin palaaminen
-* monta käyttäjä per repo
-* branchit
-* giignoreja <https://github.com/github/gitignore>
+Tämän kurssin osalta git-harjoittelumme loppuu tähän. Nyt opittu riittää hyvin yhden ihmisen käyttöön, esim. ohjelmoinnin harjoitustyön yhteydessä.
+
+Kurssilla Ohjelmistotuotanto jatkamme tutustumalla mm
+* vanhojen committien tietojen palauttamiseen
+* brancheihin, eli mahdollisuuteen pitää yhdestä repositoriossa useita "rinnakkaisia" commit-historioita
+
+Gating opiskelua kannattaa ilman muuta jatkaa myös omin päin. Internetistä löytyy suuri määrä enemmän tai vähemmän hyviä tuoriaaleja. Seuraavassa muutama linkki
+* <https://www.atlassian.com/git/tutorials/>
+* <http://learngitbranching.js.org>
+* <http://ohshitgit.com>
+* valmiita gitignoremäärittelyjä erityyppisille projekteille <https://github.com/github/gitignore>
