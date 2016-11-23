@@ -25,7 +25,7 @@ Monet ohjelmat generoivat tiedostoja ja hakemistoja omien konfiguraatioidensa ym
 
 Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuksista (edit/preferences), että se on määritelty tekemään automaattisia backup-tiedostoja
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png){:height="36px" width="36px"}
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
 
 **HUOM** tee komennot täsmälleen ohjeen mukaisessa järjestyksessä
 
