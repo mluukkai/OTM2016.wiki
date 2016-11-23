@@ -329,7 +329,15 @@ Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman 
 
 ## Github release
 
-* release
+Jar-tiedosto siis generoituu hakemistoon target, eli se ei tallennu repositorioon. Miten saamme levitettyä ohjelmistmme potentiaalisille käyttäjille? 
+
+Yksi mahdollisuus on luoda GitHubiin release, eli julkaistu versio.
+* klikkaa repositorion GitHub-sivulta kohtaa "0 releases"
+* määrittele julkaisun tiedot ja lisää jar-tiedosto releasen
+
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-6.png" alt="alt text" width="800">
+
+
 
 ## lisää gittiä
 
