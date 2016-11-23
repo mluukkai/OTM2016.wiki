@@ -203,7 +203,7 @@ mluukkai@melkki:~/otm_viikko5$
 * kato repositorion tilaasi nyt komennolla _gitk_
 * näet, että repositorion uusimmalla commitilla on nyt kaksi edeltäjää, paikallinen commit ja etärepositorion commit
 
-<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png" alt="alt text" width="400">
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png" alt="alt text" width="800">
 
 Jos muutokset olisivat kohdistuneet samaan tiedostoon, olisi syntynyt hieman vakavampi tilanne, eli _merge konflikti_. Konfliktit on pakko selvittää itse editorin avulla. On toki olemassa työkaluja, mergetooleja, jotka auttavat konfliktin selvittämisessä. Emme kuitenkaan mene tällä kurssilla git-konflikteihin.
 
@@ -320,7 +320,7 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
 
 Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman sisältävän luokan täydellinen nimi:
 
-<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png" alt="alt text" width="600">
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png" alt="alt text" width="800">
 
 * Saat nyt luotua jar-tiedoston antamalla komentoriviltä komennon _mvn package_
 * komento luo hakemiston _target_ sisälle kaksi jar-päätteistä tiedostoa, niistä oikea on se, jonka nimessä *ei* ole sanaa original
