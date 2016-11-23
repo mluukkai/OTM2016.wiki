@@ -76,14 +76,15 @@ Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen 
 * kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta ...or push an existing repository from the command line*
 * omassa esimerkissäni rivi on
 
-´´´
+´´´ bash
 git remote add origin git@github.com:mluukkai-cs/otm2016-viikko5.git
 ´´´
+
 * pastea rivi komentoriville ja suorita komento painamalla enter
 * suorita komento _git remote -v_
 * tulostus kertoo, että githubin etärepositorio on liitetty paikalliseen repositorioosi nimellä _origin_
 
-´´´
+´´´ bash
 mluukkai@melkki:~/otm_viikko5$ git remote  -v
 origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (fetch)
 origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
