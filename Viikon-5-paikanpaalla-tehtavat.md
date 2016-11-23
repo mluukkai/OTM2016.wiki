@@ -69,7 +69,7 @@ Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https:/
   * uuden repositorion luomistoiminto löytyy vasemman ylänurkan plus-symboolin alta
 * Älä laita rastia kohtaan *Initialize this repository with a README*
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png)
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png" alt="alt text" width="400">
 
 Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
 * etärepositorion lisääminen onnistuu komennolla _git remote add_
@@ -203,7 +203,7 @@ mluukkai@melkki:~/otm_viikko5$
 * kato repositorion tilaasi nyt komennolla _gitk_
 * näet, että repositorion uusimmalla commitilla on nyt kaksi edeltäjää, paikallinen commit ja etärepositorion commit
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png)
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png" alt="alt text" width="400">
 
 Jos muutokset olisivat kohdistuneet samaan tiedostoon, olisi syntynyt hieman vakavampi tilanne, eli _merge konflikti_. Konfliktit on pakko selvittää itse editorin avulla. On toki olemassa työkaluja, mergetooleja, jotka auttavat konfliktin selvittämisessä. Emme kuitenkaan mene tällä kurssilla git-konflikteihin.
 
@@ -219,7 +219,7 @@ Teimme äsken repositorion ensin paikallisesti ja linkitimme sen GitHubissa olev
 * klikkaa kohtaa _clone or download_ ja kopioi kloonausurl
   * varmista että valittuna on "clone with SSH"
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-4.png)
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-4.png" alt="alt text" width="400">
 
 * mene sopvaan hakemistoon paikallisella koneella
   * **ÄLÄ** kuitenkaan mene minkään git-repositorion sisälle
@@ -320,7 +320,7 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
 
 Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman sisältävän luokan täydellinen nimi:
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png)
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png" alt="alt text" width="600">
 
 * Saat nyt luotua jar-tiedoston antamalla komentoriviltä komennon _mvn package_
 * komento luo hakemiston _target_ sisälle kaksi jar-päätteistä tiedostoa, niistä oikea on se, jonka nimessä *ei* ole sanaa original
