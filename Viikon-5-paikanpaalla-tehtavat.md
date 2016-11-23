@@ -87,10 +87,39 @@ origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
 * _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi mikä tahansa ja etärepositorioitakin voi olla useita
 
 * voimme siirtää repositoriomme tilan etärepositorioon komennolla _git push_
+* kokeillaan
+
+´´´
+mluukkai@melkki:~/otm_viikko5$ git push
+fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+´´´
+
+Tulee pieni valitus ja git ehdottaa komennon parametrillista versiota. Kokeillaan sitä:
+
+´´´
+mluukkai@melkki:~/otm_viikko5$ git push --set-upstream origin master
+Warning: Permanently added the RSA host key for IP address '192.30.253.112' to the list of known hosts.
+Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+´´´
+
+Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suorittaa _julkisen avaimen_ autentikoinnin. Se ei kuitenkaan onnistu koska emme ole kertoneet gitille julkista salausavaintamme.
+
+* ssh key
 
 * push
+* pull
+
+* forwardissue
+
 * clone
-* ssh key
+
 
 ## readmen linkki
 
