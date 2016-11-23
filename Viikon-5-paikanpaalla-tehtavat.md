@@ -23,7 +23,7 @@ Monet ohjelmat generoivat tiedostoja ja hakemistoja omien konfiguraatioidensa ym
 
 Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuksista (edit/preferences), että se on määritelty tekemään automaattisia backup-tiedostoja
 
-![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png)
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-2.png)
 
 **HUOM** tee komennot täsmälleen ohjeen mukaisessa järjestyksessä
 
@@ -196,7 +196,11 @@ mluukkai@melkki:~/otm_viikko5$
   * pullaaminen synnyttää ns. merge commitin jolle joudumme määrittelemään commit-viestin avautuvaan editoriin
   * oletusarvoinen viesti käy, eli riittää että poistut editorista tallentaen muutokset
 * ja pushaamme ne uudelleen githubiin
-* nyt paikallinen ja etärepositorio ovat taas synkroonissa*
+* nyt paikallinen ja etärepositorio ovat taas synkroonissa
+* kato repositorion tilaasi nyt komennolla _gitk_
+* näet, että repositorion uusimmalla commitilla on nyt kaksi edeltäjää, paikallinen commit ja etärepositorion commit
+
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png)
 
 Jos muutokset olisivat kohdistuneet samaan tiedostoon, olisi syntynyt hieman vakavampi tilanne, eli _merge konflikti_. Konfliktit on pakko selvittää itse editorin avulla. On toki olemassa työkaluja, mergetooleja, jotka auttavat konfliktin selvittämisessä. Emme kuitenkaan mene tällä kurssilla git-konflikteihin.
 
@@ -204,11 +208,41 @@ Nyrkkisääntönä kannattaa pitää aina sitä, että kun rupeat työskentelem�
 
 ## GitHubissa olevan reposition kloonaaminen
 
-* clone
+Teimme äsken repositorion ensin paikallisesti ja linkitimme sen GitHubissa olevaan etärepositorioon. Usein tilanne on sellainen, missä haluaisimme GitHubissa jo olevan repositorion omalle koneellemme. Tähän on tarkoitettu gitin komento clone.
 
-## git
+* Luo GitHubiin uusi repositorio, laita tällä kertaa rasti kohtaan "Initialize this repository with a README"
+* GitHub luo repositorion sisälle README.md:n
+* Lisää githubista repositorioon uusi tiedosto ja tee jotain muutoksia README.md:hen
+* klikkaa kohtaa _clone or download_ ja kopioi kloonausurl
+  * varmista että valittuna on "clone with SSH"
 
-* vanhojen committien katsominen
+![](https://github.com/mluukkai/otm2016/raw/master/img/lh5-4.png)
+
+* mene sopvaan hakemistoon paikallisella koneella
+  * **ÄLÄ** kuitenkaan mene minkään git-repositorion sisälle
+* anna kloonauskomento, parametrina kloonausurl
+
+´´´ 
+mluukkai@melkinkari:~$ git clone git@github.com:mluukkai-cs/otm2016-uusi.git
+Cloning into 'otm2016-uusi'...
+remote: Counting objects: 9, done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 9 (delta 0), reused 0 (delta 0), pack-reused 0
+Receiving objects: 100% (9/9), done.
+Checking connectivity... done.
+mluukkai@melkinkari:~$
+´´´ 
+
+Hakemistoosi syntyy uusi hakemisto, esimerkissä nimeltään _otm2016-uusi_, eli oletusarvoisesti nimi päätellään kloonausurkista. Uuden hakemiston nimen voi myös määritellä itse antamalla komennolle lisäparametrin:
+
+´´´ 
+git clone git@github.com:mluukkai-cs/otm2016-uusi.git hakemiston_nimi
+´´´ 
+
+Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepositoriossa.
+* tee repositorioon jokin muutos, lisää ja committoi
+* push muutokset githubiin
+* varmista GitHubista että muutos menee perille
 
 ## mvn
 
@@ -217,3 +251,7 @@ Nyrkkisääntönä kannattaa pitää aina sitä, että kun rupeat työskentelem�
 ## Github 
 
 * release
+
+## git
+
+* vanhojen committien katsominen
