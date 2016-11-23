@@ -355,6 +355,7 @@ Tutustu gitin brancheihin lukemalla [tämä](https://www.atlassian.com/git/tutor
 * katso komennolla _gitk -a_ miltä repositoriosi tällä hetkellä näyttää
 * Mergeä branchiin tekemät muutoksesi masteriin
 * katso repositorion tila mergeämisen jälkeen komennolla _gitk -a_
+* laita vielä GitHub ajantasalle 
 
 ## lisää gitiä
 
