@@ -1,5 +1,9 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
+## 0 
+
+Huston.net tai airb'n'b
+
 ## 1
 
 Laajennetaan edellisellä viikolla aloitettua monopolin luokkamallia. Ota pohjaksi oma toissaviikkoinen ratkaisusi tai esimerkkivastaus.
