@@ -60,44 +60,8 @@ Oliolla olevan HashMap:in voi ajatella myös sekvenssikaavion suhteen olevan sam
 
 Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu ja pääohjelma kutsuu luokan <code>Sovellus</code> metodia <code>suorita()</code>.
 
-## 6 
 
-Työpaikallasi kehitetään blogien julkaisemiseen tarkoitettua sovellusta. Alustavan suunnitelman mukaan sovellus sisältää seuraavat luokat:
-
-```java
-public class Blogi {
-   String otsikko;
-   String teksti;
-   Henkilo kirjoittaja;
-   List<Kommentti> kommentit;   
-}
-
-public class Henkilo {
-   String nimi;
-   String email;
-   Osoite osoite;   
-   List<Blogi> blogi;   
-}
-
-public class Osoite {
-   String katu;
-   String kaupunki;
-   String maa;
-}
-
-public class Kommentti {
-   String sisalto;
-   Date paivamaara;   
-}
-```
-
-Työnantajasi pyytää sinua miettimään, miten luokat kannattaisi tallettaa MongoDB:hen. 
-* minkälaisia kokoelmia käyttäisit ratkaisussasi, ja minkälaisista avain-arvo-pareista kokoelmien dokumentit koostuisivat?
-  * piirrä esimerkki tietokannan sisällöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisella 2. Kahteen blogeista on tehty muutama kommentti.
-* miten koodi tulisi annotoida, jotta oliot tallentuisivat haluamallasi tavalla?
-
-
-## 7
+## 6
 
 Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Sateliittiseuranta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Sateliittiseuranta.zip) ja pura se koneellesi. Zip-pakkauksesta löytyy NetBeans-projekti, joka sisältää [lintujen sateliittiseurannan](https://www.luomus.fi/fi/satelliittiseurannat) hallinnointiin tarkoitetun sovelluksen.
 
@@ -106,6 +70,8 @@ Tutustu sovelluksen toimintaan.
 Huomaat että koodi ei ole ihan priimaa.
 
 Listaa koodista kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut.
+
+## 7
 
 Refaktoroi koodi mahdollisimman siistiksi. Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
