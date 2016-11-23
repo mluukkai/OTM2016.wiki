@@ -48,9 +48,17 @@ Ei ole käytännöllistä lisätä .gitignore-tiedostoon erikseen jokaista erill
 * määrittele ignoroitavaksi repositorion kaikki tiedostot, joiden nimi päättyy matoon eli merkkiin ~
 * ohjeen sopivan tiedostopatternin tekemiseksi löydät [täältä](https://www.atlassian.com/git/tutorials/gitignore/#git-ignore-patterns)
 * varmista, että käyttöohjeen mato ei näy git statuksessa
-* tee joku uusi tiedosto repositorioon, editoi sitä tallennuksen jälkeen ja tallenna uudelleen ja varmista että mato ei tule versionhallinnan piiriin
+* tee joku uusi tiedosto repositorioon, editoi sitä tallennuksen jälkeen ja tallenna uudelleen 
+* varmista että mato ei tule versionhallinnan piiriin
+
+Vaikka käytimme nyt gedit-editoria, kyseessä on niin huono editori, että sen käyttö ei ole kovin suositeltavaa. Parempia editodeja ovat esim. [Atom](https://atom.io) ja [sublime text](https://www.sublimetext.com).
 
 ## Github 
+
+Gitin käytöstä on toki hyötyä jo harjoittelemallammekin tavalla, eli muodostamalla paikallisen koneen hakemistosta repositorio. Pääsemme kuitenkin nauttimaan kertaluokkaa suuremmista hyödyistä liittämällä repositoriomme internetissä olevaan _etärepositorioon_. Etärepositorion kautta repositorion tiedostot on helppo jakaa useiden koneiden tai/ja useiden käyttäjien kesken.
+
+Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https://github.com)
+* luo tunnus
 
 * remote add
 * push
