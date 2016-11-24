@@ -1,8 +1,13 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
-## 0 
 
-huuto.net tai airb'n'b
+Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-4-paikanpaalla-tehtavat) oleva tehtävä
+
+Tehtävät 1 ja 2 liittyvät [neljännen luennon](../raw/master/luennot/luento4.pdf?raw=true) kalvoihin. Tehtävät 3-7 liittyvät  [viidennen luennon](../raw/master/luennot/luento5.pdf?raw=true) kalvoihin.
+
+## Tehtävien palauttaminen
+
+Viikon kaikki tehtävät palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 ## 1
 
@@ -195,9 +200,15 @@ public class Main {
 
 Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aikaansaamat olioiden luomiset ja metodien kutsut!
 
-## 5 kommunikaatiokaavio
+## 5
 
-## 6 tilakaavio
+[AppsForFinland-kilpailuun](http://www.apps4finland.fi) pari vuotta sitten osallistuneen [STOPPI-sovelluksen]( http://www.apps4finland.fi/kilpailutyo/stoppi/) toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
+
+> Matkustaja menee pysäkille, jolta haluaa päästä kyytiin tiettyyn bussiin. Matkustaja käynnistää sovelluksen matkapuhelimessaan. Puhelin tunnistaa pysäkin GPS-paikannusjärjestelmän avulla. Puhelin ilmoittaa sijaintinsa HSL:n verkkopalveluun, joka palauttaa puhelimelle listan pysäkille lähiaikoina saapuvista busseista. HSL:n verkkopalvelu siis tietää kaikkien bussien sijainnin, bussien säännöllisesti lähettämien GPS-paikannustietojen perusteella. Matkustaja valitsee puhelimen näytöllä näytetyistä busseista haluamansa ja painaa pysäytyspyyntönappia. HSL:n verkkopalvelu välittää pysäytyspyynnön bussille ja kertoo puhelimen sovellukselle bussin odotetun saapumisajan. Bussin karttapaikannuslaite osaa varottaa bussin kuljettajaa lähestyttäessä pysäkkiä, jolta on tehty pysähtymispyyntö. Näin bussin kuljettaja osaa vähentää nopeutta pysäkkiä lähestyttäessä. Puhelimen sovellus kysyy säännöllisin väliajoin HSL:n verkkopalvelulta bussin sijaintitiedot ja bussin ollessa lähestymässä pysäkkiä, sovellus ilmaisee asian matkustajalle.
+
+Mallinna sekvenssikaaviona sovelluksen eri osapuolten (matkustaja, puhelin, GPS-palvelu, HSL-verkkopalvelu, bussin sovellus, bussin kuljettaja) käymä interaktio.
+
+## 6 tilakaavio tai kommunikaatiokaavio
 
 Kolmekerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet ylös ja alas sekä painikkeet auki ja kiinni oven kontrolloimista varten. Ovi aukeaa automaattisesti kerrokseen tultaessa, mutta ei kuitenkaan pysy ikuisesti auki. Kummassakin kerroksessa on painike, jolla hissin voi tilata. Jos hissi on jo kerroksessa mutta ovi on kiinni, avaa tilauspainike oven. Mallinna hissin toiminta tilakaaviona.
 
