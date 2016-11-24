@@ -204,18 +204,11 @@ Kolmekerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet 
 Kaksikerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet ylös ja alas sekä painikkeet auki ja kiinni oven kontrolloimista varten. Ovi aukeaa automaattisesti kerrokseen tultaessa, mutta ei kuitenkaan pysy ikuisesti auki. Kummassakin kerroksessa on painike, jolla hissin voi tilata. Jos hissi on jo kerroksessa mutta ovi on kiinni, avaa tilauspainike oven. Hissi voi milloin tahansa hajota. Hajoaminen on tietysti kaikkein ikävintä tilanteessa jossa
 hissi jää kerrosten väliin. Hajoamistilanteessa kutsutaan korjaaja hississä olevalla hälyytys-painikkeella. Korjauksen jälkeen hissi toimii taas. Mallinna hissin toiminta tilakaaviona.
 
-## 7 aktiviteettikaavio
+## 7
 
-työmatka
+Yliopiston henkilöstön työmatkoja tehdessä noudatetaan seuraavanlaista käytäntöä. Työntekijän on ennen matkaa tehtävä matka-anomus. Anomukset käsittelee työntekijän esimies. Jos anomus hyväksytään, voi työntekijä tehdä matkanvarauspyynnön yliopiston matkatoimistolle, varauspyynnössä kerrotaan matkakohde ja toivotut matkapäivät. Matkatoimisto tarjoaa työntekijälle matkaa, eli esim tiettyjä lentoja ja hotellivarausta. Jos työntekijä hyväksyy tarjouksen, varaa matkatoimisto matkan ja lähettää työntekijälle liput. Jos työntekijä ei hyväksy varausta sellaisenaan, voi hän tehdä tarkennetun varauspyynnön.
 
-## 8
+Matkan jälkeen työntekijä tekee matkalaskun ja lähettää sen esimiehelle hyväksyttäväksi. Työntekijä myös skannaa kaikki matkaan liittyvät kuitit ja lähettää ne kansliaan. Siinä vaiheessa kun kanslia saa esimieheltä tiedon että matkalasku on hyväksytty ja työntekijä on toimittanut kansialle kaikki kuitit skannattuna, käsittelee kanslia matkalaskun ja pyytää talousosastoa maksamaan matkakulut työntekijälle.
 
-Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
+Kuvaa työmatkaan liittyvät toimet aktiviteettikaaviona. Käytä kaaviossasi kaistoja, jotka havainnollistavat kuka on vastuussa mistäkin työvaiheesta.
 
-## 9
-
-Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
-
-## 10
-
-testi luokalle jossa poikkeus
