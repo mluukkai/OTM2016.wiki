@@ -210,10 +210,8 @@ Mallinna sekvenssikaaviona sovelluksen eri osapuolten (matkustaja, puhelin, GPS-
 
 ## 6 tilakaavio tai kommunikaatiokaavio
 
-Kolmekerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet ylös ja alas sekä painikkeet auki ja kiinni oven kontrolloimista varten. Ovi aukeaa automaattisesti kerrokseen tultaessa, mutta ei kuitenkaan pysy ikuisesti auki. Kummassakin kerroksessa on painike, jolla hissin voi tilata. Jos hissi on jo kerroksessa mutta ovi on kiinni, avaa tilauspainike oven. Mallinna hissin toiminta tilakaaviona.
-
 Kaksikerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet ylös ja alas sekä painikkeet auki ja kiinni oven kontrolloimista varten. Ovi aukeaa automaattisesti kerrokseen tultaessa, mutta ei kuitenkaan pysy ikuisesti auki. Kummassakin kerroksessa on painike, jolla hissin voi tilata. Jos hissi on jo kerroksessa mutta ovi on kiinni, avaa tilauspainike oven. Hissi voi milloin tahansa hajota. Hajoaminen on tietysti kaikkein ikävintä tilanteessa jossa
-hissi jää kerrosten väliin. Hajoamistilanteessa kutsutaan korjaaja hississä olevalla hälyytys-painikkeella. Korjauksen jälkeen hissi toimii taas. Mallinna hissin toiminta tilakaaviona.
+hissi jää kerrosten väliin. Hajoamistilanteessa kutsutaan korjaaja hississä olevalla hälyytys-painikkeella. Korjauksen jälkeen hissi toimii taas. Korjauksen jäljiltä hissi on aina ensimmäisessä kerroksessa, ovi kiinni. Mallinna hissin toiminta tilakaaviona.
 
 ## 7
 
