@@ -4,7 +4,7 @@
 
 huuto.net tai airb'n'b
 
-## 2
+## 2  
 
 Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Palkanlaskenta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Palkanlaskenta.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti, joka sisältää yrityksen palkanlaskentaa ja -maksuja hoitavan sovelluksen.
 
@@ -16,11 +16,15 @@ Sovelluksen koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedet
 
 Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanMaksussa</code>, testi on kuitenkin tässä vaiheessa kommentoitu pois. Huomaa, että testin poiskommentoimiseksi riittää testin edessä olevan annotaation _@test_ poiskommentointi.
 
-**Mallinna sovelluksen rakenne luokkakaaviona ja piirrä sekvenssikaavio tilanteesta, missä _main_-metodissa oleva koodi suoritetaan.**
+**Mallinna sovelluksen rakenne luokkakaaviona**
 
 **Huom:** sovellus "suorittaa" tilisiirron lähettämällä tilisiirtopyynnön osoitteeseen [https://otmpaymentinterface.herokuapp.com/](https://otmpaymentinterface.herokuapp.com/). Kun suoritat ohjelman ensimmäistä kertaa, tilisiirtopalvelulta kuluu hetki (noin 10 sek) käynnistymiseen. 
 
 ## 3
+
+**Piirrä sekvenssikaavio tilanteesta, missä edellisen tehtävän _main_-metodissa oleva koodi suoritetaan.**
+
+## 4
 
 Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
 * Single responsibility principle
@@ -32,7 +36,7 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
-## 4
+## 5
 
 **Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
@@ -82,21 +86,21 @@ ja "kopioi" oleellisilta osin koodi mainiin:
 
 Näin debuggaus muuttunee helpommaksi.
 
-## 5
+## 6
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
 
-## 6
+## 7
 
 Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
 
-## 7
+## 8
 
 Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
 
-## 8
+## 9
 
 testi luokalle jossa poikkeus
