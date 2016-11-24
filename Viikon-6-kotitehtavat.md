@@ -97,6 +97,14 @@ Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. K
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
 
-## 6 
+## 6
 
-test exception...
+Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
+
+## 7
+
+Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
+
+## 8
+
+testi luokalle jossa poikkeus
