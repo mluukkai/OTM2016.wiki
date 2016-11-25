@@ -6,7 +6,7 @@ Tehtävät 1-5 palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 ### Ohjelmointitehtävät
 
-Ohjelmointiin liittyvät tehtävät 6, 7 ja 8 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
+Ohjelmointiin liittyvät tehtävät 6 ja 7 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
 
 **TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
 
@@ -85,6 +85,8 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä pitävin askelin.
 
+**Huom:** tätä tehtävää tehdessäsi kannattaa kommentoidatesti <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois. Testiä tarvitaan vasta seuraavassa tehtävässä. Riittää, että kommentoit testin edessä olevan annotaation <code>@Test</code>
+
 Jos jokin testi hajoaa, ja et heti näe missä vika, lienee helpointa "reprodusoida" rikki mennyt asia mainissa. Esim. jos testi <code>tuntienLisaaminenTyontekijalle</code> hajoaa, katso testin koodia:
 
 ```java
@@ -139,11 +141,3 @@ Näin debuggaus muuttunee helpommaksi.
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
-
-## 8
-
-**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
-
-**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
-
-Testi exceptionin sisältävälle koodille
