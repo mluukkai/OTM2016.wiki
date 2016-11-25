@@ -1,10 +1,37 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
-## 1 
+##  1
 
-huuto.net tai airb'n'b
+Takaisinmallinna **luokkakaaviona** ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
 
-## 2  
+## 2
+
+Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan:
+
+``` java
+        Maatila maatila = new Maatila("Esko", new Navetta(new Maitosailio()));
+        // voit ajatella edellisen sekvenssikaaviossa seuraavanlaiseksi:
+        // Maitosailio maitosailio = new Maitosailio(); 
+        // Navetta navetta = new Navetta(maitosailio);
+        // Maatila maatila = new Maatila( navetta );
+
+        Lypsyrobotti robo = new Lypsyrobotti();
+        maatila.asennaNavettaanLypsyrobootti(robo);
+
+        Lehma lehma1 = new Lehma();
+        Lehma lehma2 = new Lehma();
+
+        maatila.lisaaLehma(lehma1);
+        maatila.lisaaLehma(lehma2);
+
+        maatila.eleleTunti();
+
+        maatila.hoidaLehmat();
+
+        System.out.println(maatila);
+```
+
+## 3
 
 Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Palkanlaskenta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Palkanlaskenta.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti, joka sisältää yrityksen palkanlaskentaa ja -maksuja hoitavan sovelluksen.
 
@@ -20,11 +47,11 @@ Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanM
 
 **Huom:** sovellus "suorittaa" tilisiirron lähettämällä tilisiirtopyynnön osoitteeseen [https://otmpaymentinterface.herokuapp.com/](https://otmpaymentinterface.herokuapp.com/). Kun suoritat ohjelman ensimmäistä kertaa, tilisiirtopalvelulta kuluu hetki (noin 10 sek) käynnistymiseen. 
 
-## 3
+## 4
 
 **Piirrä sekvenssikaavio tilanteesta, missä edellisen tehtävän _main_-metodissa oleva koodi suoritetaan.**
 
-## 4
+## 5
 
 Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
 * Single responsibility principle
@@ -36,7 +63,7 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
-## 5
+## 6
 
 **Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
@@ -86,21 +113,9 @@ ja "kopioi" oleellisilta osin koodi mainiin:
 
 Näin debuggaus muuttunee helpommaksi.
 
-## 6
+## 7
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
-
-## 7
-
-Tee mahdollisimman kattavat testit [viikon 2 tehtävän 5](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5) luokille _Matkakortti_ ja _Kioski_. Kioskin joudut testaamaan siten, että tutkit että se luo oikeanlaisia matkakortteja.
-
-## 8
-
-Testaa myös edelliseen tehtävään liittyvät luokat _Lataajalaite_ ja _Lukijalaite_.
-
-## 9
-
-testi luokalle jossa poikkeus
