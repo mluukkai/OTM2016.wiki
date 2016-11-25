@@ -216,10 +216,8 @@ Mallinna hissin toiminta tilakaaviona.
 
 ## 7
 
-**DRAFT-versio** voi vielä muuttua viikonlopun aikana
+Yliopiston henkilöstön työmatkoja tehdessä noudatetaan seuraavanlaista käytäntöä. Työntekijän on ennen matkaa tehtävä matka-anomus. Anomukset käsittelee työntekijän esimies. Jos anomus hyväksytään, voi työntekijä tehdä matkanvarauspyynnön yliopiston matkatoimistolle, varauspyynnössä kerrotaan matkakohde ja toivotut matkapäivät. Matkatoimisto tarjoaa työntekijälle matkaa, eli esim. tiettyjä lentoja ja hotellivarausta. Jos työntekijä hyväksyy tarjouksen, varaa matkatoimisto matkan ja lähettää työntekijälle liput. Jos työntekijä ei hyväksy varausta sellaisenaan, voi hän tehdä tarkennetun varauspyynnön.
 
-Yliopiston henkilöstön työmatkoja tehdessä noudatetaan seuraavanlaista käytäntöä. Työntekijän on ennen matkaa tehtävä matka-anomus. Anomukset käsittelee työntekijän esimies. Jos anomus hyväksytään, voi työntekijä tehdä matkanvarauspyynnön yliopiston matkatoimistolle, varauspyynnössä kerrotaan matkakohde ja toivotut matkapäivät. Matkatoimisto tarjoaa työntekijälle matkaa, eli esim tiettyjä lentoja ja hotellivarausta. Jos työntekijä hyväksyy tarjouksen, varaa matkatoimisto matkan ja lähettää työntekijälle liput. Jos työntekijä ei hyväksy varausta sellaisenaan, voi hän tehdä tarkennetun varauspyynnön.
-
-Matkan jälkeen työntekijä tekee matkalaskun ja lähettää sen esimiehelle hyväksyttäväksi. Työntekijä myös skannaa kaikki matkaan liittyvät kuitit ja lähettää ne kansliaan. Siinä vaiheessa kun kanslia saa esimieheltä tiedon että matkalasku on hyväksytty ja työntekijä on toimittanut kansialle kaikki kuitit skannattuna, käsittelee kanslia matkalaskun ja pyytää talousosastoa maksamaan matkakulut työntekijälle.
+Matkan jälkeen työntekijä tekee matkalaskun ja lähettää sen esimiehelle hyväksyttäväksi. Työntekijä myös skannaa kaikki matkaan liittyvät kuitit ja lähettää ne kansliaan. Siinä vaiheessa kun kanslia saa esimieheltä tiedon, että matkalasku on hyväksytty ja työntekijä on toimittanut kansialle kaikki kuitit skannattuna, käsittelee kanslia matkalaskun ja pyytää talousosastoa maksamaan matkakulut työntekijälle.
 
 Kuvaa työmatkaan liittyvät toimet aktiviteettikaaviona. Käytä kaaviossasi kaistoja, jotka havainnollistavat kuka on vastuussa mistäkin työvaiheesta.
