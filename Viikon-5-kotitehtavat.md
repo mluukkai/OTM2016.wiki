@@ -33,21 +33,21 @@ Normaaleille kaduille voi rakentaa korkeintaan 4 taloa tai yhden hotellin. Kadun
 
 ## 2
 
-[Toisissa laskareissa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat) oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
+[Toisissa laskareissa](https://github.com/mluukkai/OTM2016/wiki/Viikon-2-kotitehtavat#1) oli tehtävänä laatia käyttötapausmalli Ohjelmistotuotantoprojektin hallinnointia tukevaan järjestelmään.
 
 Tee järjestelmää vastaava määrittelyvaiheen luokkakaavio.
 
-Etene samaan tapaan kuin luennon elokuvateatteri- ja kampaamoesimerkeissä, eli etsi ensin luokkakandidaatit keräämällä viikon 2 laskareissa olevassa tehtäväkuvauksessa esiintyvät substantiivit. Karsi sen jälkeen ylimääräiset luokkakandidaatit, eli attribuutit, synonyymit, tekemistä tarkoittavat sanat ja asiaan kuulumattomat. Tämän jälkeen mieti minkälaisia yhteyksiä luokkien olioilla on. Lopuksi tarkenna yhteydet osallistumisrajoitteilla sekä nimeä yhteydet ja roolit tarvittaessa. 
+Etene samaan tapaan kuin luennon elokuvateatteriesimerkissä, eli etsi ensin luokkakandidaatit keräämällä viikon 2 laskareissa olevassa tehtäväkuvauksessa esiintyvät substantiivit. Karsi sen jälkeen ylimääräiset luokkakandidaatit, eli attribuutit, synonyymit, tekemistä tarkoittavat sanat ja asiaan kuulumattomat. Tämän jälkeen mieti minkälaisia yhteyksiä luokkien olioilla on. Lopuksi tarkenna yhteydet osallistumisrajoitteilla sekä nimeä yhteydet ja roolit tarvittaessa. 
 
-Huomioi luennon 3 kalvon 31 toteamus:
+Huomioi luennon 4 kalvojen toteamus:
 
 > yleensä ei jakseta kerätä kaikkia substantiiveja vaan tehdään esim. synonyymien ja tekemistä tarkoittavien sanojen karsinta samalla kun "kunnollisten" substantiivien etsintä etenee
 
-Muista keskittyä olioiden välisiin pysyviin yhteyksiin. **Älä yritä sisällyttää toiminnallisuutta luokkakaavioon** (vrt luennon 3 kalvo 26 ja luennon 4 kalvo 22).
+Muista keskittyä olioiden välisiin pysyviin yhteyksiin. **Älä yritä sisällyttää toiminnallisuutta luokkakaavioon** (vrt luennon 4 kalvo 65).
 
 ## 3 
 
-Tarkastellaan edelliseltä viikolta tuttua [matkakorttiohjelmaa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#5). Tällä kertaa tehtävänä on kuvata sekvenssikaaviona main-metodin suorituksen aikaansaama toiminnallisuus. 
+Tarkastellaan viikolta 3 tuttua [matkakorttiohjelmaa](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat#5). Tällä kertaa tehtävänä on kuvata sekvenssikaaviona main-metodin suorituksen aikaansaama toiminnallisuus. 
 
 ``` java
 public class Kioski {
@@ -168,7 +168,7 @@ Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aika
 
 ## 4
 
-[Viime viikon laskareissa](https://github.com/mluukkai/OTM2015/wiki/Viikon-2-kotitehtavat#4) teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä “Tavara, Matkalaukku ja Lastiruuma”. Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
+[Viikon 3 laskareissa](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-kotitehtavat#4) teimme luokkakaavion ohjelmoinnin jatkokurssin ensimmäisen viikon tehtävästä "Tavara, Matkalaukku ja Lastiruuma". Jatketaan saman ohjelman mallintamista. Kuvaa sekvenssikaaviona mitä ohjelmassa tapahtuu kun alla olevan main-metodi suoritetaan:
 
 ``` java
 
@@ -199,7 +199,7 @@ Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aika
 
 ## 5
 
-[AppsForFinland-kilpailuun](http://www.apps4finland.fi) pari vuotta sitten osallistuneen [STOPPI-sovelluksen]( http://www.apps4finland.fi/kilpailutyo/stoppi/) toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
+[AppsForFinland-kilpailuun](http://www.apps4finland.fi) muutama vuosi sitten osallistuneen [STOPPI-sovelluksen]( http://www.apps4finland.fi/kilpailutyo/stoppi/) toista päätoiminnallisuutta kuvaa seuraava vapaamuotoisena tekstinä kirjoitettu käyttötapaus:
 
 > Matkustaja menee pysäkille, jolta haluaa päästä kyytiin tiettyyn bussiin. Matkustaja käynnistää sovelluksen matkapuhelimessaan. Puhelin tunnistaa pysäkin GPS-paikannusjärjestelmän avulla. Puhelin ilmoittaa sijaintinsa HSL:n verkkopalveluun, joka palauttaa puhelimelle listan pysäkille lähiaikoina saapuvista busseista. HSL:n verkkopalvelu siis tietää kaikkien bussien sijainnin, bussien säännöllisesti lähettämien GPS-paikannustietojen perusteella. Matkustaja valitsee puhelimen näytöllä näytetyistä busseista haluamansa ja painaa pysäytyspyyntönappia. HSL:n verkkopalvelu välittää pysäytyspyynnön bussille ja kertoo puhelimen sovellukselle bussin odotetun saapumisajan. Bussin karttapaikannuslaite osaa varottaa bussin kuljettajaa lähestyttäessä pysäkkiä, jolta on tehty pysähtymispyyntö. Näin bussin kuljettaja osaa vähentää nopeutta pysäkkiä lähestyttäessä. Puhelimen sovellus kysyy säännöllisin väliajoin HSL:n verkkopalvelulta bussin sijaintitiedot ja bussin ollessa lähestymässä pysäkkiä, sovellus ilmaisee asian matkustajalle.
 
