@@ -1,5 +1,15 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
+## Tehtävien palauttaminen
+
+Tehtävät 1-5 palautetaan tulemalla paikalle laskaritilaisuuteen.
+
+### Ohjelmointitehtävät
+
+Ohjelmointiin liittyvät tehtävät 6, 7 ja 8 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
+
+**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+
 ##  1
 
 Takaisinmallinna **luokkakaaviona** ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
@@ -33,13 +43,15 @@ Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan
 
 ## 3
 
-Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Palkanlaskenta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Palkanlaskenta.zip) ja pura se koneellesi. Zip-pakkauksesta purkautuu NetBeans-projekti, joka sisältää yrityksen palkanlaskentaa ja -maksuja hoitavan sovelluksen.
+Tarkastellaan _yrityksen palkanlaskentaa ja -maksuja hoitavaa_ sovellusta.
+
+Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös kurssin  [GitHub-repositorioista]()
 
 Tutustu sovelluksen toimintaan. Sovelluksella ei ole dokumentaatiota, mutta testit demonstroivat kuinka ohjelmiston tulisi toimia.
 
 Sovelluksen koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedetään, että sovellusta on laajennettava lähiaikoina. Tiedetään, että sovelluksessa tulee kuukauden kuluttua olla ainakin seuraavat lisäominaisuudet:
 * Henkilölle pitää pystyä asettamaan milloin tahaansa uusi palkka
-* Ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. JSON:ina
+* Ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. [JSON:ina](http://www.w3schools.com/js/js_json_intro.asp)
 
 Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanMaksussa</code>, testi on kuitenkin tässä vaiheessa kommentoitu pois. Huomaa, että testin poiskommentoimiseksi riittää testin edessä olevan annotaation _@test_ poiskommentointi.
 
@@ -64,6 +76,10 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
 ## 6
+
+**Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
 
 **Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
@@ -115,7 +131,19 @@ Näin debuggaus muuttunee helpommaksi.
 
 ## 7
 
+**Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
 Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
+
+## 8
+
+**Tehtävä palautetaan TMC:n avulla.** Tee testit TMC:n testipohjassa valmiina olevaan testiluokkaan. Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+
+Testi exceptionin sisältävälle koodille
