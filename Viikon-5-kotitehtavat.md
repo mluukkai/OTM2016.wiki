@@ -1,6 +1,3 @@
-# PAHASTI KESKEN, ÄLÄ TEE
-
-
 Tässä olevat tehtävät tehdään etukäteen. Laskareissa tehdään lisäksi paikanpäällä ryhmissä [täällä](https://github.com/mluukkai/OTM2016/wiki/Viikon-4-paikanpaalla-tehtavat) oleva tehtävä
 
 Tehtävät 1 ja 2 liittyvät [neljännen luennon](../raw/master/luennot/luento4.pdf?raw=true) kalvoihin. Tehtävät 3-7 liittyvät  [viidennen luennon](../raw/master/luennot/luento5.pdf?raw=true) kalvoihin.
@@ -208,7 +205,9 @@ Muista, että sekvenssikaaviossa tulee tulla ilmi kaikki mainin suorituksen aika
 
 Mallinna sekvenssikaaviona sovelluksen eri osapuolten (matkustaja, puhelin, GPS-palvelu, HSL-verkkopalvelu, bussin sovellus, bussin kuljettaja) käymä interaktio.
 
-## 6 tilakaavio tai kommunikaatiokaavio
+## 6 
+
+**DRAFT-versio** voi vielä muuttua viikonlopun aikana
 
 Kaksikerroksisessa talossa on hissi. Hississä on liikkumista varten painikkeet ylös ja alas sekä painikkeet auki ja kiinni oven kontrolloimista varten. Ovi aukeaa automaattisesti kerrokseen tultaessa, mutta ei kuitenkaan pysy ikuisesti auki. Kummassakin kerroksessa on painike, jolla hissin voi tilata. Jos hissi on jo kerroksessa mutta ovi on kiinni, avaa tilauspainike oven. Hissin napeissa ei ole "muistia", eli jos hissi on esim. menossa alaspäin, ei ylöspainikkeen painaminen vaikuta hissin toimintaan.
 
@@ -219,9 +218,10 @@ Mallinna hissin toiminta tilakaaviona.
 
 ## 7
 
+**DRAFT-versio** voi vielä muuttua viikonlopun aikana
+
 Yliopiston henkilöstön työmatkoja tehdessä noudatetaan seuraavanlaista käytäntöä. Työntekijän on ennen matkaa tehtävä matka-anomus. Anomukset käsittelee työntekijän esimies. Jos anomus hyväksytään, voi työntekijä tehdä matkanvarauspyynnön yliopiston matkatoimistolle, varauspyynnössä kerrotaan matkakohde ja toivotut matkapäivät. Matkatoimisto tarjoaa työntekijälle matkaa, eli esim tiettyjä lentoja ja hotellivarausta. Jos työntekijä hyväksyy tarjouksen, varaa matkatoimisto matkan ja lähettää työntekijälle liput. Jos työntekijä ei hyväksy varausta sellaisenaan, voi hän tehdä tarkennetun varauspyynnön.
 
 Matkan jälkeen työntekijä tekee matkalaskun ja lähettää sen esimiehelle hyväksyttäväksi. Työntekijä myös skannaa kaikki matkaan liittyvät kuitit ja lähettää ne kansliaan. Siinä vaiheessa kun kanslia saa esimieheltä tiedon että matkalasku on hyväksytty ja työntekijä on toimittanut kansialle kaikki kuitit skannattuna, käsittelee kanslia matkalaskun ja pyytää talousosastoa maksamaan matkakulut työntekijälle.
 
 Kuvaa työmatkaan liittyvät toimet aktiviteettikaaviona. Käytä kaaviossasi kaistoja, jotka havainnollistavat kuka on vastuussa mistäkin työvaiheesta.
-
