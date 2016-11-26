@@ -37,11 +37,11 @@ Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja malli
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-4-kotitehtavat)
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-4-paikanpaalla-tehtavat)
 
+* vastauksia
+  * [Etukäteen tehdyt](https://www.cs.helsinki.fi/u/mluukkai/otm2016/malli4.pdf)
+  * [Paikanpäällä tehty](https://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop-luokka.pdf)
+
 ## viikko 5
 
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-5-kotitehtavat)
-
-* vastauksia
-  * [Etukäteen tehdyt](https://www.cs.helsinki.fi/u/mluukkai/otm2016/malli4.pdf)
-  * [Paikanpäällä tehty](https://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop-luokka.pdf)
