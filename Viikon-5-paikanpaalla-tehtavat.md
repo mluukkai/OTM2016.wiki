@@ -38,7 +38,7 @@ Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuks
 Koska käytämme versionhallintaa, ei editorin tekemille backupeille ole käyttöä, versionhallintahan mahdollistaa paluun tiedoston vanhoihin versioihin.
 
 * gitignoraa matotiedosto
-  * eli tee hakemistoon tiedosto _.gitignore_ ja merkkaa siihen README.md~ ignoroitavksi
+  * eli tee hakemistoon tiedosto _.gitignore_ ja merkkaa siihen README.md~ ignoroitavaksi
 * varmista nyt komennolla _git status_ että README.md:n matoversio on ignoroitu
 * lisää ja commitoi tiedosto .gitignore
 
@@ -54,7 +54,7 @@ Ei ole käytännöllistä lisätä .gitignore-tiedostoon erikseen jokaista erill
 * tee joku uusi tiedosto repositorioon, editoi sitä tallennuksen jälkeen ja tallenna uudelleen 
 * varmista että mato ei tule versionhallinnan piiriin
 
-Vaikka käytimme nyt gedit-editoria, kyseessä on niin huono editori, että sen käyttö ei ole kovin suositeltavaa. Parempia editodeja ovat esim. [Atom](https://atom.io) ja [sublime text](https://www.sublimetext.com).
+Vaikka käytimme nyt gedit-editoria, kyseessä on niin huono editori, että sen käyttö ei ole kovin suositeltavaa. Parempia editoreja ovat esim. [Atom](https://atom.io) ja [sublime text](https://www.sublimetext.com).
 
 ## Github 
 
@@ -117,14 +117,14 @@ Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suoritta
 
 * luo salausavain antamalla komentoriviltä komento _ssh-keygen_
   * voit vastata kaikkiin kysymyksiin enterillä
-* syntyy kaksi salausavainta, salainen ja julkinen. ne sijoitetaan kotihakemistosi alla olevaa hakemistoon _.ssh_
+* syntyy kaksi salausavainta, salainen ja julkinen. ne sijoitetaan kotihakemistosi alla olevaan hakemistoon _.ssh_
 * mene hakemistoon ja katso hakemiston sisältöä
 * tiedosto _id_rsa.pub_ sisältää julkisen avaimen, se on tarkoitus kopioida githubiin jotta avaimeen perustuva kirjautuminen onnistuisi
 * näet tiedoston sisällön komennolla _cat id_rsa.pub_
 
-* mene GitHubin asetussivulle klikkamalla oikean yläkulman symbolista ja valitsemalla _settings_
+* mene GitHubin asetussivulle klikkaamalla oikean yläkulman symbolista ja valitsemalla _settings_
 * valitse settingseistä _SSH and GPG keys_
-* luo uusi _SSH avain_ 
+* luo uusi _SSH-avain_ 
   * anna avaimelle joku _title_ (esim. laitos) ja kopioi tiedoston id_rsa.pub sisältö kohtaan _key_
 
 * Suorita uudelleen push:
@@ -198,16 +198,16 @@ mluukkai@melkki:~/otm_viikko5$
   * oletusarvoinen viesti käy, eli riittää että poistut editorista tallentaen muutokset
 * ja pushaamme ne uudelleen githubiin
 * nyt paikallinen ja etärepositorio ovat taas synkroonissa
-* kato repositorion tilaasi nyt komennolla _gitk_
+* katso repositorion tilaa nyt komennolla _gitk_
 * näet, että repositorion uusimmalla commitilla on nyt kaksi edeltäjää, paikallinen commit ja etärepositorion commit
 
 <img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-3.png" alt="alt text" width="800">
 
 Jos muutokset olisivat kohdistuneet samaan tiedostoon, olisi syntynyt hieman vakavampi tilanne, eli _merge konflikti_. Konfliktit on pakko selvittää itse editorin avulla. On toki olemassa työkaluja, mergetooleja, jotka auttavat konfliktin selvittämisessä. Emme kuitenkaan mene tällä kurssilla git-konflikteihin.
 
-Nyrkkisääntönä kannattaa pitää aina sitä, että kun rupeat työskentelemään paikallisessa repositoriossa, pullaa ensin kaikki muutokset etärepositorriosta. Ja kun lopetat työskentelyn, pushaa muutokset etärepositorioon. Näin konflikteja ei yhden ihmisen työskentelyssä todennäköisesti tule.
+Nyrkkisääntönä kannattaa pitää aina sitä, että kun rupeat työskentelemään paikallisessa repositoriossa, pullaa ensin kaikki muutokset etärepositoriosta. Ja kun lopetat työskentelyn, pushaa muutokset etärepositorioon. Näin konflikteja ei yhden ihmisen työskentelyssä todennäköisesti tule.
 
-## GitHubissa olevan reposition kloonaaminen
+## GitHubissa olevan repositorion kloonaaminen
 
 Teimme äsken repositorion ensin paikallisesti ja linkitimme sen GitHubissa olevaan etärepositorioon. Usein tilanne on sellainen, missä haluaisimme GitHubissa jo olevan repositorion omalle koneellemme. Tähän on tarkoitettu gitin komento clone.
 
@@ -234,7 +234,7 @@ Checking connectivity... done.
 mluukkai@melkinkari:~$
 ``` 
 
-Hakemistoosi syntyy uusi hakemisto, esimerkissä nimeltään _otm2016-uusi_, eli oletusarvoisesti nimi päätellään kloonausurkista. Uuden hakemiston nimen voi myös määritellä itse antamalla komennolle lisäparametrin:
+Hakemistoosi syntyy uusi hakemisto, esimerkissä nimeltään _otm2016-uusi_, eli oletusarvoisesti nimi päätellään kloonausurlista. Uuden hakemiston nimen voi myös määritellä itse antamalla komennolle lisäparametrin:
 
 ``` 
 git clone git@github.com:mluukkai-cs/otm2016-uusi.git hakemiston_nimi
@@ -280,9 +280,9 @@ nothing added to commit but untracked files present (use "git add" to track)
 * emme halua hakemistoa git-repositorioomme, eli se tulee ignoroida
 * suorita nyt ohjelma
 * huomaat että sovelluksen alle muodostuu hakemisto _target_
-* jos kokeilet mitä _git stautus_ sanoo, huomaat että yllättäen git ignoroi syntyneen target-hakemiston
+* jos kokeilet mitä _git status_ sanoo, huomaat että yllättäen git ignoroi syntyneen target-hakemiston
 * NetBeans onkin lisännyt automaattisesti hakemiston ignoroitavksi
-* Katso miltä .gitignore näyttää, lisää ja commitoi siihen tuulut muutos
+* Katso miltä .gitignore näyttää, lisää ja commitoi siihen tullut muutos
 
 Haluamme suorittaa ohjelmamme komentoriviltä ja laittaa ohjelmamme julkisesti saataville, siten että kuka tahasa pystyy käyttämään ohjelmaa. Tämä onnistuu helposti jos paketoimme ohjelmamme [jar-paketiksi](https://en.wikipedia.org/wiki/JAR_(file_format))
 
@@ -327,7 +327,7 @@ Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman 
 
 ## Github release
 
-Jar-tiedosto siis generoituu hakemistoon target, eli se ei tallennu repositorioon. Miten saamme levitettyä ohjelmistmme potentiaalisille käyttäjille? 
+Jar-tiedosto siis generoituu hakemistoon target, eli se ei tallennu repositorioon. Miten saamme levitettyä ohjelmistomme potentiaalisille käyttäjille? 
 
 Yksi mahdollisuus on luoda GitHubiin release, eli julkaistu versio.
 * klikkaa repositorion GitHub-sivulta kohtaa "0 releases"
@@ -336,7 +336,7 @@ Yksi mahdollisuus on luoda GitHubiin release, eli julkaistu versio.
 
 <img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-6.png" alt="alt text" width="800">
 
-Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositoriosi klikkaamalla repositoriosivusi kohtaa "1 release" ja suoritettavissa komennolla <code>java -jar tiedostonnimi.jar</code> olettaen että koneelle on asennettu Javan versio 1.8
+Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositorioosi, ja klikkaamalla repositoriosivusi kohtaa "1 release" ja suoritettavissa komennolla <code>java -jar tiedostonnimi.jar</code> olettaen että koneelle on asennettu Javan versio 1.8
 
 Tämän kurssin osalta git-harjoittelumme loppuu tähän. Nyt opittu riittää hyvin yhden ihmisen käyttöön, esim. ohjelmoinnin harjoitustyön yhteydessä.
 
