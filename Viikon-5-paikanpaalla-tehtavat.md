@@ -1,5 +1,3 @@
-# KESKEN. ÄLÄ TEE VIELÄ!
-
 Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [viikon 3 git tehtäviä](https://github.com/mluukkai/OTM2016/wiki/Viikon-5-paikanpaalla-tehtavat/) tämän viikon tehtäviä ei ole mielekästä edes yrittää. Jos näin kävi, tee nyt viikon 3 tehtävät.
 
 ## kertausta
