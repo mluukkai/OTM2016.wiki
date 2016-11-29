@@ -20,7 +20,7 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 
 Monet ohjelmat generoivat tiedostoja ja hakemistoja omien konfiguraatioidensa ym. tallentamista varten. Yleensä ei ole mielekästä tallettaa niitä git-repositorioon joten ne on syytä määritellä [.gitignore](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat#gitignore)-tiedostossa ignoroitavaksi.
 
-Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuksista (edit/preferences, huomaa että valikko löytyy laitoksen koneilla koko _ruudun_ yläosasta), että se on määritelty tekemään automaattisia backup-tiedostoja
+Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuksista (edit/preferences, huomaa että valikko löytyy laitoksen koneilla koko *ruudun* yläosasta), että se on määritelty tekemään automaattisia backup-tiedostoja
 
 <img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-1.png" alt="alt text" width="400">
 
