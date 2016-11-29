@@ -176,7 +176,9 @@ Branch master set up to track remote branch master from origin.
 * joskus käy niin, että paikallinen ja etärepositorio menevät epäsynkroniin, siten että molempiin tehdään yhtäaikaa uusi commit
 * luodaan tälläinen tilanne
 * tee paikalliseen repositorioon muutos tiedostoon _README.md_, lisää ja committoi muutos
+  * **älä** pushaa muutosta GitHubiin
 * tee GitHubiin muutos johonkin muualle, esim. tiedostoon _kaytto-ohje.md_
+  * editoi siis tiedostoa suoraan GitHubissa
 * yritä nyt pushata paikallisen repositorion muutokset githubiin
 * seurauksena on virheilmoitus
 
