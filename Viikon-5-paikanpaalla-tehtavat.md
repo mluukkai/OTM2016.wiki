@@ -2,7 +2,7 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 
 ## kertausta
 
-**HUOM** olethan jo konfiguroinut gitin viikon 3 [ohjeen](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat#konfiguraatioita) mukaan  
+**HUOM** olethan jo konfiguroinut gitin viikon 3 [ohjeen](https://github.com/mluukkai/OTM2016/wiki/Viikon-3-paikanpaalla-tehtavat#konfiguraatioita) mukaan!  
 
 * Tee uusi hakemisto
 * Tee hakemistosta git-repositorio
