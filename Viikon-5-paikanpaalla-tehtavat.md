@@ -148,7 +148,7 @@ Branch master set up to track remote branch master from origin.
 
 * voit editoida repositoriossa olevia tiedostoja suoraan githubin editorilla menemällä tiedoston sivulle ja painamalla kynäsymbolia
 * tee README.md:hen linkki käyttöohjeeseen, eli repositoriossa olevan hakemiston _dokumentointi_ sisältämään tiedostoon _kaytto-ohje.md_
-  * ohje linkin muodostamiseen löytyy[täältä](https://guides.github.com/features/mastering-markdown/l)
+  * ohje linkin muodostamiseen löytyy [täältä](https://guides.github.com/features/mastering-markdown/l)
   * käyttöohjeen urlin saat navigoimalla GitHubissa tiedostoon ja kopioimalla osoitteen selaimen osoiteriviltä 
 * jos teet kaiken oikein, pääset README.md:ssä olevaa luomaasi linkkiä klikkaamalla käyttöohjeeseen
 
