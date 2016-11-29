@@ -88,7 +88,7 @@ origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (fetch)
 origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
 ```
 
-* _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi mikä tahansa ja etärepositorioitakin voi olla useita
+* _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi olla mikä tahansa ja etärepositorioitakin voi olla useita
 
 * voimme siirtää repositoriomme tilan etärepositorioon komennolla _git push_
 * kokeillaan
