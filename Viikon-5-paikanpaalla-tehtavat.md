@@ -54,7 +54,7 @@ Ei ole käytännöllistä lisätä .gitignore-tiedostoon erikseen jokaista erill
 * varmista että mato ei tule versionhallinnan piiriin
 * lisää ja commitoi muutokset repositorioon
 
-Vaikka käytimme nyt gedit-editoria, kyseessä on niin **huono editori**, että sen käyttö ei ole kovin suositeltavaa. Parempia editoreja ovat esim. [Atom](https://atom.io) ja [sublime text](https://www.sublimetext.com).
+Vaikka käytimme nyt gedit-editoria, kyseessä on niin **huono editori**, että sen käyttö ei ole suositeltavaa (esim. ohjelmoitaessa). Parempia editoreja ovat esim. [Atom](https://atom.io) ja [sublime text](https://www.sublimetext.com).
 
 ## Github 
 
