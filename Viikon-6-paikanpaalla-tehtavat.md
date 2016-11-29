@@ -4,9 +4,9 @@
 
 Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohjelmoida luokan Ostoskori.
 
-Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2015/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
+Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2015/kori1.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2016/kori1.png)
 
 Luokka Tuote on hyvin suoraviivainen. Tuotteesta tiedetään nimi, hinta ja varastosaldo:
 
@@ -170,7 +170,7 @@ huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
 
 Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuotetta** vaan luomansa Ostos-olion joka "tietää" mistä tuotteesta on kysymys.
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2015/kori2.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2016/kori2.png)
 
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
@@ -218,7 +218,7 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
 
 eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, tulee tämän jälkeen korissa olla edelleen vain yksi ostos "karhu", lukumäärän tulee kuitenkin kasvaa kahteen:
 
-![](http://www.cs.helsinki.fi/u/mluukkai/otm2015/kori3.png)
+![](http://www.cs.helsinki.fi/u/mluukkai/otm2016/kori3.png)
 
 
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*
@@ -235,7 +235,7 @@ Jos ostoskorissasi on mukana jotain ylimääräistä, refaktoroi koodiasi niin e
 
 ## 2 Lyyrakortin refaktorointi
 
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](https://github.com/mluukkai/OTM2015/wiki/Maksukortti)
+Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](https://github.com/mluukkai/OTM2016/wiki/Maksukortti)
 
 Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
 
