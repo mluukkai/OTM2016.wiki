@@ -344,7 +344,7 @@ Nyt koodi on kenen tahansa ladattavissa menemällä GitHub-repositorioosi, ja kl
 
 Tämän kurssin osalta git-harjoittelumme loppuu tähän. Nyt opittu riittää hyvin yhden ihmisen käyttöön, esim. ohjelmoinnin harjoitustyön yhteydessä.
 
-Gitissä on runsaasti hyödyllisiä ominaisuuksia. Nopeimmat voivat vielä tehdä seuraavan bonus-tehtävän.
+Gitissä on runsaasti hyödyllisiä ominaisuuksia joihin emme vielä tutustuneet. Nopeimmat voivat vielä tehdä seuraavan bonus-tehtävän.
 
 ## bonustehtävä: branchit
 
