@@ -10,9 +10,9 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
   * muista myös _git add -p_ muutoksia lisätessäsi
 * Lisää hakemistoon tiedosto nimeltään README.md
 * Kirjoita tiedostoon jotain
+  * käytä nano-editoria
   * muotoile tekstisi [markup-notaatiota](https://guides.github.com/features/mastering-markdown/) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
   * näemme pian tekstin ruudulla muotoiltuna
-  * käytä nano-editoria
 * commitoi tiedosto
 
 ## turhien tiedostojen ignorointi
