@@ -352,6 +352,7 @@ Tutustu gitin brancheihin lukemalla [tämä](https://www.atlassian.com/git/tutor
 * Tee projektiisi uusi branchi ja siirry branchiin
 * Laajenna ohjelmaasi haluamallasi tavalla, lisää ja committoi muutokset uuteen branchiin
 * Kun olet tyytyväinen muutoksiisi, pushaa branchi GitHubiin
+  * ym. tutoriaali ei kerro miten tämä onnistuu, googlaa ohje...
 * Tee uuteen branchiin jokin muutos GitHubissa
 * Pullaa muutokset paikalliseen repositorioon
 * katso komennolla _gitk -a_ miltä repositoriosi tällä hetkellä näyttää
