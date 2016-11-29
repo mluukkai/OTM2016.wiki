@@ -320,7 +320,7 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
     </build>        
 ``` 
 
-Huomaa, että kohdan _mainClass_ on oltava täsmälleen sama kuin pääohjelman sisältävän luokan täydellinen nimi:
+Huomaa, että kohdan _mainClass_ on oltava **täsmälleen sama** kuin pääohjelman sisältävän luokan täydellinen nimi:
 
 <img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-5.png" alt="alt text" width="800">
 
