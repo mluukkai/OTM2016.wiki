@@ -4,6 +4,9 @@
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 * laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+  * kokeet tarkoittavat laskarien läsnäoloja
+  * TMC-tehtävät eivät näyt Tiklissä
+  
 
 ## Ajankohtaista
 
