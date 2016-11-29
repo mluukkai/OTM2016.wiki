@@ -147,7 +147,7 @@ Branch master set up to track remote branch master from origin.
 * huomaat että tiedostot näkyvät nyt repositorion sivulla. sivulle renderöityy repositorion juuressa olevan README.md:n sisältö markdown-muotoiltuna
 
 * voit editoida repositoriossa olevia tiedostoja suoraan githubin editorilla menemällä tiedoston sivulle ja painamalla kynäsymbolia
-* tee README.md:hen linkki käyttöohjeeseen, eli repositoriossa olevan hakemiston dokumentointi sisältämään tiedostoon kaytto-ohje.md
+* tee README.md:hen linkki käyttöohjeeseen, eli repositoriossa olevan hakemiston _dokumentointi_ sisältämään tiedostoon _kaytto-ohje.md_
   * ohje linkin muodostamiseen löytyy[täältä](https://guides.github.com/features/mastering-markdown/l)
   * käyttöohjeen urlin saat navigoimalla GitHubissa tiedostoon ja kopioimalla osoitteen selaimen osoiteriviltä 
 * jos teet kaiken oikein, pääset README.md:ssä olevaa luomaasi linkkiä klikkaamalla käyttöohjeeseen
