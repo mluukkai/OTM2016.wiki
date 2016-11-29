@@ -71,7 +71,7 @@ Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https:/
 
 Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
 * etärepositorion lisääminen onnistuu komennolla _git remote add_
-* kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta ...or push an existing repository from the command line*
+* kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta *...or push an existing repository from the command line*
 * omassa esimerkissäni rivi on
 
 ``` bash 
