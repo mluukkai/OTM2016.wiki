@@ -171,6 +171,8 @@ Branch master set up to track remote branch master from origin.
 * Tee README.md:sta linkki uuteen tiedostoon
 * pullaa muutokset paikalliselle koneelle
 
+## paikallisen ja etärepositorion epäsynkrooni
+
 * joskus käy niin, että paikallinen ja etärepositorio menevät epäsynkroniin, siten että molempiin tehdään yhtäaikaa uusi commit
 * luodaan tälläinen tilanne
 * tee paikalliseen repositorioon muutos tiedostoon _README.md_, lisää ja committoi muutos
