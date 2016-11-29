@@ -256,7 +256,7 @@ Syntynyt hakemisto on nyt git-repositorio, jonka sisältö on sama kuin etärepo
 * Jos loit sovelluksen oikeaan paikkaan _git status_ -komennon tuloste on suunilleen seuraavanlainen
 
 ``` 
-➜  mluukkai@melkki:~/otm_viikko5$ git status
+mluukkai@melkki:~/otm_viikko5$ git status
 On branch master
 
 Initial commit
