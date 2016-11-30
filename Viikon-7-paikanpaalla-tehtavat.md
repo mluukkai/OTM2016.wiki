@@ -111,8 +111,30 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
   * _void erotus(int luku)_ vähentää laskimen arvoa parametrilla 
   * _void nollaa()_ asettaa laskimen arvoksi nolla
 * siirry käyttämään sovelluksessa uutta luokkaa
+  * lisää käyttöliittymälle Laskin oliomuuttujaksi
+  * käytä tapahtumankäsittelymetodissa laskinta:
+
+```java
+    @Override
+    public void actionPerformed(ActionEvent ae) {
+        //...
+ 
+        if (ae.getSource() == plus) {
+            laskin.summa(syote);
+        } else if (ae.getSource() == miinus) {
+            //...
+        }
+        
+        //...
+    }
+}
+```
+
+Saat näin eriytettyä kaiken laskuoperaatioihin ja laskimen arvoon liittyvän koodin pois näkymästä.
+*
 
 Tarkoituksena on er
+
 
 
 Koodi huonoa. Refaktoroi
