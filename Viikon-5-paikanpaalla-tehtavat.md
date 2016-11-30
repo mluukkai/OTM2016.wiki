@@ -117,6 +117,10 @@ Please make sure you have the correct access rights
 and the repository exists.
 ```
 
+## julkinen avain
+
+Jos olet jo asettanut julkisen avaimen esim. Tietokantojen perusteissa, pushauksen pitäisi toimia ja voit siirtyä [seuraavaan kohtaan]().
+
 Pushaus ei edelleenkään toimi. Nyt kyse on siitä, että git haluaisi suorittaa [julkisen avaimen](https://the.earth.li/~sgtatham/putty/0.55/htmldoc/Chapter8.html) autentikoinnin. Se ei kuitenkaan onnistu koska emme ole kertoneet gitille julkista salausavaintamme.
 
 * luo salausavain antamalla komentoriviltä komento _ssh-keygen_
@@ -146,6 +150,9 @@ Branch master set up to track remote branch master from origin.
 ``` 
 
 * nyt kaikki näyttää toimivan
+
+## Tiedostot GitHubissa
+
 * mene GitHub-repositoriosi sivulle
   * löydät kaikki repositoriosi valitsemalla GitHubin oikeasta yläkulmasta klikkaamalla "your profile" ja avautuvasta näkymästä "repositories"
 * huomaat että tiedostot näkyvät nyt repositorion sivulla. sivulle renderöityy repositorion juuressa olevan README.md:n sisältö markdown-muotoiltuna
@@ -296,10 +303,13 @@ Haluamme suorittaa ohjelmamme komentoriviltä ja laittaa ohjelmamme julkisesti s
 
 Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
 * Lisää seuraava tiedoston pom.xml sisälle, esim. juuri ennen viimeistä riviä.
+  * tiedostoa kannattaa editoida NetBeansilla
 
 
 ```xml
-        <plugin>
+    <build> 
+       <plugins>
+           <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-shade-plugin</artifactId>
                 <version>1.6</version>
@@ -320,7 +330,6 @@ Jar-tiedosto on helppo luoda mavenilla. Tarvitsemme hieman konfigurointia.
                 </executions>
             </plugin>
         </plugins>
-
     </build>        
 ``` 
 
