@@ -103,13 +103,18 @@ Laskin kyllä toimii, mutta koodin laatu jättää paljon toivomisen varaa. Kosk
 
 Koko toiminnallisuus on nyt ohjelmoitu yhteen luokkaan, ja esim. laskimen arvo on talletettu ainoastaan näkymän labelin arvoksi. Tarkoitus on eriyttää omiin luokkiinsa _sovelluslogiikka_ eli laskimen toiminnallisuus, _tapahtumankäsittelijä_ ja _näkymäkoodi_.
 
-Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko ajan läpimenevinä. Voit edetä esim. seuraavasti:
+Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko ajan läpimenevinä. Etene seuraavasti:
 
+* Tee koodin sisältävästä hakemistosta git-repositorio
+  * gitignoroi hakemisto target
+  * lisää ja commitioi hakemiston sisältö
 * Luo luokka (esim. nimeltään _Laskin_), joka toteuttaa laskimen perustoiminnalisuuden. Tee luokalle metodit:
   * _int arvo()_ palauttaa nykyisen arvon
   * _void summa(int luku)_ kasvattaa laskimen arvoa parametrilla 
   * _void erotus(int luku)_ vähentää laskimen arvoa parametrilla 
   * _void nollaa()_ asettaa laskimen arvoksi nolla
+* lisää ja commitoi nyt kaikki muutokset repositorioon
+  * anna kuvaava commit-viesti
 * siirry käyttämään sovelluksessa uutta luokkaa
   * lisää käyttöliittymälle Laskin oliomuuttujaksi
   * käytä tapahtumankäsittelymetodissa laskinta:
@@ -130,16 +135,19 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 }
 ```
 
-Saat näin eriytettyä kaiken laskuoperaatioihin ja laskimen arvoon liittyvän koodin pois näkymästä.
-*
+* Saat näin eriytettyä kaiken laskuoperaatioihin ja laskimen arvoon liittyvän koodin pois näkymästä
+* varmista, että testit menevät läpi
+* lisää ja commitoi jälleen kaikki muutokset repositorioon
 
-Tarkoituksena on er
+* Eroita seuraavaksi tapahtumankäsittelijä omaksi luokakseen. 
+  * huomaa, että tapahtumankäsittelijän on tunnettava sovelluksen buttonit ja laskin-olio 
+  * tapahtumankäsittelijällä on myös oltava jokin keino päästä käsiksi näytön tekstikenttiin
+* varmista, että testit menevät läpi
+* lisää ja commitoi jälleen kaikki muutokset repositorioon
 
-
-
-Koodi huonoa. Refaktoroi
-1. erota sovelluslogiikka
-2. erota tapahtumankäsittelijä
+* käy vielä koodisi läpi ja refaktoroi pois kaikki turhat riippuvuudet ym. huono koodi
+* varmista, että testit menevät läpi
+* lisää ja commitoi jälleen kaikki muutokset repositorioon
 
 ## 3.
 
