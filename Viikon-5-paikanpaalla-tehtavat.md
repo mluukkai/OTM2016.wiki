@@ -71,11 +71,15 @@ Internetin johtava paikka etärepositorioiden tallettamiseen on [GitHub](https:/
 
 Seuraavaksi haluamme liittää GitHubiin luodun repositorion paikallisen koneen repositorin etärepositorioksi.
 * etärepositorion lisääminen onnistuu komennolla _git remote add_
+* varmista, että kohdasta "Quick setup..." on valittu **SSH**
+
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh5-7.png" alt="alt text" width="600">
+
 * kopioi GitHubiin avautuneesta näkymästä ylempi rivi kohdasta *...or push an existing repository from the command line*
 * omassa esimerkissäni rivi on
 
 ``` bash 
-git remote add origin git@github.com:mluukkai-cs/otm2016-viikko5.git
+git remote add origin git@github.com:mluukkai-cs/otm2016-git-viikko5.git
 ```
 
 * pastea rivi komentoriville ja suorita komento painamalla enter
@@ -84,8 +88,8 @@ git remote add origin git@github.com:mluukkai-cs/otm2016-viikko5.git
 
 ``` bash
 mluukkai@melkki:~/otm_viikko5$ git remote  -v
-origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (fetch)
-origin	git@github.com:mluukkai-cs/otm2016-viikko5.git (push)
+origin	git@github.com:mluukkai-cs/otm2016-git-viikko5.git (fetch)
+origin	git@github.com:mluukkai-cs/otm2016-git-viikko5.git (push)
 ```
 
 * _origin_ on etärepositorion oletusarvoinen nimi. Nimi voi olla mikä tahansa ja etärepositorioitakin voi olla useita
