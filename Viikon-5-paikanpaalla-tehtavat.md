@@ -43,12 +43,12 @@ Koska käytämme versionhallintaa, ei editorin tekemille backupeille ole käytt�
 * varmista nyt komennolla _git status_ että README.md:n matoversio on ignoroitu
 * lisää ja commitoi tiedosto .gitignore
 
-* Tee repositoriosi sisälle uusi hakemisto _dokumentointi_ ja sen sisälle tiedosto _kaytto-ohje.md_ kirjota tiedostoon jotain
+* Tee repositoriosi sisälle uusi hakemisto _dokumentointi_ ja sen sisälle tiedosto _kaytto-ohje.md_ kirjoita tiedostoon jotain
 * lisää ja commitoi muutokset
 * editoi käyttöohjetta gedit-editorilla
 * huomaat, että jälleen syntyy matotiedosto
 
-Ei ole käytännöllistä lisätä .gitignore-tiedostoon erikseen jokaista erillisä matotiedostoa. Onneksi voimme määritellä ignoroitavksi _tiedostopatternin_ eli joukon samaan tapaan nimettyjä tai samassa hakemistossa sijaitsevia tiedostoja.
+Ei ole käytännöllistä lisätä .gitignore-tiedostoon erikseen jokaista erillistä matotiedostoa. Onneksi voimme määritellä ignoroitavksi _tiedostopatternin_ eli joukon samaan tapaan nimettyjä tai samassa hakemistossa sijaitsevia tiedostoja.
 * määrittele ignoroitavaksi repositorion kaikki tiedostot, joiden nimi päättyy matoon eli merkkiin ~
 * ohjeen sopivan tiedostopatternin tekemiseksi löydät [täältä](https://www.atlassian.com/git/tutorials/gitignore/#git-ignore-patterns)
 * varmista, että käyttöohjeen mato ei näy git statuksessa
@@ -381,7 +381,7 @@ Tutustu gitin brancheihin lukemalla [tämä](https://www.atlassian.com/git/tutor
 
 ## lisää gitiä
 
-Gitin opiskelua kannattaa ilman muuta jatkaa myös omin päin. Internetistä löytyy suuri määrä enemmän tai vähemmän hyviä tuoriaaleja. Seuraavassa muutama linkki
+Gitin opiskelua kannattaa ilman muuta jatkaa myös omin päin. Internetistä löytyy suuri määrä enemmän tai vähemmän hyviä tutoriaaleja. Seuraavassa muutama linkki
 * <https://www.atlassian.com/git/tutorials/>
 * <http://learngitbranching.js.org>
 * <http://ohshitgit.com>
