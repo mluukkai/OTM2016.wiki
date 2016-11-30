@@ -2,7 +2,7 @@
 
 ## 1.
 
-Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 193 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko12/#193laskinn).
+Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 193 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko12/#193laskin).
 
 ![](https://www.cs.helsinki.fi/group/java/k13/ohja/img-ohja/laskin.png)
 
@@ -152,9 +152,9 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 
 ## 3.
 
-Tarkastellaan jälleen ohjelmoinnin jatkokurssilta tuttua  [numerotiedustelua](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu).
+Tarkastellaan ohjelmoinnin jatkokurssilta tuttua  [numerotiedustelua](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu).
 
-Hae [täältä](https://github.com/mluukkai/OTM2015/raw/master/koodi/NumerotiedusteluForTests.zip) zip-pakattu, tähän tehtävään sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
+Hae [(https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip](https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip) zip-pakattu, tähän tehtävään sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
 
 Lisätään nyt projektiin testit, jotka testaavat numerotiedustelua simuloiden käyttäjää, eli tekstuaalisen käyttöliittymän kautta.
 
