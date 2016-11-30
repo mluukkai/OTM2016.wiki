@@ -108,7 +108,7 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 * Tee koodin sisältävästä hakemistosta git-repositorio
   * gitignoroi hakemisto target
   * lisää ja commitioi hakemiston sisältö
-* Luo luokka (esim. nimeltään _Laskin_), joka toteuttaa laskimen perustoiminnalisuuden. Tee luokalle metodit:
+* Luo luokka (esim. nimeltään _Laskin_), joka muistaa laskimen arvon ja toteuttaa laskimen operaatiot. Tee luokalle metodit:
   * _int arvo()_ palauttaa nykyisen arvon
   * _void summa(int luku)_ kasvattaa laskimen arvoa parametrilla 
   * _void erotus(int luku)_ vähentää laskimen arvoa parametrilla 
