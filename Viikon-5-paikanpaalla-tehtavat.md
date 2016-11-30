@@ -29,6 +29,8 @@ Käytetään nyt hieman graafista gedit-editoria. Avaa gedit ja varmista asetuks
 * editoi tiedostoa README.md geditillä
   * lisää tekstiin esim. _blockquote_
 * talleta muutokset
+  * **ÄLÄ** lisää ja commoittoi muutoksia vielä!
+  * vaan vasta siinä vaiheessa kun kohta gitignoroimme madot
 * tarkista nyt hakemiston tilanne (komennolla ls) sekä git status
 * hakemistoon olisi pitänyt syntyä "matotiedosto" _README.md~_ 
   * matotiedoston pitäisi olla gitin suhteen tilassa _Untracked_
