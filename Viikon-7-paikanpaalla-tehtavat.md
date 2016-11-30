@@ -2,11 +2,11 @@
 
 ## 1.
 
-Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 165 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko12/#165laskin).
+Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 193 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko12/#193laskinn).
 
 ![](https://www.cs.helsinki.fi/group/java/k13/ohja/img-ohja/laskin.png)
 
-Hae osoitteesta [https://github.com/mluukkai/OTM2015/raw/master/koodi/GraafinenLaskin.zip](https://github.com/mluukkai/OTM2015/raw/master/koodi/GraafinenLaskin.zip) zip-pakattu graafisen laskimen sisältämä NetBeans-projekti. Pura paketti ja avaa projekti NetBeansilla.
+Hae osoitteesta [https://www.cs.helsinki.fi/u/mluukkai/otm2016/GraafinenLaskin.zip](https://www.cs.helsinki.fi/u/mluukkai/otm2016/GraafinenLaskin.zip) zip-pakattu graafisen laskimen sisältämä NetBeans-projekti. Pura paketti ja avaa projekti NetBeansilla.
 
 Lisätään nyt projektiin testit, jotka testaavat laskimen toimintaa käyttäjän tapaan graafisen käyttöliittymän kautta.
 
@@ -98,6 +98,22 @@ Tee seuraavat testit graafiselle laskimelle:
 * nollausnappi ei ole klikattavissa jos kahden tai useamman laskuoperaation jälkeen tuloskentässä on 0 
 
 ## 2.
+
+Laskin kyllä toimii, mutta koodin laatu jättää paljon toivomisen varaa. Koska ohjelmalla on nyt kattavat testit, voimme refaktoroida koodin siistimmäksi.
+
+Koko toiminnallisuus on nyt ohjelmoitu yhteen luokkaan, ja esim. laskimen arvo on talletettu ainoastaan näkymän labelin arvoksi. Tarkoitus on eriyttää omiin luokkiinsa _sovelluslogiikka_ eli laskimen toiminnallisuus, _tapahtumankäsittelijä_ ja _näkymäkoodi_.
+
+Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko ajan läpimenevinä. Voit edetä esim. seuraavasti:
+
+* Luo luokka (esim. nimeltään _Laskin_), joka toteuttaa laskimen perustoiminnalisuuden. Tee luokalle metodit:
+  * _int arvo()_ palauttaa nykyisen arvon
+  * _void summa(int luku)_ kasvattaa laskimen arvoa parametrilla 
+  * _void erotus(int luku)_ vähentää laskimen arvoa parametrilla 
+  * _void nollaa()_ asettaa laskimen arvoksi nolla
+* siirry käyttämään sovelluksessa uutta luokkaa
+
+Tarkoituksena on er
+
 
 Koodi huonoa. Refaktoroi
 1. erota sovelluslogiikka
