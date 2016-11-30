@@ -49,12 +49,6 @@ Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös kurssin [tä�
 
 Tutustu sovelluksen toimintaan. Sovelluksella ei ole dokumentaatiota, mutta testit demonstroivat kuinka ohjelmiston tulisi toimia.
 
-Sovelluksen koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedetään, että sovellusta on laajennettava lähiaikoina. Tiedetään, että sovelluksessa tulee kuukauden kuluttua olla ainakin seuraavat lisäominaisuudet:
-* Henkilölle pitää pystyä asettamaan milloin tahaansa uusi palkka
-* Ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. [JSON:ina](http://www.w3schools.com/js/js_json_intro.asp)
-
-Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanMaksussa</code>, testi on kuitenkin tässä vaiheessa kommentoitu pois. Huomaa, että testin poiskommentoimiseksi riittää testin edessä olevan annotaation _@test_ poiskommentointi.
-
 **Mallinna sovelluksen rakenne luokkakaaviona**
 
 **Huom:** sovellus "suorittaa" tilisiirron lähettämällä tilisiirtopyynnön osoitteeseen [https://otmpaymentinterface.herokuapp.com/](https://otmpaymentinterface.herokuapp.com/). Kun suoritat ohjelman ensimmäistä kertaa, tilisiirtopalvelulta kuluu hetki (noin 10 sek) käynnistymiseen. 
@@ -65,13 +59,17 @@ Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanM
 
 ## 5
 
-[Luennoilla 6](../raw/master/luennot/luento6.pdf?raw=true)  on mainittu 4 oliosuunnittelun periaatetta
+[Luennoilla 6](../raw/master/luennot/luento6.pdf?raw=true) on mainittu 4 oliosuunnittelun periaatetta
 * Single responsibility principle
 * Program to interfaces, not to concrete implementations
 * Favor composition over inheritance
 * Riippuvuuksien minimointi
 
 Sivulla [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells) on lueteltu joukko _koodihajuja_ (engl. code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
+
+Palkanlaskentaohjelmiston koodin laatu jättää hieman toivomisen varaa, varsinkin kun tiedetään, että sovellusta on laajennettava lähiaikoina. Tiedetään, että sovelluksessa tulee kuukauden kuluttua olla ainakin seuraavat lisäominaisuudet:
+* Henkilölle pitää pystyä asettamaan milloin tahaansa uusi palkka
+* Ohjelmiston tulee pystyä palauttamaan työntekijöiden ja maksutapahtumien lista myös muissa kuin CSV-formaatissa, esim. [JSON:ina](http://www.w3schools.com/js/js_json_intro.asp)
 
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
@@ -85,7 +83,7 @@ Sivulla [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/r
 
 Yritä tehdä refaktorointi mahdollisimman pienin, koko ajan ohjelman ehjänä pitävin askelin.
 
-**Huom:** tätä tehtävää tehdessäsi kannattaa kommentoidatesti <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois. Testiä tarvitaan vasta seuraavassa tehtävässä. Riittää, että kommentoit testin edessä olevan annotaation <code>@Test</code>
+**Huom:** tätä tehtävää tehdessäsi kannattaa kommentoida testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois. Testiä tarvitaan vasta seuraavassa tehtävässä. Riittää, että kommentoit testin edessä olevan annotaation <code>@Test</code>
 
 Jos jokin testi hajoaa, ja et heti näe missä vika, lienee helpointa "reprodusoida" rikki mennyt asia mainissa. Esim. jos testi <code>tuntienLisaaminenTyontekijalle</code> hajoaa, katso testin koodia:
 
