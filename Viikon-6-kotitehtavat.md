@@ -8,7 +8,7 @@ Tehtävät 1-5 palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 Ohjelmointiin liittyvät tehtävät 6 ja 7 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
 
-**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+**TMC-tehtävien deadline on perjantai 9.12. klo 23:59**
 
 ##  1
 
@@ -79,7 +79,7 @@ Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/ref
 
 **Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
 
-**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+**TMC-tehtävien deadline on perjantai 9.12. klo 23:59**
 
 **Refaktoroi palkanlaskenta mahdollisimman siistiksi.** Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
