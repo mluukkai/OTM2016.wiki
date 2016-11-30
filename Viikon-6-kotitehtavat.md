@@ -12,7 +12,7 @@ Ohjelmointiin liittyvät tehtävät 6 ja 7 palautetaan TMC:n kautta.  Huom: Tois
 
 ##  1
 
-Takaisinmallinna **luokkakaaviona** ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 156](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko11/#156maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2015/wiki/Maatilasimulaattori)
+Takaisinmallinna **luokkakaaviona** ohjelmoinnin jatkokurssin neljänen viikon [tehtävänä 183](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko11/#183maatilasimulaattori) ollut Maatilasimulaattori. Ohjelmakoodi [täällä](https://github.com/mluukkai/OTM2016/wiki/Maatilasimulaattori)
 
 ## 2
 
