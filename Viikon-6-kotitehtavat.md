@@ -65,13 +65,13 @@ Uuden palkan asettamiselle on jo tehty testi <code>palkanMuuttuminenHuomioidaanM
 
 ## 5
 
-Luennoilla ja kalvoissa on mainittu 4 oliosuunnittelun periaatetta
+[Luennoilla 6](../raw/master/luennot/luento6.pdf?raw=true)  on mainittu 4 oliosuunnittelun periaatetta
 * Single responsibility principle
 * Program to interfaces, not to concrete implementations
 * Favor composition over inheritance
 * Riippuvuuksien minimointi
 
-Luentomonisteessa mainituilla www-sivuilla  (esim. [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells)) on lueteltu joukko _koodihajuja_ (engl. code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
+Sivulla [https://sourcemaking.com/refactoring/smells](https://sourcemaking.com/refactoring/smells) on lueteltu joukko _koodihajuja_ (engl. code smell), jotka ovat siis kooditasolla näkyviä merkkejä laiskasta ohjelmointityylistä tai huonosta oliosuunnittelusta. Koodihajut ja oliosuunnittelun periaatteet liittyvät läheisesti toisiinsa. Usein koodihajun taustalla on nimenomaan jonkun olionsuunnittelun periaatteen laiminlyönti.
 
 **Listaa kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut, joita löydät _palkanlaskentaohjelmistosta_.**
 
@@ -135,9 +135,9 @@ Näin debuggaus muuttunee helpommaksi.
 
 **Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
 
-**TMC-tehtävien deadline on perjantai 2.12. klo 23:59**
+**TMC-tehtävien deadline on perjantai 9.12. klo 23:59**
 
 **Laajenna** ohjelmaa toteuttamalla metodi <code>uusiTuntipalkka</code> (jonka runko löytyy jo koodista). 
 Ota testi <code>palkanMuuttuminenHuomioidaanMaksussa</code> pois kommenteista. Kriteeri laajentumisen onnistumiselle on se, että _kaikki_ testit menevät edelleen läpi.
 
-Koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
+Edellisessä tehtävässä koodille tekemäsi refaktoroinnin eräänä onnistumisen kriteerinä voi pitää sitä, kuinka helppo tässä tehtävässä tapahtuva laajennus on.
