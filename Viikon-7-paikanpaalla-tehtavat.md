@@ -207,7 +207,7 @@ public class NumerotiedusteluTest {
 
 ```
 
-Testeissä ohjelman toimivuus varmistetaan tutkimalla että ohjelman tulostusvirtaan, eli konsoliin tekemät tulostukset ovat odotetun kaltaisia. Testien aluksi alustetaan tulostusvirtaolio ja _ohjataan_ metodilla <code>System.setOut</code> ohjelman tulostus tapahtumaan konsolin sijaan testin määrittelemään tulostusvirtaolioon.
+Testeissä ohjelman toimivuus varmistetaan tutkimalla että ohjelman tulostusvirtaan (eli konsoliin) tekemät tulostukset ovat odotetun kaltaisia. Testien aluksi alustetaan tulostusvirtaolio ja _ohjataan_ metodilla <code>System.setOut</code> ohjelman tulostus tapahtumaan konsolin sijaan testin määrittelemään tulostusvirtaolioon.
 
 ```java
     ByteArrayOutputStream tulosvirta;
@@ -299,7 +299,3 @@ Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta su
 **HUOM3:**
 Varmista tarvittaessa ohjelman eri toimintojen haluttu toiminnallisuus ja tulostusasu 
 [tehtävämäärittelystä](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu).
-
-## 4
-
-Tee testi myös puhelinmuistion toiminnallisuudelle numero 7 eli _hakusanalla filtteröity listaus (nimen mukaan aakkostettuna), hakusana voi esiintyä henkilön nimessä tai osoitteessa_
