@@ -170,6 +170,10 @@ Branch master set up to track remote branch master from origin.
 * saamme tuotua muutokset paikalliselle koneelle komennolla _git pull_
 * kokeile komentoa ja varmista, että muuttunut sisältö on nyt paikallisessa repositoriossa
 
+## matotiedosto GitHubissa
+
+Jos GitHubiin päätyi matotiedosto gitignorauksesta huolimatta, pyydä ohjaajalta neuvoa miten saat sen pois...
+
 ## lisää githubia
 
 * Tee paikallisella koneella jokin muutos esim. tiedostoon README.md
