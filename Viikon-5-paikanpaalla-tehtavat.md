@@ -172,7 +172,7 @@ Branch master set up to track remote branch master from origin.
 
 ## matotiedosto GitHubissa
 
-Jos GitHubiin päätyi matotiedosto gitignorauksesta huolimatta, pyydä ohjaajalta neuvoa miten saat sen pois...
+Jos GitHubiin päätyi matotiedosto gitignorauksesta huolimatta, pyydä ohjaajalta neuvoa miten saat sen pois... GitHubiin ei kannata laittaa mitään matotiedostojen tapaista roskaa, ne antavat erittäin epäammattilaismaisen vaikutelman.
 
 ## lisää githubia
 
