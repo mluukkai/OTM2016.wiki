@@ -139,7 +139,8 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 * varmista, että testit menevät läpi
 * lisää ja commitoi jälleen kaikki muutokset repositorioon
 
-* Eroita seuraavaksi tapahtumankäsittelijä omaksi luokakseen. 
+* Eroita seuraavaksi tapahtumankäsittelijä omaksi luokakseen
+  * luokan siis pitää toteuttaa rajapinta _ActionListener_
   * huomaa, että tapahtumankäsittelijän on tunnettava sovelluksen buttonit ja laskin-olio 
   * tapahtumankäsittelijällä on myös oltava jokin keino päästä käsiksi näytön tekstikenttiin
 * varmista, että testit menevät läpi
