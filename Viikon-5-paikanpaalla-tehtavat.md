@@ -11,7 +11,7 @@ Jatkamme tänään 2 viikon tauon jälkeen gitin harjoittelua. Jos et tehnyt [vi
 * Lisää hakemistoon tiedosto nimeltään README.md
 * Kirjoita tiedostoon jotain
   * käytä nano-editoria
-  * muotoile tekstisi [markup-notaatiota](https://guides.github.com/features/mastering-markdown/) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
+  * muotoile tekstisi [markdown-notaatiota](https://guides.github.com/features/mastering-markdown/) käyttäen, tee tiedostoon esim. jokin otsikko, tavallista tekstiä, joka sisältää tummennettuja ja vinonnettuja osuuksia
   * näemme pian tekstin ruudulla muotoiltuna
 * commitoi tiedosto
   * muista aina commitoinnin yhteydessä _lisätä_ tiedosto/muutokset commitoitavaksi
