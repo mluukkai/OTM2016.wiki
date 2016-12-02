@@ -1,5 +1,3 @@
-# PAHASTI KESKEN, ÄLÄ TEE
-
 ## Tehtävien palauttaminen
 
 Tehtävät 1-5 palautetaan tulemalla paikalle laskaritilaisuuteen.
