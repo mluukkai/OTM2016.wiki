@@ -330,7 +330,11 @@ Vastaavalla tavalla on mahdollista palauttaa myös vanhojen committien sisältä
 
 ## 3 Lyyrakortin refaktorointi
 
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko aiemman koodisi tai [esimerkkivastauksen](https://github.com/mluukkai/OTM2016/wiki/Maksukortti)
+Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko aiemman koodisi hae projektin sisältämä zip-paketti komennolla
+
+```
+wget https://www.cs.helsinki.fi/u/mluukkai/otm2016/Unicafe.zip
+```
 
 Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
 
@@ -339,5 +343,7 @@ Refaktoroi koodi siistiksi. Tavoitteena on saada kaikki mahdollinen copypaste po
 Refaktoroinnissa luokan ulospäinnäkyvän rajapinnan eli julkisten metodien tulisi toimia samaan tapaan kuin ennen refaktorointia, *eli toisinsanoen refaktorointi ei saa rikkoa testejä*.
 
 Kun refaktoroit koodia, pyri etenemään mahdollisimman pienin ja hallituin askelein, pitäen testit läpimenevänä lähes koko ajan. Refaktoroidessasi voit muuttaa vapaasti luokan sisäistä toteutusta (esim. lisätä metodeja, muuttaa oliomuuttujien tyyppejä, ym.) haluamallasi tavalla. 
+
+Projektista kannattaa tehdä github-repositorio ja koodia kannattaa commitoida tasaisin väliajoin.
 
 **Vihje:** myytyjen edullisten- ja maukkaiden lounaiden määrää ei kannata pitää yksittäisissä muuttujissa, vaan esim. HashMapissa. Myös eri tyyppisten lounaiden hinnan tallentaminen kannattaa hoitaa HashMapin avulla.
