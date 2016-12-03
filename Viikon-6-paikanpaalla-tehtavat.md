@@ -124,7 +124,7 @@ public class Ostoskori {
         // poistaa tuotteen
     }
  
-    public ArrayList<Ostos> ostokset() {
+    public List<Ostos> ostokset() {
         // palauttaa listan jossa on korissa olevat ostokset
  
         return null;
