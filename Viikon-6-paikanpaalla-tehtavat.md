@@ -139,9 +139,11 @@ public class Ostoskori {
 
 Huom: tämä tehtävä on samantapainen kun Ohjelmoinnin jatkokurssin viikon 3 ostoskori. Älä kuitenkaan copypastaa tehtävän koodia, sillä nyt tehtävässä ostoskorissa on pieniä mutta ratkaisevia eroja ohjan ostoskoriin.
 
-LUO NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. 
+LUO Maven-muotoinen NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja luokalle Ostoskori. 
 
 **Tee koodin sisältävästä hakemistosta git-repositorio**
+
+Gitignoroi hakemisto target
 
 **Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** 
 
