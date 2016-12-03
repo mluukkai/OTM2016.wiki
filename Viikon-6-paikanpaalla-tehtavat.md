@@ -145,7 +145,7 @@ Tee Maven-muotoinen, NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote 
 
 **Tee seuraavat testit ja aina jokaisen testin jälkeen testin läpäisevä koodi** 
 
-** Lisää ja commitoi muutokset jokaisen vaiheen jälkeen, anna kuvaava commit-viesti**
+**Lisää ja commitoi muutokset jokaisen vaiheen jälkeen, anna kuvaava commit-viesti**
 
 *1. Luodun ostoskorin hinta ja tuotteiden määrä on 0.*
 
