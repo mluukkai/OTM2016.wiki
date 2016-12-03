@@ -1,3 +1,7 @@
+Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+* kokeet tarkoittavat laskarien läsnäoloja
+* TMC-tehtävät eivät näyt Tiklissä
+
 ## Tehtävien palauttaminen
 
 Tehtävät 1-5 palautetaan tulemalla paikalle laskaritilaisuuteen.
