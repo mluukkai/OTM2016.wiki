@@ -269,8 +269,45 @@ Lisää ja commitoi mahdolliset muutokset.
 
 ## 2 Git
 
-* Katso committeja. 
-* Mene vanhaan commitiin
+Tarkastele komennolla _gitk_ edellisen tehtävän aikana syntyneitä committeja.
+
+Jokaisella commitilla on yksikäsitteinen tunniste:
+
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-1.png" alt="alt text" width="400">
+
+Komennolla _git diff_ on mahdollista vertailla kahden eri commitin välillä tapahtuneita muutoksia.
+Kopioi jonkin commitin tunniste, ja vertaa nykyisen tilanteen ja commitin eroa antamalla komento
+<code>git diff tunniste</code>:
+
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-2.png" alt="alt text" width="400">
+
+Committien tunnuksia ei ole välttämätöntä käyttää kokonaisuudessaan. Muutama tunnisteen ensimmäinen merkki riittää. 
+Esimerkissä komennon <code>git diff 21fccb6820aa0c8cc2388acd73040adb1c0ccca9</code> sijaan on riittävää antaa komento <code>git diff 21fccb</code>
+
+On myös mahdollista palauttaa tiedostot vanhan commitin tilanteeseen jos esim. haluamme suorittaa testit jollekin ohjelman aiemmalle versiolle. Siirtyminen vanhaan commitiin tapahtuu komennolla <code>git checkout</code>:
+
+```bash
+mluukkai@melkki:~/Biershop$ git checkout 21fccb6820aa0c8cc2388acd73040adb1c0ccca9
+Note: checking out '21fccb6820aa0c8cc2388acd73040adb1c0ccca9'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by performing another checkout.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -b with the checkout command again. Example:
+
+  git checkout -b <new-branch-name>
+
+HEAD is now at 21fccb6... tuotteen lisäämisen jälkeen korissa ostos
+```
+
+Eli vaikka teet jotain muutoksia ollessasi vanhassa commitissa, muutokset eivät vaikuta minkään commitin sisältöön.
+
+Mene nyt johonkin vanhaan commitiisi ja katso miltä tiedostot näyttävät.
+
+Palaa takaisin nykytilaan antamalla komento <code>git checkout master</code>
+
 * Palaa masteriin
 * Checkauttaa tiedoston vanha versio
 * peru muutos
