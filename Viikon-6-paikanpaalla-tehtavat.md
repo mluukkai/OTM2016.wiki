@@ -151,6 +151,8 @@ LUO NetBeans-projekti ja kopioi sinne ylläolevat luokat Tuote ja Ostos ja pohja
 
 tee siis testi joka testaa ylläolevan. Kun testi on valmis, ohjelmoi ostoskoria sen verran että testi menee läpi
 
+Lisää ja commitoi muutokset ja anna kuvaava commit-viesti.
+
 *2. Yhden tuotteen lisäämisen jälkeen ostoskorissa on 1 tuote.*
 
 huom: joudut siis luomaan testissäsi tuotteen jonka lisäät koriin:
@@ -172,15 +174,27 @@ Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuo
 
 ![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/3.bmp)
 
+Lisää ja commitoi muutokset ja anna kuvaava commit-viesti.
+
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
+
+Lisää ja commitoi muutokset.
 
 *4. Kahden eri tuotteen lisäämisen jälkeen ostoskorissa on 2 tuotetta*
 
+Lisää ja commitoi muutokset.
+
 *5. Kahden eri tuotteen lisäämisen jälkeen ostoskorin hinta on sama kun tuotteiden hintojen summa*
+
+Lisää ja commitoi muutokset.
 
 *6. Kahden saman tuotteen lisäämisen jälkeen ostoskorissa on 2 tuotetta*
 
+Lisää ja commitoi muutokset.
+
 *7. Kahden saman tuotteen lisäämisen jälkeen ostoskorin hinta on sama kun 2 kertaa tuotteen hinta*
+
+Lisää ja commitoi muutokset.
 
 *8. Yhden tuotteen lisäämisen jälkeen ostoskori sisältää yhden ostoksen*
 
@@ -197,6 +211,8 @@ tässä testataan ostoskorin metodia ostokset():
     }
 ```
 
+Lisää ja commitoi muutokset.
+
 *9. Yhden tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen, jolla sama nimi kuin tuotteella ja lukumäärä 1*
 
 Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
@@ -212,7 +228,11 @@ Testin on siis tutkittava jälleen korin metodin ostokset palauttamaa listaa:
     } 
 ```
 
+Lisää ja commitoi muutokset.
+
 *10. Kahden eri tuotteen lisäämisen jälkeen ostoskori sisältää kaksi ostosta*
+
+Lisää ja commitoi muutokset.
 
 *11. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää yhden ostoksen*
 
@@ -221,17 +241,29 @@ eli jos korissa on jo ostos "karhu" ja koriin lisätään sama tuote uudelleen, 
 ![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/4.bmp)
 
 
+Lisää ja commitoi muutokset.
+
 *12. Kahden saman tuotteen lisäämisen jälkeen ostoskori sisältää ostoksen jolla sama nimi kuin tuotteella ja lukumäärä 2*
+
+Lisää ja commitoi muutokset.
 
 *13. Jos koriin on lisätty tuote ja sama tuote poistetaan, on kori tämän jälkeen tyhjä*
 
 tyhjä kori tarkoittanee että tuotteita ei ole, korin hinta on nolla ja ostoksien listan pituus nolla
 
+Lisää ja commitoi muutokset.
+
 *14. jos korissa on kaksi samaa tuotetta ja toinen näistä poistetaan, jää koriin ostos jossa on tuotetta 1 kpl*
+
+Lisää ja commitoi muutokset.
 
 *15. Metodi tyhjenna tyhjentää korin*
 
+Lisää ja commitoi muutokset.
+
 Jos ostoskorissasi on mukana jotain ylimääräistä, refaktoroi koodiasi niin että kaikki turha poistuu. Erityisesti ylimääräisistä oliomuuttujista kannattaa hankkiutua eroon, tarvitset luokalle vain yhden oliomuuttujan, kaikki ylimääräiset tekevät koodista sekavamman ja vaikeammin ylläpidettävän. Jos luokassasi on ylimääräisiä oliomuuttujia, poista ne. Varmista koko ajan testien avulla ettet riko mitään. 
+
+Lisää ja commitoi mahdolliset muutokset.
 
 ## 2 Git
 
