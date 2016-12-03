@@ -2,6 +2,9 @@ Kurssilla on sekä etukäteen että paikanpäällä tehtäviä tehtäviä. Etuk�
 
 Tältä sivulta löytyvät laskaritehtävät, laskarien lisämateriaali ja mallivastaukset
 
+Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+* kokeet tarkoittavat laskarien läsnäoloja
+* TMC-tehtävät eivät näyt Tiklissä
 
 ## viikko 1
 
