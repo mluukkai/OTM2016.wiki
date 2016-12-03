@@ -273,13 +273,13 @@ Tarkastele komennolla _gitk_ edellisen tehtävän aikana syntyneitä committeja.
 
 Jokaisella commitilla on yksikäsitteinen tunniste:
 
-<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-1.png" alt="alt text" width="400">
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-1.png" alt="alt text" width="700">
 
 Komennolla _git diff_ on mahdollista vertailla kahden eri commitin välillä tapahtuneita muutoksia.
 Kopioi jonkin commitin tunniste, ja vertaa nykyisen tilanteen ja commitin eroa antamalla komento
 <code>git diff tunniste</code>:
 
-<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-2.png" alt="alt text" width="400">
+<img src="https://github.com/mluukkai/otm2016/raw/master/img/lh6-2.png" alt="alt text" width="500">
 
 Committien tunnuksia ei ole välttämätöntä käyttää kokonaisuudessaan. Muutama tunnisteen ensimmäinen merkki riittää. 
 Esimerkissä komennon <code>git diff 21fccb6820aa0c8cc2388acd73040adb1c0ccca9</code> sijaan on riittävää antaa komento <code>git diff 21fccb</code>
@@ -308,13 +308,29 @@ Mene nyt johonkin vanhaan commitiisi ja katso miltä tiedostot näyttävät.
 
 Palaa takaisin nykytilaan antamalla komento <code>git checkout master</code>
 
-* Palaa masteriin
-* Checkauttaa tiedoston vanha versio
-* peru muutos
+Tee nyt luokkaan _Ostoskori_ jokin muutos ja commitoi se.
+
+Rupeatkin katumaan muutosta ja haluat perua sen. Voit palauttaa muuttuneen tiedoston jonkin aiemman commitin aikaisen tilan komennolla <code>git checkout commitin_tunniste -- tiedoston_nimi</code>
+
+``` bash
+mluukkai@melkki:~/Biershop$ git checkout 96459e -- src/biershop/Ostoskori.java
+mluukkai@melkki:~/Biershop$ git status
+On branch master
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+
+	modified:   src/biershop/Ostoskori.java
+```
+
+Tiedoston _Ostoskori.java_ sisältö on nyt sama kuin edellisessä commitissa. Muuttunut tila on staging-alueella valmiina committoitavaksi. 
+
+Palauta nyt tekemäsi muutos ja commitoi se.
+
+Vastaavalla tavalla on mahdollista palauttaa myös vanhojen committien sisältämiä poistettuja tiedostoja.
 
 ## 3 Lyyrakortin refaktorointi
 
-Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](https://github.com/mluukkai/OTM2016/wiki/Maksukortti)
+Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko aiemman koodisi tai [esimerkkivastauksen](https://github.com/mluukkai/OTM2016/wiki/Maksukortti)
 
 Tehtävän yhteydessä oleva Kassapäätteen koodi sisältää paljon copypastea, sekä edullisen että maukkaan lounaan ostosta käteisellä huolehtiva koodihan on oleellisesti sama. Vastaavasti korttioston suhteen.
 
