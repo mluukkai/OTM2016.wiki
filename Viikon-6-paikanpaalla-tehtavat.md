@@ -233,7 +233,15 @@ tyhjä kori tarkoittanee että tuotteita ei ole, korin hinta on nolla ja ostoksi
 
 Jos ostoskorissasi on mukana jotain ylimääräistä, refaktoroi koodiasi niin että kaikki turha poistuu. Erityisesti ylimääräisistä oliomuuttujista kannattaa hankkiutua eroon, tarvitset luokalle vain yhden oliomuuttujan, kaikki ylimääräiset tekevät koodista sekavamman ja vaikeammin ylläpidettävän. Jos luokassasi on ylimääräisiä oliomuuttujia, poista ne. Varmista koko ajan testien avulla ettet riko mitään. 
 
-## 2 Lyyrakortin refaktorointi
+## 2 Git
+
+* Katso committeja. 
+* Mene vanhaan commitiin
+* Palaa masteriin
+* Checkauttaa tiedoston vanha versio
+* peru muutos
+
+## 3 Lyyrakortin refaktorointi
 
 Viime viikon paikanpäällä tehdyssä tehtävässä teimme kattavat yksikkötestit Lyyrakortille ja Kassapäätteelle. Voit ottaa tämän tehtävän pohjaksi joko viimeviikkoisen koodisi tai sen [esimerkkivastauksen](https://github.com/mluukkai/OTM2016/wiki/Maksukortti)
 
