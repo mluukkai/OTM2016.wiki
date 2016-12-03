@@ -1,5 +1,9 @@
 # PAHASTI KESKEN, ÄLÄ TEE
 
+Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+* kokeet tarkoittavat laskarien läsnäoloja
+* TMC-tehtävät eivät näyt Tiklissä
+
 ## 1
 
 Asiakaspalaverin aikana järjestelmää tilaava asiakas kertoi seuraavaa:
