@@ -10,6 +10,9 @@
 
 ## Ajankohtaista
 
+* Kurssikoe tiistaina 20.12 kello 17.00 salissa A111. Kokeessa vastausaikaa 2 tuntia 30 minuuttia.
+ * jos et pääse kokeeseen, voit tulla korvaavaan koetilaisuuteen maanantaina 19.12. klo 12-15
+ * maanantain kokeeseen osallistuvien on ilmoittauduttava viimeistään torstaina 15.12.
 * Kurssin IRC-kanava: #otm16
  * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
