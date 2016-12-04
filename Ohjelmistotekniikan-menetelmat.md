@@ -1,6 +1,6 @@
 ## Tärkeät linkit
 
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) 
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true) 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 * laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
@@ -22,7 +22,7 @@
 |  15.11. | [Luokkakaavio](../raw/master/luennot/luento3.pdf?raw=true)  | 21-35 |
 |  22.11. | [Luokkamallin](../raw/master/luennot/luento4.pdf?raw=true)  muodostaminen | 36-53 |
 |  29.11. | [Sekvenssikaavio](../raw/master/luennot/luento5.pdf?raw=true) , kommunikaatiokaavio, tilakaavio, aktiviteettikaavio | 54-65, 103-112 |
-|  5.12.  | **luento ma klo 14-16 CK110** Ohjelmiston suunnittelu | 66-102 |
+|  5.12.  | **luento ma klo 14-16 CK110** [Ohjelmiston suunnittelu](../raw/master/luennot/luento6.pdf?raw=true) | 66-102 |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
@@ -65,7 +65,7 @@ Kurssikoe tiistaina 20.12 kello 17.00 salissa A111. Kokeessa vastausaikaa 2 tunt
 ## Kirjallisuus ja materiaali
 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (luvut 1-6)
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) 
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true) 
 
 Huomaa, että osa kurssin asioista löytyy ainoastaan luentokalvoista, osa taas ainoastaan laskareiden lisämateriaalista.
 
