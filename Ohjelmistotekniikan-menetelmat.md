@@ -22,7 +22,7 @@
 |  15.11. | [Luokkakaavio](../raw/master/luennot/luento3.pdf?raw=true)  | 21-35 |
 |  22.11. | [Luokkamallin](../raw/master/luennot/luento4.pdf?raw=true)  muodostaminen | 36-53 |
 |  29.11. | [Sekvenssikaavio](../raw/master/luennot/luento5.pdf?raw=true) , kommunikaatiokaavio, tilakaavio, aktiviteettikaavio | 54-65, 103-112 |
-|  5.12.  | **luento ma klo 14-16 CK110** [Ohjelmiston suunnittelu](../raw/master/luennot/luento6.pdf?raw=true) | 66-102 |
+|  5.12.  | **luento ma klo 14-16 CK112** [Ohjelmiston suunnittelu](../raw/master/luennot/luento6.pdf?raw=true) | 66-102 |
 |  13.12. | Integraatio- ja järjestelmätestaus, Kertausta | |
 
 ## Laskarit
