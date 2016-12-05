@@ -47,7 +47,7 @@ Kuvaa sekvenssikaaviona mitä Maatilalla tapahtuu kun seuraava koodi suoritetaan
 
 Tarkastellaan _yrityksen palkanlaskentaa ja -maksuja hoitavaa_ sovellusta.
 
-Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös kurssin [täältä](https://github.com/mluukkai/OTM2016/wiki/Palkanlaskenta)
+Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös [täältä](https://github.com/mluukkai/OTM2016/wiki/Palkanlaskenta)
 
 Tutustu sovelluksen toimintaan. Sovelluksella ei ole dokumentaatiota, mutta testit demonstroivat kuinka ohjelmiston tulisi toimia.
 
