@@ -4,13 +4,23 @@ Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tuloks
 * kokeet tarkoittavat laskarien läsnäoloja
 * TMC-tehtävät eivät näyt Tiklissä
 
+## Tehtävien palauttaminen
+
+Tehtävät 1-6 ja 8 palautetaan tulemalla paikalle laskaritilaisuuteen.
+
+### Ohjelmointitehtävä
+
+Ohjelmointiin liittyvä tehtävä 7 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
+
+**TMC-tehtävien deadline on sunnuntai 18.12. klo 23:59**
+
 ## 1
 
 Asiakaspalaverin aikana järjestelmää tilaava asiakas kertoi seuraavaa:
 
 Yrityksellämme on joukko ruokien ja tuotteiden asetteluun erikoistuneita työntekijöitä, joiden toimenkuvana on kerätä ideoita ja kuvia ketjumme kahviloiden ja kauppojen asetteluista.  Tällä hetkellä käytämme sähköpostia digikameralla otettujen kuvien siirtämiseen, mutta haluaisimme jotain nykyaikaisempaa. 
 
-Tavoitteenamme on saada teiltä järjestelmä, johon työntekijämme voivat lisätä työpäivien aikana kerättyjä kuvia.  Varustamme työntekijämme iPhone 6s -älypuhelimilla. Järjestelmän tulee tukea kännykälle asennetusta applikaatiosta lähetettyjen kuvien vastaanottamista. 
+Tavoitteenamme on saada teiltä järjestelmä, johon työntekijämme voivat lisätä työpäivien aikana kerättyjä kuvia.  Varustamme työntekijämme iPhone 7 -älypuhelimilla. Järjestelmän tulee tukea kännykälle asennetusta applikaatiosta lähetettyjen kuvien vastaanottamista. 
 
 Jokaisella työntekijällä on käyttäjätunnus järjestelmään, jota käytetään myös tietona lähetetyissä kuvissa. Kuvia katsottaessa pitää siis näkyä kenen lähettämä kuva on. 
 
@@ -28,12 +38,11 @@ HUOM: *älä lisää toiminnallisuutta määrittelyvaiheen luokkakaavioon*, äl�
 
 ## 3
 
-Ohjelmoinnin jatkokurssin kolmannen viikon tehtävä [Numerotiedustelu](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu) on tullut tutuksi tämänkin kurssin laskareista. Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää "komentotulkin" tapaan. Perinteinen tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if-haara (tai switch case) jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää muutosten tekemistä useampaan kohtaan valintarakenteen koodia.
+Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli [Numerotiedustelu](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu). Numerotiedustelulla on 7 eri toimintoa, joita käyttäjä käyttää “komentotulkki”-tyylisesti. Perinteiden tapa toteuttaa komentotulkki on tehdä iso valintarakenne, jossa on oma if-haara (tai switch case) jokaista komentoa kohti. Rakenne on hieman ikävä ja laajennettavuudeltaan huono, sillä uuden komennon lisääminen edellyttää valintarakenteen todennäköisesti muutosten tekemistä useampaan paikkaan koodia.
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta erillisestä komennosta abstraktin luokan <code>Komento</code> aliluokkia. 
 
-Hae olio-orientoituneen komentotulkin sisältävä koodi [NumerotiedusteluVko7.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/NumerotiedusteluVko7.zip) osoitteesta
-[https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) 
+Saat olio-orientoituneen komentotulkin sisältävän koodin ladattua koneellesi TMC:n avulla tai suoraan zip-pakettina    [täältä](https://www.cs.helsinki.fi/u/mluukkai/otm2016/numerotiedustelu.zip)
 
 Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta ja toimintaperiaatetta ei välttämättä ole aluksi ihan helppo ymmärtää.
 
@@ -67,7 +76,9 @@ Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu j
 
 ## 6
 
-Hae koneellesi osoitteesta [https://github.com/mluukkai/OTM2015/tree/master/koodi/](https://github.com/mluukkai/OTM2015/tree/master/koodi/) löytyvä tiedosto [Sateliittiseuranta.zip](https://github.com/mluukkai/OTM2015/tree/master/koodi/Sateliittiseuranta.zip) ja pura se koneellesi. Zip-pakkauksesta löytyy NetBeans-projekti, joka sisältää [lintujen sateliittiseurannan](https://www.luomus.fi/fi/satelliittiseurannat) hallinnointiin tarkoitetun sovelluksen.
+Tarkastellaan [lintujen sateliittiseurantaan](https://www.luomus.fi/fi/satelliittiseurannat) hallinnointiin tarkoitettua sovellusta.
+
+Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös [täältä](https://github.com/mluukkai/OTM2016/wiki/Sateliittiseuranta)
 
 Tutustu sovelluksen toimintaan.
 
@@ -76,6 +87,10 @@ Huomaat että koodi ei ole ihan priimaa.
 Listaa koodista kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihajut.
 
 ## 7
+
+**Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
+
+**TMC-tehtävien deadline on sunnuntaina 18.12. klo 23:59**
 
 Refaktoroi koodi mahdollisimman siistiksi. Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
