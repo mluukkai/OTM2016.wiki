@@ -1,5 +1,3 @@
-# KESKEN, ÄLÄ TEE
-
 ## 1 ostoskorin ohjelmointi TDD-tekniikalla
 
 Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohjelmoida luokan Ostoskori.
