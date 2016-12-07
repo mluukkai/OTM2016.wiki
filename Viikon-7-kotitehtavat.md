@@ -42,7 +42,7 @@ Ohjelmoinnin jatkokurssin viikon 3 viimeisenä tehtävän oli [Numerotiedustelu]
 
 Vaihtoehtoinen "olio-orientoitunut" tapa tehdä komentotulkki on tehdä jokaisesta erillisestä komennosta abstraktin luokan <code>Komento</code> aliluokkia. 
 
-Saat olio-orientoituneen komentotulkin sisältävän koodin ladattua koneellesi TMC:n avulla tai suoraan zip-pakettina    [täältä](https://www.cs.helsinki.fi/u/mluukkai/otm2016/numerotiedustelu.zip)
+Saat olio-orientoituneen komentotulkin sisältävän koodin ladattua koneellesi TMC:n avulla tai suoraan zip-pakettina    [täältä](https://www.cs.helsinki.fi/u/mluukkai/otm2016/Numerotiedustelu.zip)
 
 Kokeile ohjelmaa ja selvitä itsellesi sen toimintaperiaate. Ohjelman rakennetta ja toimintaperiaatetta ei välttämättä ole aluksi ihan helppo ymmärtää.
 
