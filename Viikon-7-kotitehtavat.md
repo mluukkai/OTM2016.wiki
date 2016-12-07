@@ -12,7 +12,7 @@ Tehtävät 1-6 ja 8 palautetaan tulemalla paikalle laskaritilaisuuteen.
 
 Ohjelmointiin liittyvä tehtävä 7 palautetaan TMC:n kautta.  Huom: Toisin kuin kurssilla muilla ohjelmointikursseilla, TMC ei tarkasta tämän kurssin tehtävien oikeellisuutta. Palauta tehtävä palvelimelle siinä vaiheessa kun tehtävä on mielestäsi valmis. Osa tehtävistä tarkastetaan myöhemmin.
 
-**TMC-tehtävien deadline on sunnuntai 18.12. klo 23:59**
+**TMC-tehtävän deadline on sunnuntai 18.12. klo 23:59**
 
 ## 1
 
@@ -90,7 +90,7 @@ Listaa koodista kaikki oliosuunnittelun periaatteita rikkovat kohdat ja koodihaj
 
 **Tehtävä palautetaan TMC:n avulla.** Kun olet mielestäsi valmis, palauta tehtävä palvelimelle.
 
-**TMC-tehtävien deadline on sunnuntaina 18.12. klo 23:59**
+**TMC-tehtävän deadline on sunnuntaina 18.12. klo 23:59**
 
 Refaktoroi koodi mahdollisimman siistiksi. Koodin toiminnallisuuden ei tule muuttua, eli pidä huoli siitä että et riko testejä!
 
