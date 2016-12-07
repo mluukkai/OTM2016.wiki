@@ -1,4 +1,4 @@
-Jos haluat tehdä/palauttaa tehtävän 7, lataa koodi TMC:n kautta.
+Jos haluat tehdä/palauttaa viikon 7 [tehtävän 7](https://github.com/mluukkai/OTM2016/wiki/Viikon-7-kotitehtavat), lataa koodi TMC:n kautta.
 
 ```java
 public class Seuranta {
