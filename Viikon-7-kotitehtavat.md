@@ -76,7 +76,7 @@ Aloita sekvenssikaavio siis hetkestä jolloin kaikki komento-oliot on jo luotu j
 
 ## 6
 
-Tarkastellaan [lintujen sateliittiseurantaan](https://www.luomus.fi/fi/satelliittiseurannat) hallinnointiin tarkoitettua sovellusta.
+Tarkastellaan [lintujen sateliittiseurantaan](https://www.luomus.fi/fi/satelliittisaakset) hallinnointiin tarkoitettua sovellusta.
 
 Saat sovelluksen koodin ladattua TMC:n avulla. Koodi löytyy myös [täältä](https://github.com/mluukkai/OTM2016/wiki/Sateliittiseuranta)
 
