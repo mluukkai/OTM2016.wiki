@@ -97,5 +97,3 @@ Refaktoroi koodi mahdollisimman siistiksi. Koodin toiminnallisuuden ei tule muut
 ## 8
 
 *Anna kurssipalautetta* osoitteessa [http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](http://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
-
-Haluamme paljon palautetta: mikä toimi, mikä ei, mitä käsiteltiin liikaa mitä liian vähän, jne.
