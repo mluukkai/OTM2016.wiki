@@ -176,6 +176,8 @@ Vaikka metodin lisaaTuote parametrina on Tuote-olio, **ostoskori ei tallenna tuo
 
 Lisää ja commitoi muutokset ja anna kuvaava commit-viesti.
 
+> **HUOM** laitetaan muistutus tähän vielä kerran. Ostoskori **EI TALLETA** Tuote-olioita. **ÄLÄ** lisää ostoskorille esim. oliomuuttujaa, jonka tyyppi on _ArrayList<Tuote>_
+
 *3. Yhden tuotteen lisäämisen jälkeen ostoskorin hinta on sama kuin tuotteen hinta.*
 
 Lisää ja commitoi muutokset.
