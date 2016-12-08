@@ -2,7 +2,7 @@
 
 Kumpula Biershopin ohjelmointi on käynnissä. Esimies antaa tehtäväksesi ohjelmoida luokan Ostoskori.
 
-Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop-luokka.pdf) selviää, Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot:
+Kuten viikon kolme [esimerkkivastauksesta](http://www.cs.helsinki.fi/u/mluukkai/otm2016/biershop-luokka.pdf) selviää, **Ostoskori ei talleta suoraan luokan Tuote-olioita, ostoskoriin vietyjä ostoksia vastaavat Ostos-luokan oliot**:
 
 ![](http://www.cs.helsinki.fi/u/mluukkai/otm2012/2.bmp)
 
