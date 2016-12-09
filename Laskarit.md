@@ -60,7 +60,7 @@ Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tuloks
   * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-6-paikanpaalla-tehtavat)
 
 * vastauksia
-  * Etukäteen tehdyt [1 ja 2](https://www.cs.helsinki.fi/u/mluukkai/otm2016/malli6.pdf) [3-](https://github.com/mluukkai/OTM2016/wiki/Palkanlaskenta-malli)
+  * Etukäteen tehdyt [1 ja 2](https://www.cs.helsinki.fi/u/mluukkai/otm2016/malli6.pdf), [3-](https://github.com/mluukkai/OTM2016/wiki/Palkanlaskenta-malli)
 
 ## viikko 7
 
