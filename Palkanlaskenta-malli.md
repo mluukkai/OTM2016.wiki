@@ -1,8 +1,10 @@
-## 5
+## 3
 
 Luokkakaavio:
 
 ![](http://yuml.me/1c8ed397)
+
+## 4
 
 Sekvenssikaavio: 
 
@@ -10,7 +12,7 @@ Sekvenssikaavio:
 
 Kaavioon on nyt merkattu myös joitain Palkanlaskennan ja Henkilön sisäisiin ArrayListeihin kohdistuvia operaatioita.
 
-## 6
+## 5
 
 Sekä <code>Henkilo</code> että <code>Palkanlaskenta</code> rikkovat _single responsibility_ -periaatetta.
 
