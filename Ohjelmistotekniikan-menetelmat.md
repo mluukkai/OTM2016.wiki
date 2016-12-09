@@ -1,6 +1,6 @@
 ## Tärkeät linkit
 
-* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true) 
+* Luentokalvot: [1](../raw/master/luennot/luento1.pdf?raw=true) [2](../raw/master/luennot/luento2.pdf?raw=true) [3](../raw/master/luennot/luento3.pdf?raw=true) [4](../raw/master/luennot/luento4.pdf?raw=true) [5](../raw/master/luennot/luento5.pdf?raw=true) [6](../raw/master/luennot/luento6.pdf?raw=true) [7](../raw/master/luennot/luento7.pdf?raw=true) 
 * [Luentomoniste](http://www.cs.helsinki.fi/u/mluukkai/otm2012/otm.pdf) (ei kata koko kurssia)
 * [Laskarit](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 * laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
