@@ -295,4 +295,4 @@ Refaktoroitu palkanlaskentaolio luodaan seuraavasti:
     Palkanlaskenta p = new Palkanlaskenta(new MaksupalveluRajapinta(), outputBuilders);
 ```
 
-Ohjelma on jo melko paljon parempi kuin alkuperäinen, muttei kuitenkaan täydellinen. Tehtävässä 6 mainittu _primitive obsession_ vaivaa edelleen ohjelmaa, ja ainakin palkan tallettamisessa olisi syytä siirtyä alkeistyypin _int_ käytöstä oman luokan <code>Raha</code> käyttöön. Tulostuksen muotoilusta vastaavat _OutputBuilderit_ kaipaisivat myös pienen muotoksen. Nykyinen versio ei nimittän ole kovin toimiva, jos ohjelman tulokset olisi saatava myös XML-muotoisena.
+Ohjelma on jo melko paljon parempi kuin alkuperäinen, muttei kuitenkaan täydellinen. Tehtävässä 5 mainittu _primitive obsession_ vaivaa edelleen ohjelmaa, ja ainakin palkan tallettamisessa olisi syytä siirtyä alkeistyypin _int_ käytöstä oman luokan <code>Raha</code> käyttöön. Tulostuksen muotoilusta vastaavat _OutputBuilderit_ kaipaisivat myös pienen muotoksen. Nykyinen versio ei nimittän ole kovin toimiva, jos ohjelman tulokset olisi saatava myös XML-muotoisena.
