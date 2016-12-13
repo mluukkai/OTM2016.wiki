@@ -226,7 +226,7 @@ Testeissä ohjelman toimivuus varmistetaan tutkimalla että ohjelman tulostusvir
     }
 ```
 
-Testien aluksi määritellään _merkkijonona_ simuloitu käyttäjän antama syöte. Jokainen erillinen käyttäjän antama syöterivi päättyy rivinvaihtoon eli merkkiin _&#92;n_. Tämän jälkeen käynnistetään sovellus. Sovellukselle annetaan konstruktorin parametrina <code>Scanner</code>-olio, joka saa parametrikseen simuloitua syötettä vastaavan merkkijonon. Merkkijono muodostetaan apumetodin <code>muodosta</code> avulla.
+Testien aluksi määritellään _merkkijonona_ simuloitu käyttäjän antama syöte. Jokainen erillinen käyttäjän antama syöterivi päättyy rivinvaihtoon eli merkkiin <code>\n</code> (kenoviiva tulostuu jostain syystä huonosti...). Tämän jälkeen käynnistetään sovellus. Sovellukselle annetaan konstruktorin parametrina <code>Scanner</code>-olio, joka saa parametrikseen simuloitua syötettä vastaavan merkkijonon. Merkkijono muodostetaan apumetodin <code>muodosta</code> avulla.
 
 ```java
     String syote =  muodosta("2","arto","x");
