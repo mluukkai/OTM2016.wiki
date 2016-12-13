@@ -151,12 +151,12 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 
 ## 3 
 
-Jos aikaa vielä jäi, voit tehdä vielä yhden tehtävän. Jos et ehtynyt viime viikon viimeistä tehtävää ja haluat harjoitella refaktorointia, tee tehtävä *3 (a)*. Jos haluat jatkaa järjestelmätestausta, tällä kertaa tekstikäyttöliittymälle, tee tehtävä *3 (b)*.
+Jos aikaa vielä jäi, voit tehdä vielä yhden tehtävän. Jos et ehtynyt viime viikon viimeistä tehtävää ja haluat harjoitella refaktorointia, tee tehtävä **3 (a)**. Jos haluat jatkaa järjestelmätestausta, tällä kertaa tekstikäyttöliittymälle, tee tehtävä **3 (b)**.
 
 ### 3 (a)
 
 Tee viimeviikon tehtävä 3
-[https://github.com/mluukkai/OTM2016/wiki/Viikon-6-paikanpaalla-tehtavat#3-kassapäätteen-refaktorointi](Kassapäätteen refaktorointi)
+[Kassapäätteen refaktorointi](https://github.com/mluukkai/OTM2016/wiki/Viikon-6-paikanpaalla-tehtavat#3-kassapäätteen-refaktorointi)
 
 ### 3 (b)
 
