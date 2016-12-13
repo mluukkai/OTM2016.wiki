@@ -160,9 +160,9 @@ Tee viime viikon tehtävä 3
 
 ### 3 (b)
 
-Tarkastellaan ohjelmoinnin jatkokurssilta tuttua  [numerotiedustelua](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu).
+Tarkastellaan jälleen tämän viikon laskareista ja ohjelmoinnin jatkokurssilta tuttua [numerotiedustelua](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu).
 
-Hae [(https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip](https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip) zip-pakattu, tähän tehtävään sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
+Hae osoitteesta [https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip](https://www.cs.helsinki.fi/u/mluukkai/otm2016/NumerotiedusteluForTests.zip) zip-pakattu, tähän tehtävään sopiva versio numerotiedustelusta. Pura paketti ja avaa projekti NetBeansilla.
 
 Lisätään nyt projektiin testit, jotka testaavat numerotiedustelua simuloiden käyttäjää, eli tekstuaalisen käyttöliittymän kautta.
 
