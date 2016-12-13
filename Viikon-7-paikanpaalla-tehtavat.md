@@ -180,9 +180,9 @@ public class NumerotiedusteluTest {
 
     @Test
     public void menuTulostuu() {
-	String syote = muodosta("x");
+        String syote = muodosta("x");
         
-	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
+        Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
         tiedustelu.kaynnista();
 
         String tulos = tulosvirta.toString();
@@ -194,9 +194,9 @@ public class NumerotiedusteluTest {
 
     @Test
     public void tuntemattomanNumeroaEiLoydy() {
-	String syote = muodosta("2","arto","x");
+        String syote = muodosta("2","arto","x");
         
-	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
+        Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
         tiedustelu.kaynnista();
         
         String tulos = tulosvirta.toString();
@@ -212,7 +212,6 @@ public class NumerotiedusteluTest {
         return linesWithEnter;
     }
 }
-
 ```
 
 Testeissä ohjelman toimivuus varmistetaan tutkimalla että ohjelman tulostusvirtaan (eli konsoliin) tekemät tulostukset ovat odotetun kaltaisia. Testien aluksi alustetaan tulostusvirtaolio ja _ohjataan_ metodilla <code>System.setOut</code> ohjelman tulostus tapahtumaan konsolin sijaan testin määrittelemään tulostusvirtaolioon.
@@ -255,9 +254,9 @@ Käytännössä ohjelman tulostus on yksi iso merkkijono, ja odotettuja tulosriv
 ```java
     @Test
     public void tuntemattomanNumeroaEiLoydy() {
-	String syote = muodosta("2","arto","x");
+        String syote = muodosta("2","arto","x");
         
-	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
+        Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
         tiedustelu.kaynnista();
         
         String tulos = tulosvirta.toString();
@@ -273,29 +272,34 @@ saisimme virheilmoituksen, joka sisältää tiedon siitä mitä ohjelma tulosti 
 Eli virhe oli siinä, että testi oletti ohjelman tulostavan _ei ole_, mutta ohjelma tulosti _ei löytynyt_
 
 Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta suoritettavat testit:
-* jos henkilölle lisätään numero, löydetään numero hakuoperaatiolla
-* jos henkilölle on lisätty useita numeroita, löydetään numerot hakuoperaatiolla
-* numeroa vastaava henkilö löydetään
-* jos numeroa vastaavaa henkilöä ei ole, ohjelma tulostaa _ei löytynyt_
-* jos puhelinnumeron omaavalle henkilölle lisätään osoite, tulostuvat molemmat henkilön tiedoissa
-* jos henkilöllä on numero mutta ei ole osoitetta, tulostuu henkilön tietoihin _osoite ei tiedossa_
-* jos henkilöllä on osoite, mutta ei numeroa, tulostuu henkilön tietoihin _ei puhelinta_
-* jos henkilö poistetaan, ei mitään henkilöön liittyvää löydetä _missään_ haussa
+1. jos henkilölle lisätään numero, löydetään numero hakuoperaatiolla
+2. jos henkilölle on lisätty useita numeroita, löydetään numerot hakuoperaatiolla
+3. numeroa vastaava henkilö löydetään
+4. jos numeroa vastaavaa henkilöä ei ole, ohjelma tulostaa _ei löytynyt_
+5. jos puhelinnumeron omaavalle henkilölle lisätään osoite, tulostuvat molemmat henkilön tiedoissa
+6. jos henkilöllä on numero mutta ei ole osoitetta, tulostuu henkilön tietoihin _osoite ei tiedossa_
+7. jos henkilöllä on osoite, mutta ei numeroa, tulostuu henkilön tietoihin _ei puhelinta_
+8. jos henkilö poistetaan, ei mitään henkilöön liittyvää löydetä _missään_ haussa
+9. hakusanalla filtteröity listaus toimii
+  * listalla kaikki henkilöt joiden nimessä tai osoitteessa hakusana esiintyy
+  * löydettyjen listaus tapahtuu nimen mukaan aakkostettuna
 
-**HUOM1:** kaikkien syötteiden tulee päättyä ohjelman lopetuskomentoon _'x'_, eli olla muotoa:
+**HUOM1:** osa testeistä 1-7 on melko samanlaisia. Jos kyllästyt niihin, voit jättää osan tekemättä siirtyä mielenkiintoisempiin testeihin 8 ja 9.
+
+**HUOM2:** kaikkien syötteiden tulee päättyä ohjelman lopetuskomentoon _'x'_, eli olla muotoa:
 
 ```java
     String syote = muodosta(..., "x");
 ```
 
-**HUOM2:** kaikkien testien muoto on sama. Ensin alustetaan testaussyöte, sen jälkeen luodaan ja käynnistetään numerotiedostelu, lopuksi tutkitaan, että ohjelman tulostus on oikeanlainen.
+**HUOM3:** kaikkien testien muoto on sama. Ensin alustetaan testaussyöte, sen jälkeen luodaan ja käynnistetään numerotiedostelu, lopuksi tutkitaan, että ohjelman tulostus on oikeanlainen.
 
 ```java
     @Test
     public void kaikkiTestitNäin() {
-	String syote = muodosta(..., "x");
+        String syote = muodosta(..., "x");
         
-	Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
+       Numerotiedustelu tiedustelu = new Numerotiedustelu(new Scanner(syote));
         tiedustelu.kaynnista();
         
         String tulos = tulosvirta.toString();
@@ -304,6 +308,6 @@ Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta su
     }
 ```
 
-**HUOM3:**
+**HUOM4:**
 Varmista tarvittaessa ohjelman eri toimintojen haluttu toiminnallisuus ja tulostusasu 
-[tehtävämäärittelystä](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/#151numerotiedustelu).
+[tehtävämäärittelystä](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu).
