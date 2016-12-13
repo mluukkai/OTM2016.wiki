@@ -155,7 +155,7 @@ Jos aikaa vielä jäi, voit tehdä vielä yhden tehtävän. Jos et ehtynyt viime
 
 ### 3 (a)
 
-Tee viimeviikon tehtävä 3
+Tee viime viikon tehtävä 3
 [Kassapäätteen refaktorointi](https://github.com/mluukkai/OTM2016/wiki/Viikon-6-paikanpaalla-tehtavat#3-kassapäätteen-refaktorointi)
 
 ### 3 (b)
