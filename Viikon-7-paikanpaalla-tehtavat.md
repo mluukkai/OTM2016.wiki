@@ -1,5 +1,3 @@
-# ÄLÄ TEE. PAHASTI KESKEN
-
 ## 1.
 
 Ohjelmoiniin jatkokurssin viidennellä viikon tehtävässä 193 ohjelmoitiin Swing-käyttöliittymän omaava [laskin](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko12/#193laskin).
@@ -150,7 +148,17 @@ Refaktoroinnissa kannattaa edetä pienin askelin ja pitää testit (lähes) koko
 * varmista, että testit menevät läpi
 * lisää ja commitoi jälleen kaikki muutokset repositorioon
 
-## 3.
+
+## 3 
+
+Jos aikaa vielä jäi, voit tehdä vielä yhden tehtävän. Jos et ehtynyt viime viikon viimeistä tehtävää ja haluat harjoitella refaktorointia, tee tehtävä *3 (a)*. Jos haluat jatkaa järjestelmätestausta, tällä kertaa tekstikäyttöliittymälle, tee tehtävä *3 (b)*.
+
+### 3 (a)
+
+Tee viimeviikon tehtävä 3
+[https://github.com/mluukkai/OTM2016/wiki/Viikon-6-paikanpaalla-tehtavat#3-kassapäätteen-refaktorointi](Kassapäätteen refaktorointi)
+
+### 3 (b)
 
 Tarkastellaan ohjelmoinnin jatkokurssilta tuttua  [numerotiedustelua](https://www.cs.helsinki.fi/group/java/s16-materiaali/viikko10/#175numerotiedustelu).
 
