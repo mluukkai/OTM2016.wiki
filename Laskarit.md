@@ -66,3 +66,4 @@ Laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tuloks
 
 * tehtävät:
   * [etukäteen tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-7-kotitehtavat)
+  * [paikanpäällä tehtävät](https://github.com/mluukkai/OTM2016/wiki/Viikon-7-paikanpaalla-tehtavat)
