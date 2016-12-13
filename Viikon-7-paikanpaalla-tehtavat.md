@@ -271,7 +271,8 @@ saisimme virheilmoituksen, joka sisältää tiedon siitä mitä ohjelma tulosti 
 
 Eli virhe oli siinä, että testi oletti ohjelman tulostavan _ei ole_, mutta ohjelma tulosti _ei löytynyt_
 
-Tee nyt Numerotiedustelulle seuraavat tekstuaalisen käyttöliittymän kautta suoritettavat testit:
+Tee nyt Numerotiedustelulle alla olevan tekstuaalisen käyttöliittymän kautta suoritettavat testit. 
+Ennen kun alat tekemään testejä, **lue testien jälkeiset huomautukset.**
 
 1. jos henkilölle lisätään numero, löydetään numero hakuoperaatiolla
 2. jos henkilölle on lisätty useita numeroita, löydetään numerot hakuoperaatiolla
