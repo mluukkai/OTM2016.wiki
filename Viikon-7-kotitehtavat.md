@@ -26,7 +26,7 @@ Järjestelmän pitää tarjota mahdollisuus kuvien listaamiseen eri kategorioihi
 
 Käyttäjät voivat myös kommentoida toisten lisäämiä kuvia, sekä antaa niille suosituksia __like__-tyylisesti.  Normaalien työntekijöiden lisäksi järjestelmää käyttävät myös ns. managerit, jotka eivät itse lähetä kuvia järjestelmään, mutta voivat kommentoida niitä.  Managereiden pitää myös pystyä luomaan raportteja lähetetyistä kuvista. Kerran viikossa sihteerit siirtävät viikon aikana valmistuneet raportit järjestelmästä erilliseen toiminnanohjausjärjestelmäämme. 
 
-*Tee ylläolevasta ohjelmakuvauksesta käyttötapausmalli*. Eli etsi käyttäjät (kertaa viikon 1 kalvoilta mikä on käyttötapauksen käyttäjä eli englanniksi actor), listaa käyttötapaukaukset (tarkkaa kuvausta ei tarvita, nimi, käyttäjät sekä esiehdot riittävät) ja piirrä käyttötapausdiagrammi.
+*Tee ylläolevasta ohjelmakuvauksesta käyttötapausmalli*. Eli etsi **käyttäjät** (kertaa viikon 2 kalvoilta mikä on käyttötapauksen käyttäjä eli englanniksi actor), listaa käyttötapaukaukset (tarkkaa kuvausta ei tarvita, nimi, käyttäjät sekä esiehdot riittävät) ja **piirrä käyttötapausdiagrammi**.
 
 ## 2
 
