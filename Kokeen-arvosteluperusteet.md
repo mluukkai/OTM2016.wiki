@@ -7,6 +7,11 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 # Tehtävä 3 (Tarkastaja: Olli-Pekka)
 ![Teht 3 malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/matkayhtio.png)
 
+**Arvostelussa rokotetaan jos...**
+ * mallivastauksessa olevat luokat eivät ole läsnä (osa voi olla parametreinä, mutta ei suositeltavaa).
+ * periminen on toteutettu kehnosti tai sitä ei ole ollenkaan.
+ * kytkentärajoitteet puuttuvat tai ovat väärin.
+
 # Tehtävä 4 (Tarkastaja: Olli-Pekka)
 ![Teht 4 malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/mehtosen-taksi.png)
 
