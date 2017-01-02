@@ -9,7 +9,9 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 
 **Arvostelussa rokotetaan jos...**
  * mallivastauksessa olevat luokat eivät ole läsnä (osa voi olla parametreinä, mutta ei suositeltavaa).
+ * Yhteyksien luokkien välillä tulee olla oikein (on hyvä, että mallista näkyy, että kulttuurimatkaan liittyy aina ainakin yksi opastettu kierros, kuten tekstissä tarkennettiin!
  * periminen on toteutettu kehnosti tai sitä ei ole ollenkaan.
+  * On selkeää, että jumppatuokio ja opastettu kierros ovat molemmat ohjelmia, eli niiden tulisi luokkina toteuttaa yläluokka Ohjelma (tai järjestetty ohjelma yms)
  * kytkentärajoitteet puuttuvat tai ovat väärin.
 
 # Tehtävä 4 (Tarkastaja: Olli-Pekka)
