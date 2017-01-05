@@ -45,8 +45,6 @@ Täysiin pisteisiin vaiheet oltava mallnnettu oikein:
 
 Yleisiä virheitä:
 * Nuolet lähtevät väärästä paikasta tai päättyvät vääriin paikkoihin
-* Mapin get/put-kutsut kuvattu gallerian tai Kayttajan/Kuvan metodeina
-* ArrayList-kutsut kuvattu kuvan metodeina
 * virheellinen metodikutsu, esimerkiksi nuoli muotoa: ---System.out.println("keskiarvo on: " + galleria.kuvanArvioidenKeskiarvo("uusipyora"))-->.
 * Lisättäessä toista arviota, ei edellisen arvion hakemista kuvattu 
 * Lisättäessä toista arviota, edellisen arviojan nimen hakemista ei kuvattu
