@@ -23,10 +23,10 @@ Yleisiä virheitä:
 * Väärä yhteys (esim. galleriasta arvioon)
 * Osallistumisrajoitteet väärin päin (esim. merkitty että yksi arvio liittyy moneen kuvaan)
 * Yhteyden (tavallinen viiva) sijaan käytetty virheellisesti riippuvuutta (nuolellinen katkoviiva)
-* Kuvagallerian ja käyttäjän/kuvan välinen yhteys merkitty niin, että sama käyttäjä-/kuva__olio__ voisi kuulua 
+* Kuvagallerian ja käyttäjän/kuvan välinen yhteys merkitty niin, että sama käyttäjä-/kuva**olio** voisi kuulua 
 useampaan galleriaan. Tämä ei ole ohjelmakoodin perusteella kuitenkaan mahdollista.
 * Komposition väärinkäyttö (ks. kurssimonisteesta milloin kompositiota saa käyttää).
-* Paaohjelman ja Kuvagallerian välinen __yhteys__. Riippuvuusmerkintä tai Paaohjelman kokonaan poisjättö olivat sallitut ratkaisut.
+* Paaohjelman ja Kuvagallerian välinen **yhteys**. Riippuvuusmerkintä tai Paaohjelman kokonaan poisjättö olivat sallitut ratkaisut.
 * Vääränsuuntaiset yhteyksien suuntanuolet. (Suuntanuolten poisjättäminen oli OK).
 
 ##b)
