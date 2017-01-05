@@ -4,6 +4,59 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 
 # Tehtävä 2 (Tarkastaja: Atte)
 
+##a)
+
+kuva
+
+Täysiin pisteisiin:
+* Mallivastauksen luokat mallinnettu
+ * Pääohjelmaa ei ollut tarpeen mallintaa.
+* Suhteet (=viivat) luokkien välillä oikeat
+* Kytkentärajoiteet oikein
+
+Virheistä kaaviossa rokotettiin pisteitä tapauskohtaisesti. Yksi pienempi virhe ei välttämättä aiheuttanut pisteiden menetystä, mutta kaksi pientä virhettä rokotti jo pisteitä. 
+
+Yleisiä virheitä:
+* Virheellinen osallistumisrajoite. Näistä yleisin oli väite, että kuhunkin käyttäjään liittyy vain yksi arvio.
+* Puuttuva osallistumisrajoite
+* Puuttuva yhteys (esim. arviosta käyttäjään)
+* Väärä yhteys (esim. galleriasta arvioon)
+* Osallistumisrajoitteet väärin päin (esim. merkitty että yksi arvio liittyy moneen kuvaan)
+* Yhteyden (tavallinen viiva) sijaan käytetty virheellisesti riippuvuutta (nuolellinen katkoviiva)
+* Kuvagallerian ja käyttäjän/kuvan välinen yhteys merkitty niin, että sama käyttäjä-/kuva__olio__ voisi kuulua 
+useampaan galleriaan. Tämä ei ole ohjelmakoodin perusteella kuitenkaan mahdollista.
+* Komposition väärinkäyttö (ks. kurssimonisteesta milloin kompositiota saa käyttää).
+* Paaohjelman ja Kuvagallerian välinen __yhteys__. Riippuvuusmerkintä tai Paaohjelman kokonaan poisjättö olivat sallitut ratkaisut.
+* Vääränsuuntaiset yhteyksien suuntanuolet. (Suuntanuolten poisjättäminen oli OK).
+
+##b)
+
+kuva
+
+Täysiin pisteisiin vaiheet oltava mallnnettu oikein:
+* Galleriaolion luonti, käyttäjien rekisteröinti ja kuvan lataus (1p)
+* Arvioiden lisäys (1,5p)
+ * 0,5p arvioiden luonnista
+ * 0,5p arvioija-olion hakeminen lisätessä toista arviota
+ * 0,5p markon nimen hakeminen arvioineelta
+* Arvioiden keskiarvon hakeminen (1,5p)
+ * Kutsut ja palautus-arvot oikein (0,5p)
+ * Esitetty getArvio-kutsujen teko Arvio-olioille (1p)
+
+Yleisiä virheitä:
+* Nuolet lähtevät väärästä paikasta tai päättyvät vääriin paikkoihin
+* Mapin get/put-kutsut kuvattu gallerian tai Kayttajan/Kuvan metodeina
+* ArrayList-kutsut kuvattu kuvan metodeina
+* virheellinen metodikutsu, esimerkiksi nuoli muotoa: ---System.out.println("keskiarvo on: " + galleria.kuvanArvioidenKeskiarvo("uusipyora"))-->.
+* Lisättäessä toista arviota, ei edellisen arvion hakemista kuvattu 
+* Lisättäessä toista arviota, edellisen arviojan nimen hakemista ei kuvattu
+* Alt/Opt/Loop väärinkäytetty
+* Saman luokan olioita ei erotettu
+
+Kunkin virheen sakotus pisteistä tapauskohtainen, yllämainituista virheistä menetti kuitenkin tyypillisesti 0,5 pistettä per virhe.
+
+
+
 # Tehtävä 3 (Tarkastaja: Olli-Pekka)
 ![Teht 3 malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/matkayhtio.png)
 
