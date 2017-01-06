@@ -6,7 +6,7 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 
 ##a)
 
-kuva
+![Teht 2a malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2a.png)
 
 Täysiin pisteisiin:
 * Mallivastauksen luokat mallinnettu
@@ -31,23 +31,25 @@ useampaan galleriaan. Tämä ei ole ohjelmakoodin perusteella kuitenkaan mahdoll
 
 ##b)
 
-kuva
+![Teht 2b malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2b.png)
+
 
 Täysiin pisteisiin vaiheet oltava mallnnettu oikein:
 * Galleriaolion luonti, käyttäjien rekisteröinti ja kuvan lataus (1p)
 * Arvioiden lisäys (1,5p)
  * 0,5p arvioiden luonnista
- * 0,5p arvioija-olion hakeminen lisätessä toista arviota
- * 0,5p markon nimen hakeminen arvioineelta
+ * 0,5p markon nimen hakeminen lisättäessä toista arviota
+ * 0,5p minnan nimen hakeminen lisättäessä toista arviota
 * Arvioiden keskiarvon hakeminen (1,5p)
  * Kutsut ja palautus-arvot oikein (0,5p)
  * Esitetty getArvio-kutsujen teko Arvio-olioille (1p)
 
 Yleisiä virheitä:
 * Nuolet lähtevät väärästä paikasta tai päättyvät vääriin paikkoihin
+* Mapin metodit ajateltu Käyttäjän metodeina. 
 * virheellinen metodikutsu, esimerkiksi nuoli muotoa: ---System.out.println("keskiarvo on: " + galleria.kuvanArvioidenKeskiarvo("uusipyora"))-->.
-* Lisättäessä toista arviota, ei edellisen arvion hakemista kuvattu 
-* Lisättäessä toista arviota, edellisen arviojan nimen hakemista ei kuvattu
+* Lisättäessä toista arviota, ei edellisen arvioijan nimeä haettu
+* Lisättäessä toista arviota, nykyisen arvioijan nimeä ei haettu
 * Alt/Opt/Loop väärinkäytetty
 * Saman luokan olioita ei erotettu
 
