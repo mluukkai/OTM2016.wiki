@@ -5,57 +5,53 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 # Tehtävä 2 (Tarkastaja: Atte)
 
 ##a)
-
 ![Teht 2a malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2a.png)
 
-Täysiin pisteisiin:
+Paaohjelmaa ei ollut tarpeen kuvata. Mallivastauksen kompositiot (mustat salmiakit) sai korvata ykkösillä.
+
+**Täysiin pisteisiin:**
 * Mallivastauksen luokat mallinnettu
  * Pääohjelmaa ei ollut tarpeen mallintaa.
 * Suhteet (=viivat) luokkien välillä oikeat
 * Kytkentärajoiteet oikein
 
-Virheistä kaaviossa rokotettiin pisteitä tapauskohtaisesti. Yksi pienempi virhe ei välttämättä aiheuttanut pisteiden menetystä, mutta kaksi pientä virhettä rokotti jo pisteitä. 
+Virheistä kaaviossa rokotettiin pisteitä tapauskohtaisesti. Yksi pienempi virhe ei välttämättä aiheuttanut pisteiden menetystä, mutta useampi pieni virhe laski jo pisteitä. 
 
-Yleisiä virheitä:
-* Virheellinen osallistumisrajoite. Näistä yleisin oli väite, että kuhunkin käyttäjään liittyy vain yksi arvio.
-* Puuttuva osallistumisrajoite
-* Puuttuva yhteys (esim. arviosta käyttäjään)
-* Väärä yhteys (esim. galleriasta arvioon)
-* Osallistumisrajoitteet väärin päin (esim. merkitty että yksi arvio liittyy moneen kuvaan)
-* Yhteyden (tavallinen viiva) sijaan käytetty virheellisesti riippuvuutta (nuolellinen katkoviiva)
-* Kuvagallerian ja käyttäjän/kuvan välinen yhteys merkitty niin, että sama käyttäjä-/kuva**olio** voisi kuulua 
+**Yleisiä virheitä:**
+* Virheet kytkentärajoitteissa:
+ * Virheellinen kytkentärajoite. Näistä yleisin oli väite, että kuhunkin käyttäjään liittyy vain yksi arvio.
+ * Puuttuva kytkentärajoite
+ * Väärin päin (esim. merkitty että yksi arvio liittyy moneen kuvaan eikä toisinpäin)
+* Virheet yhteyksissä
+ * Puuttuva yhteys (esim. arviosta käyttäjään)
+ * Väärä yhteys (esim. galleriasta arvioon)
+ * Yhteyden (tavallinen viiva) sijaan käytetty virheellisesti riippuvuutta (nuolellinen katkoviiva)
+ * Kuvagallerian ja käyttäjän/kuvan välinen yhteys merkitty niin, että sama käyttäjä-/kuva**olio** voisi kuulua 
 useampaan galleriaan. Tämä ei ole ohjelmakoodin perusteella kuitenkaan mahdollista.
 * Komposition väärinkäyttö (ks. kurssimonisteesta milloin kompositiota saa käyttää).
-* Paaohjelman ja Kuvagallerian välinen **yhteys**. Riippuvuusmerkintä tai Paaohjelman kokonaan poisjättö olivat sallitut ratkaisut.
-* Vääränsuuntaiset yhteyksien suuntanuolet. (Suuntanuolten poisjättäminen oli OK).
+* Paaohjelman ja Kuvagallerian välinen **yhteys** (vrt. riippuvuus).
 
 ##b)
-
 ![Teht 2b malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2b.png)
 
+Arvioiden hakemiseen ei tarvinnut käyttää looppia, kutsujen auki kirjoittaminen oli yhtä oikein.
 
-Täysiin pisteisiin vaiheet oltava mallnnettu oikein:
+**Täysiin pisteisiin kolme vaihetta oltava mallinnettu:**
 * Galleriaolion luonti, käyttäjien rekisteröinti ja kuvan lataus (1p)
 * Arvioiden lisäys (1,5p)
  * 0,5p arvioiden luonnista
  * 0,5p markon nimen hakeminen lisättäessä toista arviota
  * 0,5p minnan nimen hakeminen lisättäessä toista arviota
-* Arvioiden keskiarvon hakeminen (1,5p)
- * Kutsut ja palautus-arvot oikein (0,5p)
- * Esitetty getArvio-kutsujen teko Arvio-olioille (1p)
+* Arvioiden keskiarvon hakeminen
+ * 0,5p kutsuista galleriaan ja kuvaan
+ * 1p getArvio()-kutsuista kummallekin arviolle, loopilla tai ilman
 
-Yleisiä virheitä:
-* Nuolet lähtevät väärästä paikasta tai päättyvät vääriin paikkoihin
-* Mapin metodit ajateltu Käyttäjän metodeina. 
-* virheellinen metodikutsu, esimerkiksi nuoli muotoa: ---System.out.println("keskiarvo on: " + galleria.kuvanArvioidenKeskiarvo("uusipyora"))-->.
-* Lisättäessä toista arviota, ei edellisen arvioijan nimeä haettu
-* Lisättäessä toista arviota, nykyisen arvioijan nimeä ei haettu
-* Alt/Opt/Loop väärinkäytetty
-* Saman luokan olioita ei erotettu
-
-Kunkin virheen sakotus pisteistä tapauskohtainen, yllämainituista virheistä menetti kuitenkin tyypillisesti 0,5 pistettä per virhe.
-
-
+**Yleisiä virheitä:**
+* Erinäisiä syntaksivirheitä. Nuolet lähtivät väärästä paikasta tai päätyivät vääriin paikkoihin, metodikutsut väärin tai puuttuivat kokonaan ja saman luokan olioiden erottelemattomuus. Näistä sakotettiin tapauskohtaisesti virheen vakavuuden ja kattavuuden perusteella.
+ * Yleisin virhe oli Mapin ja Listin metodien esittäminen Käyttäjän, Kuvan ja Arvion metodeina, mistä sakotettiin 0,5p jos muuten oikein
+* Virheet ja puutteet lisaaArvio()-kutsuissa, katso ylempää mitä tarvittiin kyseisen vaiheen täysiin pisteisiin.
+* Alt/Opt/Loop väärinkäytetty, mutta muuten oikeat kutsut (-0,5p)
+* Saman luokan olioita ei eroteltu mutta oikeat kutsut esiintyivät. (-0,5p)
 
 # Tehtävä 3 (Tarkastaja: Olli-Pekka)
 ![Teht 3 malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/matkayhtio.png)
