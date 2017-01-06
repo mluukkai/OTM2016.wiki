@@ -4,7 +4,7 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 
 # Tehtävä 2 (Tarkastaja: Atte)
 
-##a)
+##a) (3p)
 ![Teht 2a malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2a.png)
 
 Paaohjelmaa ei ollut tarpeen kuvata. Mallivastauksen kompositiot (mustat salmiakit) sai korvata ykkösillä.
@@ -31,7 +31,7 @@ useampaan galleriaan. Tämä ei ole ohjelmakoodin perusteella kuitenkaan mahdoll
 * Komposition väärinkäyttö (ks. kurssimonisteesta milloin kompositiota saa käyttää).
 * Paaohjelman ja Kuvagallerian välinen **yhteys** (vrt. riippuvuus).
 
-##b)
+##b) (4p)
 ![Teht 2b malli](https://github.com/mluukkai/OTM2016/blob/master/img/koe/malli-2b.png)
 
 Arvioiden hakemiseen ei tarvinnut käyttää looppia, kutsujen auki kirjoittaminen oli yhtä oikein.
