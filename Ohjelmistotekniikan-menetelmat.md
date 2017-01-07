@@ -5,7 +5,7 @@
 * [Laskarit](https://github.com/mluukkai/OTM2016/wiki/Laskarit)
 * laskarikirjanpidon voit tarkastaa [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
   * kokeet tarkoittavat laskarien läsnäoloja
-  * TMC-tehtävät eivät näyt Tiklissä
+  * TMC-tehtävävien summa on merkitty viikon 1 tehtäväksi
   
 ## Ajankohtaista
 
