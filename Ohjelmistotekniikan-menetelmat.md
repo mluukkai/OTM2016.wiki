@@ -9,13 +9,11 @@
   
 ## Ajankohtaista
 
-* [Kokeen](../raw/master/koe201216.pdf?raw=true) arvosteluperusteet [täällä](https://github.com/mluukkai/OTM2016/wiki/Kokeen-arvosteluperusteet)
-* Kurssikoe tiistaina 20.12 kello 17.00 salissa A111. Kokeessa vastausaikaa 2 tuntia 30 minuuttia.
- * kokeeseen liittyviä vihjeitä [luennolla 7](../raw/master/luennot/luento7.pdf?raw=true) 
- * jos et pääse kokeeseen, voit tulla korvaavaan koetilaisuuteen maanantaina 19.12. klo 12-15 salissa B222
- * maanantain kokeeseen osallistuvien on ilmoittauduttava viimeistään torstaina 15.12. (emailitse mluukkai@cs.helsinki.fi)
-* Kurssin IRC-kanava: #otm16
- * Huom: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
+* [Koe](../raw/master/koe201216.pdf?raw=true) on korjattu
+ * arvosteluperusteet [täällä](https://github.com/mluukkai/OTM2016/wiki/Kokeen-arvosteluperusteet)
+ * tehtävien pisteet näkyvät [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+   * kokeen tehtävä 1 on tiklissä koe 8, 2 koe 9 jne
+   * kokeeksi 12 on merkitty muiden tehtävien puolikkaista pisteistä kertynyt summa
 
 ## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo 14-16 CK112
 
