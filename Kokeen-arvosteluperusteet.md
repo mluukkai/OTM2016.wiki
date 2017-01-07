@@ -49,7 +49,7 @@ Versionhallinnan hyötyjä:
 
 ### c) Oliosuunnittelu 2p
 
-Esimerkiksi seuraavat 4 ovat hyvin keskeisiä (myös muut hyvin perustellut tietenkin hyväksytty!):
+Esimerkiksi seuraavat 4 ovat hyvin keskeisiä:
 
 * Single responsibility principle eli luokilla tulisi olla vain yksi vastuu
 * Program to an interface, not to concrete implementation, eli suosi rajapintoja
