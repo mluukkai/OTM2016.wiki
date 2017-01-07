@@ -2,6 +2,62 @@ Jos kokeesi arvostelussa oli jotain epäselvää ota suoraan yhteyttä sen tarki
 
 # Tehtävä 1 (Tarkastaja: Valtteri)
 
+### a) Testaus 3p
+
+#### Yksikkötestaus
+Tutkitaan yksittäisten metodien ja luokkien toimintaa. Javassa yksikkötestaamiseen käytetään JUnit ohjelmistokehystä.
+
+#### Integraatiotestaus
+Tutkitaan komponenttien välistä yhteentoimivuutta. Erityisesti suunnitteluvaiheessa erillisten komponenttien välille määritetyt rajapinnat.
+
+#### Järjestelmätestaus
+Toiselta nimeltään *hyväksymistestaus*, joka testaa sovelluskokonaisuutta ja vertaa, että se toimii vaatimusdokumentin mukaisesti.
+
+#### Regressiotestaus
+Järjestelmän muutoksien jälkeen ajettavat testit, jotka varmisavat, että muutokset eivät riko mitään ehjää. Koostuvat usein kaikista edellämainituista testaustyypeistä.
+
+**0.75 pistettä per testaustaso, pyöristyy ylös lähimpään puolikkaaseen (esim 3 oikein on 2,5p). Jos testaustaso mainittu muttei selitetty, voi saada tästä 0.25p.**
+
+**Yleisiä virheitä:**
+* Sekoitettu testaustasot yksikkötestien laatua mittaaviin mutaatio-/rivikattavuustesteihin, jotka siis testaavat testejä
+* Sekoitettu testaustasoja keskenään
+ * Esimerkiksi integraatiotestauksen ja järjestelmätestauksen selitykset väärin päin. Tästä pieni pisterokotus.
+* Alettu selittää betatestauksesta
+
+### b) Versionhallinta 2p
+
+Versionhallintajärjestelmien ideana on pitää kirjaa käyttäjien tekemistä muutoksista ja luoda ns. "tallennuspisteitä" koodin tilasta tietyllä hetkellä (Git: commit).
+
+Versionhallinnan hyötyjä:
+
+* Eri käyttäjien muutoksia pystyy helposti tarkastelemaan, ja muutoksiin pystyy jättämään niitä kuvaavia viestejä (commit message)
+* Tiedostojen eri versioita pystyy näppärästi vertailemaan toisiinsa, jotta näkee mikä on muuttunut
+* Pystyy palaamaan helposti ajassa taaksepäin: jos löytyy esimerkiksi bugi, voi palata ajassa taaksepäin niin kauan kunnes bugia ei enää ja katsoa mikä on muuttunut
+* Usea eri projektin parissa työskentelevä henkilö pystyy muokkaamaan samoja tiedostoja, versionhallinta huomauttaa konflikteista ja auttaa ratkaisemaan ne
+* Haarautuminen (branching) mahdollistaa esimerkiksi prototyypin kasaamisen nykyisen version päälle ilman että "pääversioon" (main branch) tehdään muutoksia 
+
+**Täydet 2 pistettä saa jos:**
+* Versionhallinta selitetty järkevästi
+* Mainittu muutama (2-3) eri versionhallinnan hyöty (esimerkkejä yllä)
+
+**Yleisiä virheitä:**
+* Kysymys oli "Mitä versiohallinnalla tarkoitetaan, ja mitä hyötyä siitä on?". Kysymys ei siis suoranaisesti ollut Gitistä (vaikka vastauksen sai kyllä ihan vapaasti pohjata Gittiin), ja siksi muun muassa seuraavat usein esiintyneet aiheet menivät vähän ohi kysymyksen:
+ * Gitin komennot
+ * Gittiin tallennetun tiedoston eri tilat (working directory, staging...)
+* Mainittiin vain yksi hyötykohde jota toistettiin
+* Git esiteltiin pilvipalveluna. Git **ei ole** pilvipalvelu, vaan ihan lokaalisti omalla koneella käytettävä ohjelma, joka sisältää mahdollisuuden puskea lokaali repositorio etärepositorioon, kuten GitHubiin. **GitHub ei siis ole sama asia kuin git**.
+
+### c) Oliosuunnittelu 2p
+
+Esimerkiksi seuraavat 4 ovat hyvin keskeisiä (myös muut hyvin perustellut tietenkin hyväksytty!):
+
+* Single responsibility principle eli luokilla tulisi olla vain yksi vastuu
+* Program to an interface, not to concrete implementation, eli suosi rajapintoja
+* Favor composition over inheritance, eli älä väärinkäytä perintää
+* Tarpeettomien riippuvuuksien minimointi
+
+**1p per nimetty ja oikein selitetty oliosuunnittelun periaate, -0.5p jos jotain häikkää mutta kuitenkin sinne päin. Kaksi nimetty + selitetty oikein niin saa maksimin 2p.**
+
 # Tehtävä 2 (Tarkastaja: Atte)
 
 ##a) (3p)
