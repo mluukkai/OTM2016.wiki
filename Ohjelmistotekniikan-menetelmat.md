@@ -9,7 +9,7 @@
   
 ## Ajankohtaista
 
-* [Kokeen](../raw/master/koe201216.pdf) arvosteluperusteet [täällä](https://github.com/mluukkai/OTM2016/wiki/Kokeen-arvosteluperusteet)
+* [Kokeen](../raw/master/koe201216.pdf?raw=true) arvosteluperusteet [täällä](https://github.com/mluukkai/OTM2016/wiki/Kokeen-arvosteluperusteet)
 * Kurssikoe tiistaina 20.12 kello 17.00 salissa A111. Kokeessa vastausaikaa 2 tuntia 30 minuuttia.
  * kokeeseen liittyviä vihjeitä [luennolla 7](../raw/master/luennot/luento7.pdf?raw=true) 
  * jos et pääse kokeeseen, voit tulla korvaavaan koetilaisuuteen maanantaina 19.12. klo 12-15 salissa B222
