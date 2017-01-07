@@ -28,8 +28,8 @@
   * 25 pistettä 3 
   * 21 pistettä 2 
   * 18 pistettä 1 
-* läpipääsy edellytti myös vähintään puolia kokeen pisteistä 
-  * Tiklissä siis kokeista 8-12 vähintään 11 pistettä
+* läpipääsy edellytti myös vähintään kymmentä pistettä kokeista
+  * Tiklissä siis kokeista 8-12 vähintään 10 pistettä
 
 ## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo 14-16 CK112
 
