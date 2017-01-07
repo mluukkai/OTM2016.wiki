@@ -14,6 +14,10 @@
  * tehtävien pisteet näkyvät [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
    * kokeen tehtävä 1 on tiklissä koe 8, 2 koe 9 jne
    * kokeeksi 12 on merkitty muiden tehtävien puolikkaista pisteistä kertynyt summa
+* laskareista kertyi kurssipisteitä seuraavasti
+  * 8 tehtävää 1 piste
+  * tämän jälkeen 5 tehtävää toi yhden kurssipisteen lisää, eli
+  * 38 tehtävää toi maksimaaliset 7 pistettä
 
 ## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo 14-16 CK112
 
