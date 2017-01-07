@@ -15,9 +15,19 @@
    * kokeen tehtävä 1 on tiklissä koe 8, 2 koe 9 jne
    * kokeeksi 12 on merkitty muiden tehtävien puolikkaista pisteistä kertynyt summa
 * laskareista kertyi kurssipisteitä seuraavasti
-  * 8 tehtävää 1 piste
-  * tämän jälkeen 5 tehtävää toi yhden kurssipisteen lisää, eli
-  * 38 tehtävää toi maksimaaliset 7 pistettä
+  * 38 tehtävää 7 pistettä
+  * 33 tehtävää 6 pistettä
+  * 28 tehtävää 5 pistettä
+  * 22 tehtävää 4 pistettä
+  * 16 tehtävää 3 pistettä
+  * 10 tehtävää 2 pistettä
+  * 4 tehtävää 1 piste
+* arvosanojen pisterajat
+  * 32 pistettä 5 
+  * 28 pistettä 4 
+  * 25 pistettä 3 
+  * 21 pistettä 2 
+  * 18 pistettä 1 
 
 ## Luennot tiistaisin klo 14-16 A111 paitsi 5.12. maanantaina klo 14-16 CK112
 
