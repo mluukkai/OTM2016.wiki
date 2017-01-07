@@ -14,6 +14,10 @@
  * tehtävien pisteet näkyvät [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
    * kokeen tehtävä 1 on tiklissä koe 8, 2 koe 9 jne
    * kokeeksi 12 on merkitty muiden tehtävien puolikkaista pisteistä kertynyt summa
+* jos olet kiinnostunut oman kokeesi arvostelusta, ota suoraan yhteyttä eri tehtävien korjaajiin
+  * tehtävä 1: valtteri.lakaniemi@gmail.com
+  * tehtävä 2: atte.lassila@cs.helsinki.fi
+  * tehtävät 3 ja 4: meol@cs.helsinki.fi
 * laskareista kertyi kurssipisteitä seuraavasti
   * 38 tehtävää 7 pistettä
   * 33 tehtävää 6 pistettä
