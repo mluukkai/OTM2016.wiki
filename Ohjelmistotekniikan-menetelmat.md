@@ -11,7 +11,7 @@
 
 * [Koe](../raw/master/koe201216.pdf?raw=true) on korjattu
  * arvosteluperusteet [täällä](https://github.com/mluukkai/OTM2016/wiki/Kokeen-arvosteluperusteet)
- * tehtävien pisteet näkyvät [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/login)
+ * tehtävien pisteet näkyvät [Tiklistä](https://ilmo.cs.helsinki.fi/tulokset/)
    * kokeen tehtävä 1 on tiklissä koe 8, 2 koe 9 jne
    * kokeeksi 12 on merkitty muiden tehtävien puolikkaista pisteistä kertynyt summa
 * jos olet kiinnostunut oman kokeesi arvostelusta, ota suoraan yhteyttä eri tehtävien korjaajiin
